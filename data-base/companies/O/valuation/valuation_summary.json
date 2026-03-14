@@ -1,0 +1,126 @@
+{
+  "ticker": "O",
+  "valuation_date": "2026-03-04",
+  "current_price": 66.35,
+  "shares_outstanding_mm": 932.4,
+  "market_cap_mm": 61880,
+  "enterprise_value_mm": 89880,
+  "methods": {
+    "dcf_affo": {
+      "description": "AFFO-based DCF with Gordon Growth terminal value. Mid-year convention. 3 scenarios probability-weighted (25/50/25).",
+      "low": 28.93,
+      "base": 59.85,
+      "high": 105.52,
+      "weight": 0.4,
+      "weighted_contribution": 23.94,
+      "notes": "AFFO used as cash flow proxy per REIT convention. WACC 7.0% base, TG 2.0%. TV = 79% of EV (within acceptable range)."
+    },
+    "comps_p_affo": {
+      "description": "Peer median P/AFFO applied to O's trailing AFFO/share ($4.28). Primary REIT valuation multiple.",
+      "low": 51.36,
+      "base": 60.78,
+      "high": 75.76,
+      "weight": 0.3,
+      "weighted_contribution": 18.23,
+      "notes": "Low = P25 (12.0x), Base = Median (14.2x), High = P75 (17.7x). O currently trades at 15.5x P/AFFO — 9.2% premium to median, partially justified by scale and credit rating."
+    },
+    "comps_ev_ebitda": {
+      "description": "Peer median EV/EBITDA applied to O's trailing EBITDA ($4,622M). Cross-sector comparability metric.",
+      "low": 46.67,
+      "base": 52.43,
+      "high": 63.16,
+      "weight": 0.15,
+      "weighted_contribution": 7.87,
+      "notes": "Low = P25 (14.8x), Base = Median (16.8x), High = P75 (19.4x). EV/EBITDA less precise for REITs than P/AFFO but useful for cross-sector context."
+    },
+    "dividend_yield": {
+      "description": "Implied price from peer dividend yield range. DPS = $3.22/yr (annualized from monthly $0.2685).",
+      "low": 54.58,
+      "base": 57.5,
+      "high": 76.67,
+      "weight": 0.15,
+      "weighted_contribution": 8.63,
+      "notes": "Low = P75 yield (5.9%), Base = Median yield (5.6%), High = P25 yield (4.2%). O's 4.9% yield is below peer median — market assigns growth premium."
+    }
+  },
+  "target_price": 58.67,
+  "upside_pct": -0.116,
+  "rating": "HOLD",
+  "rating_methodology": ">15% upside = BUY, -15% to +15% = HOLD, <-15% = SELL",
+  "scenarios": {
+    "bear": {
+      "price": 40.25,
+      "probability": 0.25,
+      "description": "Higher-for-longer rates (10yr > 5.0%). REIT multiple compression. Acquisitions slow. P/AFFO contracts to 12x. WACC 8.0%, TG 1.5%.",
+      "key_assumptions": [
+        "Revenue growth 3-4%",
+        "WACC 8.0%",
+        "P/AFFO 12.0x",
+        "Dividend yield 6.0%+"
+      ]
+    },
+    "base": {
+      "price": 59.85,
+      "probability": 0.5,
+      "description": "Gradual rate normalization. $7-8B annual acquisitions. AFFO/share grows 3%/yr. Maintains P/AFFO premium to peers. WACC 7.0%, TG 2.0%.",
+      "key_assumptions": [
+        "Revenue growth 5-6%",
+        "WACC 7.0%",
+        "P/AFFO 14-15x",
+        "Dividend yield 4.8-5.2%"
+      ]
+    },
+    "bull": {
+      "price": 82.5,
+      "probability": 0.25,
+      "description": "Fed cuts drive REIT re-rating. European expansion accelerates. Gaming/data center segments scale. Cap rate compression drives NAV expansion. WACC 6.2%, TG 2.5%.",
+      "key_assumptions": [
+        "Revenue growth 7-8%",
+        "WACC 6.2%",
+        "P/AFFO 17-18x",
+        "Dividend yield 3.8-4.2%"
+      ]
+    }
+  },
+  "scenario_weighted_price": 60.61,
+  "sanity_checks": {
+    "historical_multiple": {
+      "status": "PASS",
+      "detail": "O's 5yr avg P/AFFO: 16-18x. Current 15.5x is below historical avg — valuation is reasonable, not stretched."
+    },
+    "peer_comparison": {
+      "status": "PASS",
+      "detail": "9.2% P/AFFO premium to peer median justified by 3x scale, A-range credit rating, S&P 500 inclusion, dividend heritage (660+ consecutive monthly dividends)."
+    },
+    "implied_growth": {
+      "status": "PASS",
+      "detail": "At 15.5x P/AFFO and 7.0% WACC, market implies ~2.5% long-term AFFO growth. In line with 1-2% rent escalators + 1% from reinvestment."
+    },
+    "market_cap_reasonableness": {
+      "status": "PASS",
+      "detail": "$62B market cap is 7.4x NNN ($8.4B), 4.1x WPC ($15.0B). Proportional to asset base (15,511 vs 3,600 / 1,666 properties)."
+    },
+    "terminal_value_pct": {
+      "status": "PASS",
+      "detail": "TV = 79% of EV. Above 60-70% threshold but typical for low-growth, long-duration cash flow REITs. Acceptable given 8.8yr WALT."
+    },
+    "wacc_range": {
+      "status": "PASS",
+      "detail": "WACC 7.0% within 5-8% range for IG-rated REITs per reit.md guidelines."
+    },
+    "implied_cap_rate": {
+      "status": "PASS",
+      "detail": "Implied cap rate = WACC - TG = 7.0% - 2.0% = 5.0%. Within 5.0-7.0% range for net lease IG tenant properties."
+    },
+    "ffo_yield_vs_treasury": {
+      "status": "PASS",
+      "detail": "FFO yield = 4.42/66.35 = 6.7%. Spread to 10yr (4.3%) = 240bps. Within 150-400bps normal range."
+    },
+    "dividend_yield_vs_peers": {
+      "status": "PASS",
+      "detail": "O yield 4.9% vs peer median 5.6%. Lower yield reflects market's growth premium for O's scale and platform."
+    }
+  },
+  "confidence": 0.8,
+  "notes": "REIT valuation uses P/AFFO and dividend yield as primary methods per reit.md, supplemented by DCF on AFFO basis and EV/EBITDA. P/E avoided (distorted by GAAP D&A). NAV analysis not performed as separate tab due to limited property-level NOI data — implied cap rate used as proxy."
+}

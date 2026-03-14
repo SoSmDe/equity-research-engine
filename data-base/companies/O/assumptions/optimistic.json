@@ -1,0 +1,51 @@
+{
+  "scenario": "optimistic",
+  "ticker": "O",
+  "generated_at": "2026-03-04T12:00:00Z",
+  "projection_years": 5,
+  "revenue_growth": [0.08, 0.07, 0.06, 0.06, 0.05],
+  "ebitda_margin": [0.82, 0.83, 0.84, 0.85, 0.85],
+  "capex_pct_revenue": [0.008, 0.008, 0.008, 0.008, 0.008],
+  "da_pct_revenue": [0.42, 0.41, 0.40, 0.39, 0.38],
+  "working_capital_pct_revenue": [0.020, 0.020, 0.020, 0.020, 0.020],
+  "tax_rate": [0.02, 0.02, 0.02, 0.02, 0.02],
+  "interest_rate_on_debt": 0.038,
+  "wacc": {
+    "risk_free_rate": {"value": 0.038, "source": "10Y Treasury declines to 3.8% as Fed eases"},
+    "equity_risk_premium": {"value": 0.050, "source": "Normalized ERP in lower-rate environment"},
+    "beta": {"value": 0.70, "source": "Lower beta as REIT sector re-rates positively"},
+    "size_premium": {"value": 0.0, "source": "Mega-cap"},
+    "cost_of_equity": 0.073,
+    "cost_of_debt_pretax": {"value": 0.038, "source": "Refinancing at lower rates, A-range credit advantage"},
+    "tax_rate_for_wacc": 0.02,
+    "cost_of_debt_aftertax": 0.037,
+    "debt_weight": {"value": 0.300, "source": "Lower debt weight as equity value increases"},
+    "equity_weight": 0.700,
+    "wacc_calculated": 0.062
+  },
+  "terminal_growth": 0.025,
+  "reit_specific_assumptions": {
+    "affo_per_share_growth": [0.04, 0.04, 0.035, 0.035, 0.030],
+    "occupancy_rate": [0.990, 0.992, 0.993, 0.993, 0.995],
+    "same_store_noi_growth": [0.020, 0.025, 0.025, 0.025, 0.025],
+    "annual_investment_volume_mm": [10000, 9000, 8500, 8000, 7500],
+    "initial_yield_on_acquisitions": [0.075, 0.073, 0.072, 0.070, 0.070],
+    "credit_loss_bps": [35, 25, 20, 20, 15],
+    "dividend_per_share_growth": [0.035, 0.035, 0.030, 0.030, 0.030],
+    "affo_payout_ratio": [0.740, 0.740, 0.745, 0.750, 0.750]
+  },
+  "catalysts": [
+    "Fed rate cuts create tailwind for REIT valuations and lower cost of capital",
+    "European expansion accelerates with higher-yielding opportunities (+50-100bps cap rate spread)",
+    "Gaming/data center segment scales rapidly, proving new addressable markets",
+    "Cap rate compression on existing portfolio drives NAV expansion",
+    "Potential index weight increase as REIT sector re-rates"
+  ],
+  "rationale": {
+    "revenue_growth": "8% in 2026E reflecting $10B acquisition volume in favorable rate environment. Gaming and data center segments drive incremental growth. Organic growth 2-2.5%.",
+    "ebitda_margin": "Expanding from 82% to 85%. Lower refinancing costs, declining credit losses, and full realization of Spirit integration synergies.",
+    "wacc": "6.2% — lower 10yr rate (3.8%), normalized ERP (5.0%), lower beta (0.70). Reflects REIT-friendly rate environment with Fed easing.",
+    "terminal_growth": "2.5% — in line with nominal GDP growth. Justified by contractual rent escalators (1-2%) + portfolio quality improvement over time."
+  },
+  "confidence": 0.65
+}

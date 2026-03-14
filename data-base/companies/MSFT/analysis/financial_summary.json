@@ -1,0 +1,287 @@
+{
+  "ticker": "MSFT",
+  "calculated_at": "2026-03-05T12:00:00Z",
+  "fiscal_year_end": "June 30",
+  "base_year": "FY2025",
+  "growth": {
+    "revenue_cagr_3yr": 0.1237,
+    "revenue_cagr_3yr_note": "(FY2025/FY2022)^(1/3) - 1 = (281724/198270)^0.333 - 1",
+    "revenue_cagr_5yr": 0.1378,
+    "revenue_cagr_5yr_note": "(FY2025/FY2021)^(1/4) - 1 = (281724/168088)^0.25 - 1; uses FY2021 as oldest available annual base",
+    "ebitda_cagr_3yr": 0.1845,
+    "ebitda_cagr_3yr_note": "(FY2025/FY2022)^(1/3) - 1 = (162681/97843)^0.333 - 1",
+    "ebitda_cagr_5yr": 0.1882,
+    "ebitda_cagr_5yr_note": "(FY2025/FY2021)^(1/4) - 1 = (162681/81602)^0.25 - 1",
+    "net_income_cagr_3yr": 0.1186,
+    "net_income_cagr_3yr_note": "(FY2025/FY2022)^(1/3) - 1 = (101832/72738)^0.333 - 1",
+    "net_income_cagr_5yr": 0.1354,
+    "net_income_cagr_5yr_note": "(FY2025/FY2021)^(1/4) - 1 = (101832/61271)^0.25 - 1",
+    "latest_yoy_revenue_growth": 0.1493,
+    "latest_yoy_revenue_growth_note": "(281724/245122) - 1; FY2025 vs FY2024",
+    "latest_yoy_ebitda_growth": 0.2350,
+    "latest_yoy_ebitda_growth_note": "(162681/131720) - 1; FY2025 vs FY2024",
+    "latest_yoy_net_income_growth": 0.1554,
+    "latest_yoy_net_income_growth_note": "(101832/88136) - 1; FY2025 vs FY2024",
+    "growth_quality": "Predominantly organic. The step-up in FY2024 revenue (+15.7%) included Activision Blizzard (closed Oct 2023, ~$7-8B incremental revenue in FY2024). FY2025 growth of 14.9% is substantially organic — Azure consumption, M365 seat expansion, and Copilot ARPU upsell. Revenue CAGR has been consistent at 13-15%, with EBITDA growing faster (18-19% CAGR) due to operating leverage and mix shift toward higher-margin cloud. No meaningful one-time revenue boosters distort the trend.",
+    "revenue_by_year_mm": {
+      "FY2021": 168088,
+      "FY2022": 198270,
+      "FY2023": 211915,
+      "FY2024": 245122,
+      "FY2025": 281724
+    },
+    "ebitda_by_year_mm": {
+      "FY2021": 81602,
+      "FY2022": 97843,
+      "FY2023": 102384,
+      "FY2024": 131720,
+      "FY2025": 162681
+    }
+  },
+  "profitability": {
+    "gross_margin_fy2021": 0.6893,
+    "gross_margin_fy2022": 0.6840,
+    "gross_margin_fy2023": 0.6892,
+    "gross_margin_fy2024": 0.6977,
+    "gross_margin_fy2025": 0.6882,
+    "gross_margin_trend": "stable — tightly ranged at 68.4% to 69.8% over five years; slight uptick in FY2024 (+137bp) from mix shift toward Azure premium tiers, with modest giveback in FY2025 (-95bp) as higher COGS from accelerating data center infrastructure flows through; gross margin stability is structural given high-margin SaaS/cloud mix",
+    "ebitda_margin_fy2021": 0.4855,
+    "ebitda_margin_fy2022": 0.4935,
+    "ebitda_margin_fy2023": 0.4831,
+    "ebitda_margin_fy2024": 0.5373,
+    "ebitda_margin_fy2025": 0.5774,
+    "ebitda_margin_trend": "strongly expanding — +919bp over 5 years (48.6% to 57.7%); driven by SG&A operating leverage (SG&A grew only 2.5% YoY in FY2025 vs. 14.9% revenue growth); brief compression in FY2023 due to headcount additions post-COVID, then accelerating expansion in FY2024-FY2025 as AI mix and scale kick in; EBITDA margin expansion masks the growing D&A burden from capex (D&A +53% YoY in FY2025)",
+    "net_margin_fy2021": 0.3645,
+    "net_margin_fy2022": 0.3669,
+    "net_margin_fy2023": 0.3415,
+    "net_margin_fy2024": 0.3597,
+    "net_margin_fy2025": 0.3614,
+    "net_margin_trend": "stable — compressed in FY2023 (elevated tax, Activision deal costs), recovered and stable at ~36% in FY2024-FY2025; rising D&A from AI capex is offset by operating leverage in SG&A; net margin stability at this level is exceptional for a company scaling infrastructure at $64B+/year capex",
+    "roic": 0.2392,
+    "roic_note": "FY2025 ROIC from ratios.json; declining from 0.3735 (FY2021) as Invested Capital base expands rapidly with Activision ($75B) and AI capex program; ROIC compression is expected and intentional — management is front-running demand",
+    "roic_trend": {
+      "FY2021": 0.3735,
+      "FY2022": 0.3546,
+      "FY2023": 0.2857,
+      "FY2024": 0.2657,
+      "FY2025": 0.2392
+    },
+    "roic_vs_wacc": "ROIC (23.9%) remains well above estimated WACC of 8.5-9.5% by approximately 1,400-1,500bp. The spread is declining (FY2021: ~2,900bp spread) due to rapid Invested Capital growth, but remains comfortably positive — Microsoft is creating economic value. ROIC will trough near FY2026-FY2027 as Activision intangibles amortize and AI capex peaks; expected recovery to 25-27% by FY2028 as AI revenue scales.",
+    "roe": 0.3328,
+    "roe_trend": {
+      "FY2021": 0.4708,
+      "FY2022": 0.4715,
+      "FY2023": 0.3882,
+      "FY2024": 0.3713,
+      "FY2025": 0.3328
+    },
+    "roa": 0.1872,
+    "roa_trend": {
+      "FY2021": 0.1897,
+      "FY2022": 0.2074,
+      "FY2023": 0.1847,
+      "FY2024": 0.1937,
+      "FY2025": 0.1872
+    }
+  },
+  "cash_flow": {
+    "cfo_fy2025_mm": 136162,
+    "capex_fy2025_mm": 64551,
+    "fcf_fy2025_mm": 71611,
+    "fcf_fy2025_calculation": "CFO ($136,162M) - Capex ($64,551M) = $71,611M",
+    "fcf_yield_pct": 0.0257,
+    "fcf_yield_note": "Based on market cap $3,010B as of 2026-03-05; depressed by AI capex surge — normalized FCF yield (at $110-120B FCF) would be ~3.7-4.0%",
+    "fcf_conversion_pct": 0.4402,
+    "fcf_conversion_note": "FCF ($71,611M) / EBITDA ($162,681M) = 44.0%; significantly below historical levels (FY2021: 68.8%, FY2022: 66.6%) due to capex surge; FCF conversion will recover as capex stabilizes",
+    "fcf_by_year_mm": {
+      "FY2021": 56118,
+      "FY2022": 65149,
+      "FY2023": 59475,
+      "FY2024": 74071,
+      "FY2025": 71611
+    },
+    "fcf_conversion_by_year": {
+      "FY2021": 0.688,
+      "FY2022": 0.666,
+      "FY2023": 0.581,
+      "FY2024": 0.562,
+      "FY2025": 0.440
+    },
+    "capex_pct_revenue": 0.2291,
+    "capex_pct_revenue_note": "$64,551M / $281,724M = 22.9%; up from 18.1% in FY2024 and 13.3% in FY2023; dramatic intensification driven by AI infrastructure",
+    "capex_by_year_mm": {
+      "FY2021": 20622,
+      "FY2022": 23886,
+      "FY2023": 28107,
+      "FY2024": 44477,
+      "FY2025": 64551
+    },
+    "capex_pct_revenue_by_year": {
+      "FY2021": 0.1227,
+      "FY2022": 0.1205,
+      "FY2023": 0.1327,
+      "FY2024": 0.1814,
+      "FY2025": 0.2291
+    },
+    "capex_trend": "AI infrastructure surge — capex has nearly tripled from FY2021 ($20.6B) to FY2025 ($64.6B), with FY2024→FY2025 up 45.2% YoY. Management has guided FY2026 capex growth to exceed FY2025 rate, implying FY2026 capex of $80-90B+. Composition: ~60-65% data center construction and leases; ~25-30% server and network equipment (NVIDIA GB300 clusters). The capex is supply-constrained investment — Azure AI demand materially exceeds current supply. D&A is accelerating with a 2-5 year lag ($34.2B in FY2025 vs. $22.3B in FY2024, +53% YoY), which will continue rising through FY2027+.",
+    "cfo_vs_net_income_ratio": 1.337,
+    "cfo_vs_net_income_ratio_note": "CFO ($136,162M) / Net Income ($101,832M) = 1.34x; indicates high earnings quality — operating cash flow materially exceeds reported earnings due to D&A add-back ($34.2B) and SBC ($12.0B)"
+  },
+  "leverage": {
+    "total_debt_fy2025_mm": 43151,
+    "total_debt_components": {
+      "short_term_debt_mm": 2999,
+      "long_term_debt_mm": 40152
+    },
+    "cash_fy2025_mm": 94565,
+    "cash_components": {
+      "cash_and_equivalents_mm": 30242,
+      "short_term_investments_mm": 64323
+    },
+    "net_debt_mm": -51414,
+    "net_debt_note": "Net cash position of $51.4B ($43.2B debt minus $94.6B cash/investments); Microsoft is net cash positive — one of only a handful of AAA-rated companies globally",
+    "net_debt_ebitda": -0.316,
+    "net_debt_ebitda_note": "-$51,414M / $162,681M = -0.32x; substantially net cash; from ratios.json FY2025 shows net_debt_ebitda = 0.02x which uses a slightly different net debt calculation (likely excludes some short-term investments); using total_cash definition here",
+    "gross_debt_ebitda": 0.265,
+    "gross_debt_ebitda_note": "$43,151M / $162,681M = 0.27x; very low gross leverage",
+    "interest_coverage": 53.9,
+    "interest_coverage_note": "EBIT ($128,528M) / Interest Expense ($2,385M) = 53.9x; essentially zero default risk; interest expense is immaterial relative to earnings power",
+    "debt_maturity_commentary": "Microsoft's debt profile is long-duration, investment-grade (AAA rated by Moody's and S&P — one of two US companies with AAA). Typical issuance is 10-30 year senior notes at sub-3% coupons. Net debt repayment of $1.2B in FY2025 (debt issued $2.1B, repaid $3.2B). The company has no meaningful refinancing risk and could issue $50B+ in new debt overnight at <4% given its AAA rating. Balance sheet capacity substantially exceeds the $64B+ annual capex requirement.",
+    "leverage_by_year": {
+      "FY2021": {"net_debt_ebitda": -0.61, "gross_debt_ebitda": 0.68},
+      "FY2022": {"net_debt_ebitda": -0.59, "gross_debt_ebitda": 0.51},
+      "FY2023": {"net_debt_ebitda": -0.67, "gross_debt_ebitda": 0.46},
+      "FY2024": {"net_debt_ebitda": 0.39, "gross_debt_ebitda": 0.39},
+      "FY2025": {"net_debt_ebitda": 0.02, "gross_debt_ebitda": 0.27}
+    },
+    "leverage_note_fy2024": "FY2024 net debt/EBITDA turned briefly positive (0.39x) because $75B Activision acquisition depleted cash; quickly recovered to near-zero by FY2025 as FCF rebuilt cash balance"
+  },
+  "capital_allocation": {
+    "dividends_fy2025_mm": 24082,
+    "buybacks_fy2025_mm": 18420,
+    "total_return_to_shareholders_mm": 42502,
+    "acquisitions_fy2025_mm": 5978,
+    "capex_fy2025_mm": 64551,
+    "total_capital_deployed_mm": 113031,
+    "payout_ratio": 0.2366,
+    "payout_ratio_note": "Dividends ($24,082M) / Net Income ($101,832M) = 23.7%; conservative payout ratio leaves room for buybacks and capex",
+    "fcf_return_ratio": 0.5935,
+    "fcf_return_ratio_note": "Total shareholder return ($42,502M) / FCF ($71,611M) = 59.3%; rest of FCF goes to acquisitions and residual cash build",
+    "buyback_yield": 0.0061,
+    "buyback_yield_note": "$18,420M / $3,010,000M market cap = 0.61%; buyback pace has moderated significantly from FY2022 ($32.7B) due to AI capex requirements; shares diluted very modestly from 7,608M (FY2021) to 7,465M (FY2025) — only 2% net reduction in 4 years",
+    "dividend_per_share_trend": "Microsoft has grown dividends consistently for 15+ consecutive years; FY2025 dividends of $24.1B vs. $16.5B in FY2021 (+46% over 5 years)",
+    "capital_allocation_commentary": "Microsoft is in an explicit 'investment phase': $64.6B capex is the priority allocation, with shareholder returns ($42.5B) still substantial but secondary. Buybacks have been intentionally slowed (from $32.7B FY2022 to $18.4B FY2025) to fund AI infrastructure. Management has been transparent that FY2026 capex will accelerate. The framework is sensible: invest aggressively while the Azure AI demand surge is capacity-constrained, return capital as FCF grows into the capex normalization phase (expected FY2027-FY2028)."
+  },
+  "earnings_quality": {
+    "cfo_to_net_income_ratio": 1.337,
+    "cfo_to_net_income_by_year": {
+      "FY2021": 1.252,
+      "FY2022": 1.224,
+      "FY2023": 1.211,
+      "FY2024": 1.345,
+      "FY2025": 1.337
+    },
+    "accruals_assessment": "Low accruals — CFO/NI ratio consistently above 1.2x indicates earnings are cash-backed. The ratio has been stable and high across all years, suggesting no material earnings manipulation through revenue recognition or expense deferral. Non-cash charges are transparent: SBC ($12.0B FY2025), D&A ($34.2B), and deferred revenue movements are clearly disclosed.",
+    "one_time_items": "FY2024 included $2.9B Activision deal costs (financing fees, integration). FY2025 other_income_expense_net was -$4.9B vs. -$1.6B in FY2024 — includes investment fair value adjustments and FX; not recurring. Tax rates have been broadly stable at 17-18% (FY2025: 17.6%) with no aggressive tax sheltering.",
+    "deferred_revenue_health": "Deferred revenue (current) grew from $41.5B (FY2021) to $64.6B (FY2025) — growing in line with revenue; healthy sign that customers are prepaying for multi-year contracts; Commercial RPO reached $315B at FY2025 year-end (surged to $625B in Q2 FY2026 with OpenAI Azure commitment); provides exceptional revenue visibility",
+    "sbc_as_pct_revenue": 0.0425,
+    "sbc_note": "SBC of $12.0B is 4.25% of revenue — elevated for a mature company but declining as percentage (6.0% in FY2021 → 4.25% in FY2025); non-cash dilution is manageable given buyback program",
+    "assessment": "Exceptional earnings quality. Microsoft's reported earnings are conservative — operating cash flow of $136B substantially exceeds net income of $102B. Revenue is predominantly subscription/consumption-based with contractual backlog. Deferred revenue growing with the business indicates healthy pre-payment culture. No significant restatement risk or aggressive accounting identified. CFO/NI ratio of 1.34x is among the highest in large-cap software — comparable to Oracle and above Google (1.15-1.25x)."
+  },
+  "quarterly_trend": {
+    "last_4_quarters": [
+      {
+        "period": "Q3 FY2025",
+        "end_date": "2025-03-31",
+        "revenue_mm": 70066,
+        "yoy_growth": 0.132,
+        "qoq_growth": null,
+        "net_income_mm": 25824,
+        "cfo_mm": 37044,
+        "fcf_mm": 20299,
+        "capex_mm": 16745
+      },
+      {
+        "period": "Q4 FY2025",
+        "end_date": "2025-06-30",
+        "revenue_mm": 76441,
+        "yoy_growth": 0.151,
+        "qoq_growth": 0.091,
+        "net_income_mm": 27233,
+        "cfo_mm": 42647,
+        "fcf_mm": 25568,
+        "capex_mm": 17079
+      },
+      {
+        "period": "Q1 FY2026",
+        "end_date": "2025-09-30",
+        "revenue_mm": 77673,
+        "yoy_growth": 0.161,
+        "qoq_growth": 0.016,
+        "net_income_mm": 27747,
+        "cfo_mm": 45057,
+        "fcf_mm": 25663,
+        "capex_mm": 19394
+      },
+      {
+        "period": "Q2 FY2026",
+        "end_date": "2025-12-31",
+        "revenue_mm": 81273,
+        "yoy_growth": 0.151,
+        "qoq_growth": 0.047,
+        "net_income_mm": 38458,
+        "net_income_note": "Q2 FY2026 NI elevated by $9.97B other_income item (likely investment gain); underlying NI ~$28-30B",
+        "cfo_mm": 35758,
+        "fcf_mm": 5882,
+        "fcf_note": "Q2 FCF unusually low at $5.9B due to $29.9B capex spike (likely includes large data center pre-payment or equipment batch); annualized run-rate capex accelerating",
+        "capex_mm": 29876
+      }
+    ],
+    "ttm_revenue_mm": 305453,
+    "ttm_revenue_calculation": "Q3 FY2025 + Q4 FY2025 + Q1 FY2026 + Q2 FY2026 = 70066+76441+77673+81273",
+    "sequential_growth": "Revenue trend is consistent and accelerating on a YoY basis (13.2% in Q3 FY2025, 15.1% in Q4 FY2025, 16.1% in Q1 FY2026, 15.1% in Q2 FY2026). Sequential QoQ growth shows normal seasonality: strong Q4 (fiscal June quarter) and Q2 (December quarter) are typical for enterprise software with annual contract renewals and calendar year-end spending. Capex is accelerating sharply — Q2 FY2026 capex of $29.9B implies annualized run-rate of ~$100B+, confirming management guidance of accelerating investment.",
+    "yoy_acceleration": "YoY revenue growth has been broadly stable-to-accelerating at 13-16%, with Azure AI being the primary driver of the upper end. The deceleration to 15.1% in Q2 FY2026 from 16.1% in Q1 FY2026 is within normal variance and should not be read as a trend change."
+  },
+  "vs_peers": {
+    "peer_group": ["GOOGL", "AMZN", "ORCL", "CRM", "SAP", "ADBE"],
+    "revenue_growth_yoy_msft": 0.1493,
+    "revenue_growth_yoy_peer_median": 0.1179,
+    "revenue_growth_percentile": "above median — MSFT 14.9% vs. peer median 11.8%; ranks 2nd in peer group behind GOOGL (15.1%); ahead of AMZN (12.4%), ORCL (12.0%), SAP (12.6%), CRM (9.0%), ADBE (11.0%)",
+    "ebitda_margin_msft": 0.5774,
+    "ebitda_margin_peer_median": 0.3308,
+    "ebitda_margin_percentile": "significant premium — MSFT 57.7% vs. peer median 33.1%; highest EBITDA margin in peer group by a wide margin (~2,400bp above GOOGL which is #2 at 37.3%); reflects unique combination of high-margin SaaS (M365) + cloud scale + operating leverage",
+    "fcf_yield_msft": 0.0257,
+    "fcf_yield_peer_median": 0.0316,
+    "fcf_yield_percentile": "below median — MSFT FCF yield of 2.57% vs. peer median 3.16%; ranks 4th of 7; FCF yield is artificially depressed by AI capex surge (normalized FCF yield ~3.7-4.0%); ADBE (8.9%) and CRM (8.1%) have higher FCF yields but far smaller absolute scale",
+    "roic_msft": 0.2392,
+    "roic_peer_median": 0.2205,
+    "roic_percentile": "above median — MSFT ROIC 23.9% vs. peer median 22.1%; ranks 3rd behind ADBE (58.8%) and GOOGL (31.2%); ROIC has declined from 37.4% (FY2021) as Activision acquisition and AI capex expand the invested capital base; still comfortably above WACC",
+    "gross_margin_msft": 0.6882,
+    "gross_margin_peer_median": 0.6415,
+    "gross_margin_percentile": "above median — MSFT 68.8% vs. peer median 64.2%; below ADBE (89.3%) and CRM (77.7%) which are pure-SaaS, but significantly above Amazon (50.3%) which dilutes gross margin with retail/logistics COGS",
+    "summary": "Microsoft is the standout EBITDA margin leader among large-cap technology peers — a 57.7% EBITDA margin at $282B revenue scale is extraordinary and reflects the operating leverage of its subscription model. Revenue growth is above median despite the massive revenue base. The only metric where MSFT appears inferior is current FCF yield, but this is a deliberate capex-cycle artifact rather than a structural weakness. ROIC remains above WACC and above peer median. Microsoft trades at a premium (EV/EBITDA 17.4x vs. peer median 18.7x — actually at a discount on this metric, reflecting the capex overhang narrative), which is partially justified by its margin superiority and growth at scale."
+  },
+  "working_capital": {
+    "receivables_fy2025_mm": 69905,
+    "receivables_days": 90.6,
+    "receivables_days_note": "DSO = 69905 / (281724/365) = 90.6 days; elevated vs. FY2021 (82.6 days) reflecting longer enterprise contract payment cycles and growing RPO balance; not a concern",
+    "inventory_fy2025_mm": 938,
+    "inventory_days": 3.9,
+    "inventory_days_note": "Immaterial — Microsoft is primarily a software/services company; minimal physical inventory (Surface hardware components)",
+    "accounts_payable_fy2025_mm": 27724,
+    "payable_days": 115.2,
+    "payable_days_note": "DPO = 27724 / (87831/365) = 115.2 days; long payment terms to suppliers is a sign of Microsoft's purchasing power; DPO expanded from 105.9 days (FY2021) as capex scale creates leverage over data center suppliers and hardware vendors",
+    "deferred_revenue_current_fy2025_mm": 64555,
+    "deferred_revenue_note": "Deferred revenue of $64.6B (current) represents prepaid annual subscription contracts; a liability on the balance sheet but a quality indicator — enterprises are prepaying Microsoft, not the reverse",
+    "cash_conversion_cycle": "Negative — Microsoft collects deferred subscription payments upfront (negative CCC typical for SaaS businesses)"
+  },
+  "confidence": 0.92,
+  "data_sources": {
+    "financials": "data-base/companies/MSFT/raw_data/financials.json",
+    "ratios": "data-base/companies/MSFT/raw_data/ratios.json",
+    "peers": "data-base/companies/MSFT/raw_data/peers.json",
+    "business_model": "data-base/companies/MSFT/analysis/business_model.json"
+  },
+  "phase": "phase5-analysis",
+  "generated_at": "2026-03-05T12:00:00Z"
+}

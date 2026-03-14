@@ -1,0 +1,66 @@
+{
+  "ticker": "DLR",
+  "collected_at": "2026-03-04T12:00:00Z",
+  "sources": {
+    "financials": [
+      {"name": "Stock Analysis (S&P Global Market Intelligence)", "url": "stockanalysis.com/stocks/dlr/financials", "data_type": "IS/BS/CF annual + quarterly"},
+      {"name": "Digital Realty Q4 2025 Earnings Release", "url": "investor.digitalrealty.com", "data_type": "Q4 2025 results, FY2025 summary"},
+      {"name": "Digital Realty Q3 2025 Earnings Release", "url": "investor.digitalrealty.com", "data_type": "Q3 2025 quarterly detail, FFO/AFFO"},
+      {"name": "SEC 10-K (Dec 31, 2024)", "url": "sec.gov", "data_type": "Full year 2024 audited financials"},
+      {"name": "REIT Notes", "url": "reitnotes.com/reit/Digital-Realty-Trust", "data_type": "FFO/AFFO per share, P/FFO history, payout ratios"}
+    ],
+    "ratios": [
+      {"name": "Stock Analysis Statistics", "url": "stockanalysis.com/stocks/dlr/statistics", "data_type": "Current valuation multiples, profitability, leverage"}
+    ],
+    "peers": [
+      {"name": "Stock Analysis Statistics (per peer)", "url": "stockanalysis.com/stocks/{ticker}/statistics", "data_type": "Market cap, EV, multiples, margins"},
+      {"name": "Yahoo Finance", "url": "finance.yahoo.com", "data_type": "Supplemental peer data"},
+      {"name": "Equinix Investor Relations", "url": "investor.equinix.com", "data_type": "Revenue, EBITDA, guidance"}
+    ]
+  },
+  "completeness": {
+    "financials": {
+      "annual_years": 5,
+      "quarterly_periods": 4,
+      "is_complete": true,
+      "bs_complete": true,
+      "cf_complete": true,
+      "reit_metrics_included": true,
+      "notes": "FFO/AFFO per share included for all annual periods + Q3-Q4 2025. 2020 data partially estimated from Q4 2020 earnings PR and SEC filings."
+    },
+    "ratios": {
+      "valuation_complete": true,
+      "profitability_complete": true,
+      "leverage_complete": true,
+      "per_share_complete": true,
+      "historical_years": 5,
+      "notes": "FCF yield and FCF conversion not available from primary source. P/FFO used as primary REIT valuation metric."
+    },
+    "peers": {
+      "total_peers": 5,
+      "peers_with_ev_ebitda": 5,
+      "complete_data_peers": 5,
+      "percentiles_calculated": true,
+      "notes": "ROE/Debt-Equity unavailable for IRM, SBAC, CCI due to negative book equity (common for infrastructure REITs). FCF yield unavailable for all peers."
+    }
+  },
+  "quality_score": 0.82,
+  "missing_fields": [
+    "fcf_yield (DLR and all peers — not reported by primary source)",
+    "fcf_conversion (not available)",
+    "roic for peers (not available for most infrastructure REITs)",
+    "2020 annual data partially estimated (BS totals, CF detail)",
+    "Q1/Q2 2025 FFO/AFFO per share not available at quarterly level"
+  ],
+  "data_freshness": {
+    "most_recent_annual": "FY2024 (10-K filed Feb 2025)",
+    "most_recent_quarterly": "Q4 2025 (reported Feb 2026)",
+    "peer_data_as_of": "2026-03-04 (market data), TTM financials"
+  },
+  "reit_notes": {
+    "primary_earnings_metric": "Core FFO per share (not GAAP EPS)",
+    "primary_valuation_metric": "P/FFO (not P/E)",
+    "dividend_coverage": "FFO payout ratio 73.9%, AFFO payout ratio 69.3%",
+    "depreciation_note": "GAAP Net Income significantly depressed by D&A on real estate assets; FFO adds back real estate D&A"
+  }
+}

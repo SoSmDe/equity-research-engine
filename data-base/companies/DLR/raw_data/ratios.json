@@ -1,0 +1,174 @@
+{
+  "ticker": "DLR",
+  "as_of": "2026-03-04",
+  "current": {
+    "valuation": {
+      "ev_ebitda": 28.47,
+      "p_e": 49.75,
+      "p_ffo": 27.15,
+      "p_cf": 25.85,
+      "ev_revenue": 13.02,
+      "ev_fcf": null
+    },
+    "profitability": {
+      "gross_margin": 0.5516,
+      "ebitda_margin": 0.4571,
+      "net_margin": 0.2152,
+      "roic": 0.0193,
+      "roe": 0.0547,
+      "roa": 0.0118
+    },
+    "leverage": {
+      "debt_ebitda": 6.99,
+      "net_debt_ebitda": 4.90,
+      "interest_coverage": 1.41,
+      "debt_equity": 0.82
+    },
+    "efficiency": {
+      "fcf_yield": null,
+      "fcf_conversion": null,
+      "asset_turnover": 0.12
+    },
+    "per_share": {
+      "eps": 1.61,
+      "core_ffo_ps": 7.39,
+      "affo_ps": 6.11,
+      "cfps": 6.91,
+      "fcfps": null,
+      "bvps": 67.44,
+      "dps": 4.88
+    }
+  },
+  "historical": {
+    "2024": {
+      "valuation": {
+        "ev_ebitda": 29.3,
+        "p_e": 104.8,
+        "p_ffo": 29.3,
+        "ev_revenue": 13.0
+      },
+      "profitability": {
+        "gross_margin": 0.551,
+        "ebitda_margin": 0.442,
+        "net_margin": 0.111,
+        "roe": 0.026,
+        "roa": 0.013
+      },
+      "leverage": {
+        "debt_ebitda": 6.99,
+        "net_debt_ebitda": 5.37,
+        "debt_equity": 0.72
+      },
+      "per_share": {
+        "eps": 1.61,
+        "core_ffo_ps": 6.71,
+        "affo_ps": 6.11,
+        "dps": 4.88
+      }
+    },
+    "2023": {
+      "valuation": {
+        "ev_ebitda": 24.8,
+        "p_e": 47.0,
+        "p_ffo": 22.0,
+        "ev_revenue": 10.9
+      },
+      "profitability": {
+        "gross_margin": 0.540,
+        "ebitda_margin": 0.438,
+        "net_margin": 0.174,
+        "roe": 0.045,
+        "roa": 0.022
+      },
+      "leverage": {
+        "debt_ebitda": 7.37,
+        "net_debt_ebitda": 6.69,
+        "debt_equity": 0.84
+      },
+      "per_share": {
+        "eps": 2.88,
+        "core_ffo_ps": 6.58,
+        "affo_ps": 6.07,
+        "dps": 4.88
+      }
+    },
+    "2022": {
+      "valuation": {
+        "ev_ebitda": 20.2,
+        "p_e": 89.6,
+        "p_ffo": 16.1,
+        "ev_revenue": 9.6
+      },
+      "profitability": {
+        "gross_margin": 0.547,
+        "ebitda_margin": 0.475,
+        "net_margin": 0.081,
+        "roe": 0.019,
+        "roa": 0.009
+      },
+      "leverage": {
+        "debt_ebitda": 7.52,
+        "net_debt_ebitda": 7.45,
+        "debt_equity": 0.85
+      },
+      "per_share": {
+        "eps": 1.11,
+        "core_ffo_ps": 6.70,
+        "affo_ps": 6.10,
+        "dps": 4.88
+      }
+    },
+    "2021": {
+      "valuation": {
+        "ev_ebitda": 24.5,
+        "p_e": 27.5,
+        "p_ffo": 28.3,
+        "ev_revenue": 12.6
+      },
+      "profitability": {
+        "gross_margin": 0.568,
+        "ebitda_margin": 0.515,
+        "net_margin": 0.381,
+        "roe": 0.092,
+        "roa": 0.047
+      },
+      "leverage": {
+        "debt_ebitda": 5.82,
+        "net_debt_ebitda": 5.75,
+        "debt_equity": 0.73
+      },
+      "per_share": {
+        "eps": 5.94,
+        "core_ffo_ps": 6.46,
+        "affo_ps": 6.25,
+        "dps": 4.64
+      }
+    },
+    "2020": {
+      "valuation": {
+        "ev_ebitda": 23.4,
+        "p_e": 103.5,
+        "p_ffo": 26.8,
+        "ev_revenue": 12.2
+      },
+      "profitability": {
+        "gross_margin": 0.565,
+        "ebitda_margin": 0.522,
+        "net_margin": 0.093,
+        "roe": 0.020,
+        "roa": 0.010
+      },
+      "leverage": {
+        "debt_ebitda": 6.70,
+        "net_debt_ebitda": 6.64,
+        "debt_equity": 0.74
+      },
+      "per_share": {
+        "eps": 1.37,
+        "core_ffo_ps": 6.16,
+        "affo_ps": 5.85,
+        "dps": 4.48
+      }
+    }
+  }
+}

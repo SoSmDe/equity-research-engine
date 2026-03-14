@@ -1,0 +1,330 @@
+{
+  "ticker": "DLR",
+  "currency": "USD",
+  "units": "millions",
+  "annual": [
+    {
+      "year": 2024,
+      "income_statement": {
+        "revenue": 5435,
+        "cogs": 2440,
+        "gross_profit": 2995,
+        "sga": 558,
+        "ebitda": 2403,
+        "da": 1697,
+        "ebit": 637,
+        "interest_expense": 453,
+        "ebt": 643,
+        "tax": 55,
+        "net_income": 602,
+        "eps_diluted": 1.61,
+        "shares_diluted_mm": 332,
+        "ffo_per_share": 6.71,
+        "affo_per_share": 6.11,
+        "core_ffo_per_share": 6.71
+      },
+      "balance_sheet": {
+        "cash": 3871,
+        "receivables": 1549,
+        "inventory": 0,
+        "total_current_assets": 5800,
+        "ppe_net": 25261,
+        "goodwill": 8929,
+        "intangibles": 1974,
+        "total_assets": 45284,
+        "payables": 1969,
+        "short_term_debt": 1261,
+        "total_current_liabilities": 4450,
+        "long_term_debt": 15541,
+        "total_liabilities": 22108,
+        "equity": 23176
+      },
+      "cash_flow": {
+        "cfo": 2261,
+        "capex": -2832,
+        "acquisitions": -508,
+        "cfi": -1906,
+        "debt_issued": 3871,
+        "debt_repaid": -3834,
+        "dividends": -1633,
+        "buybacks": 0,
+        "cff": -355,
+        "net_change_cash": 2240,
+        "fcf": 2547
+      }
+    },
+    {
+      "year": 2023,
+      "income_statement": {
+        "revenue": 5447,
+        "cogs": 2503,
+        "gross_profit": 2944,
+        "sga": 558,
+        "ebitda": 2386,
+        "da": 1618,
+        "ebit": 698,
+        "interest_expense": 438,
+        "ebt": 1026,
+        "tax": 76,
+        "net_income": 949,
+        "eps_diluted": 2.88,
+        "shares_diluted_mm": 309,
+        "ffo_per_share": 6.58,
+        "affo_per_share": 6.07,
+        "core_ffo_per_share": 6.58
+      },
+      "balance_sheet": {
+        "cash": 1625,
+        "receivables": 1576,
+        "inventory": 0,
+        "total_current_assets": 3500,
+        "ppe_net": 25532,
+        "goodwill": 9240,
+        "intangibles": 2283,
+        "total_assets": 44113,
+        "payables": 2012,
+        "short_term_debt": 1137,
+        "total_current_liabilities": 4200,
+        "long_term_debt": 16445,
+        "total_liabilities": 23117,
+        "equity": 20996
+      },
+      "cash_flow": {
+        "cfo": 1635,
+        "capex": -3526,
+        "acquisitions": -52,
+        "cfi": -1115,
+        "debt_issued": 3740,
+        "debt_repaid": -3406,
+        "dividends": -1521,
+        "buybacks": 0,
+        "cff": 966,
+        "net_change_cash": 1486,
+        "fcf": 1494
+      }
+    },
+    {
+      "year": 2022,
+      "income_statement": {
+        "revenue": 4678,
+        "cogs": 2118,
+        "gross_profit": 2560,
+        "sga": 487,
+        "ebitda": 2223,
+        "da": 1499,
+        "ebit": 648,
+        "interest_expense": 299,
+        "ebt": 412,
+        "tax": 32,
+        "net_income": 378,
+        "eps_diluted": 1.11,
+        "shares_diluted_mm": 298,
+        "ffo_per_share": 6.70,
+        "affo_per_share": 6.10,
+        "core_ffo_per_share": 6.70
+      },
+      "balance_sheet": {
+        "cash": 142,
+        "receivables": 1351,
+        "inventory": 0,
+        "total_current_assets": 1800,
+        "ppe_net": 25008,
+        "goodwill": 9208,
+        "intangibles": 2846,
+        "total_assets": 41485,
+        "payables": 1760,
+        "short_term_debt": 217,
+        "total_current_liabilities": 3000,
+        "long_term_debt": 16489,
+        "total_liabilities": 21863,
+        "equity": 19622
+      },
+      "cash_flow": {
+        "cfo": 1659,
+        "capex": -2643,
+        "acquisitions": -1930,
+        "cfi": -4699,
+        "debt_issued": 8301,
+        "debt_repaid": -4857,
+        "dividends": -1451,
+        "buybacks": 0,
+        "cff": 3040,
+        "net_change_cash": -1,
+        "fcf": 1827
+      }
+    },
+    {
+      "year": 2021,
+      "income_statement": {
+        "revenue": 4490,
+        "cogs": 1941,
+        "gross_profit": 2549,
+        "sga": 453,
+        "ebitda": 2312,
+        "da": 1403,
+        "ebit": 822,
+        "interest_expense": 294,
+        "ebt": 1820,
+        "tax": 73,
+        "net_income": 1709,
+        "eps_diluted": 5.94,
+        "shares_diluted_mm": 283,
+        "ffo_per_share": 6.54,
+        "affo_per_share": 6.25,
+        "core_ffo_per_share": 6.46
+      },
+      "balance_sheet": {
+        "cash": 143,
+        "receivables": 1219,
+        "inventory": 0,
+        "total_current_assets": 1650,
+        "ppe_net": 22034,
+        "goodwill": 7937,
+        "intangibles": 2508,
+        "total_assets": 36370,
+        "payables": 1544,
+        "short_term_debt": 0,
+        "total_current_liabilities": 2500,
+        "long_term_debt": 13448,
+        "total_liabilities": 17846,
+        "equity": 18524
+      },
+      "cash_flow": {
+        "cfo": 1702,
+        "capex": -2521,
+        "acquisitions": -192,
+        "cfi": -1062,
+        "debt_issued": 4346,
+        "debt_repaid": -3602,
+        "dividends": -1379,
+        "buybacks": -201,
+        "cff": -611,
+        "net_change_cash": 28,
+        "fcf": 1947
+      }
+    },
+    {
+      "year": 2020,
+      "income_statement": {
+        "revenue": 3904,
+        "cogs": 1700,
+        "gross_profit": 2204,
+        "sga": 385,
+        "ebitda": 2037,
+        "da": 1195,
+        "ebit": 738,
+        "interest_expense": 282,
+        "ebt": 530,
+        "tax": 52,
+        "net_income": 363,
+        "eps_diluted": 1.37,
+        "shares_diluted_mm": 271,
+        "ffo_per_share": 6.12,
+        "affo_per_share": 5.85,
+        "core_ffo_per_share": 6.16
+      },
+      "balance_sheet": {
+        "cash": 115,
+        "receivables": 1050,
+        "inventory": 0,
+        "total_current_assets": 1450,
+        "ppe_net": 20950,
+        "goodwill": 7900,
+        "intangibles": 2700,
+        "total_assets": 36078,
+        "payables": 1350,
+        "short_term_debt": 400,
+        "total_current_liabilities": 2400,
+        "long_term_debt": 13250,
+        "total_liabilities": 17600,
+        "equity": 18478
+      },
+      "cash_flow": {
+        "cfo": 1520,
+        "capex": -2100,
+        "acquisitions": -8400,
+        "cfi": -10500,
+        "debt_issued": 7800,
+        "debt_repaid": -3200,
+        "dividends": -1280,
+        "buybacks": 0,
+        "cff": 9020,
+        "net_change_cash": 40,
+        "fcf": 1420
+      }
+    }
+  ],
+  "quarterly": [
+    {
+      "period": "Q1 2025",
+      "income_statement": {
+        "revenue": 1400,
+        "ebitda": 670,
+        "ebit": 228,
+        "net_income": 110,
+        "eps_diluted": 0.27,
+        "shares_diluted_mm": 344.7
+      }
+    },
+    {
+      "period": "Q2 2025",
+      "income_statement": {
+        "revenue": 1481,
+        "ebitda": 682,
+        "ebit": 222,
+        "net_income": 1032,
+        "eps_diluted": 2.94,
+        "shares_diluted_mm": 345.7,
+        "note": "Includes $932M gain on asset sales"
+      }
+    },
+    {
+      "period": "Q3 2025",
+      "income_statement": {
+        "revenue": 1560,
+        "ebitda": 704,
+        "ebit": 208,
+        "net_income": 68,
+        "eps_diluted": 0.15,
+        "shares_diluted_mm": 349.2,
+        "ffo_per_share": 1.65,
+        "affo_per_share": 1.76,
+        "core_ffo_per_share": 1.89
+      }
+    },
+    {
+      "period": "Q4 2025",
+      "income_statement": {
+        "revenue": 1639,
+        "ebitda": 724,
+        "ebit": 232,
+        "net_income": 99,
+        "eps_diluted": 0.24,
+        "shares_diluted_mm": 351.6,
+        "core_ffo_per_share": 1.86
+      }
+    }
+  ],
+  "fy2025_summary": {
+    "revenue": 6110,
+    "net_income": 1310,
+    "core_ffo_per_share": 7.39,
+    "note": "Full year 2025 as reported in Q4 2025 earnings"
+  },
+  "reit_metrics": {
+    "description": "DLR is a REIT — FFO/AFFO are primary earnings metrics, not GAAP Net Income",
+    "p_ffo_history": {
+      "2020": 26.8,
+      "2021": 28.3,
+      "2022": 16.1,
+      "2023": 22.0,
+      "2024": 29.3,
+      "2025_q3": 26.3,
+      "current": 27.2
+    },
+    "dividend_per_share": 4.88,
+    "dividend_yield_pct": 2.74,
+    "ffo_payout_ratio_pct": 73.9,
+    "affo_payout_ratio_pct": 69.3
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ticker": "O",
+  "as_of": "2026-03-04",
+  "current_market_data": {
+    "share_price": 66.35,
+    "market_cap_mm": 61880,
+    "enterprise_value_mm": 89880,
+    "shares_outstanding_mm": 932.4
+  },
+  "valuation": {
+    "ev_ebitda": 19.4,
+    "p_e": 58.4,
+    "p_ffo": 15.0,
+    "p_affo": 15.5,
+    "p_cf": 16.4,
+    "ev_revenue": 15.6,
+    "dividend_yield": 0.049,
+    "notes": "P/E is GAAP-based (high due to D&A). P/FFO and P/AFFO are primary REIT valuation metrics."
+  },
+  "profitability": {
+    "2021": {"gross_margin": 0.936, "ebitda_margin": 0.790, "net_margin": 0.173, "roe": 0.014, "roa": 0.008},
+    "2022": {"gross_margin": 0.932, "ebitda_margin": 0.879, "net_margin": 0.260, "roe": 0.030, "roa": 0.017},
+    "2023": {"gross_margin": 0.922, "ebitda_margin": 0.862, "net_margin": 0.214, "roe": 0.026, "roa": 0.015},
+    "2024": {"gross_margin": 0.928, "ebitda_margin": 0.796, "net_margin": 0.161, "roe": 0.022, "roa": 0.012},
+    "2025": {"gross_margin": 0.926, "ebitda_margin": 0.804, "net_margin": 0.184, "roe": 0.026, "roa": 0.015}
+  },
+  "leverage": {
+    "2021": {"debt_ebitda": 9.39, "net_debt_ebitda": 9.23, "interest_coverage": 5.07, "debt_equity": 0.61},
+    "2022": {"debt_ebitda": 6.16, "net_debt_ebitda": 6.11, "interest_coverage": 6.32, "debt_equity": 0.63},
+    "2023": {"debt_ebitda": 6.12, "net_debt_ebitda": 6.06, "interest_coverage": 4.82, "debt_equity": 0.65},
+    "2024": {"debt_ebitda": 6.25, "net_debt_ebitda": 6.15, "interest_coverage": 4.13, "debt_equity": 0.67},
+    "2025": {"debt_ebitda": 6.23, "net_debt_ebitda": 6.14, "interest_coverage": 4.07, "debt_equity": 0.72}
+  },
+  "efficiency": {
+    "affo_yield": 0.063,
+    "affo_conversion": 0.842,
+    "asset_turnover": 0.079,
+    "affo_payout_ratio": 0.755,
+    "notes": "FCF yield/conversion not meaningful for acquisition-heavy REIT. AFFO yield and payout ratio used instead."
+  },
+  "per_share": {
+    "2021": {"eps": 0.87, "cfps": 3.19, "affo_ps": 3.43, "bvps": 60.55, "dps": 2.82},
+    "2022": {"eps": 1.42, "cfps": 4.19, "affo_ps": 3.82, "bvps": 47.13, "dps": 2.96},
+    "2023": {"eps": 1.26, "cfps": 4.27, "affo_ps": 3.88, "bvps": 47.77, "dps": 3.05},
+    "2024": {"eps": 0.98, "cfps": 4.13, "affo_ps": 4.19, "bvps": 45.09, "dps": 3.13},
+    "2025": {"eps": 1.17, "cfps": 4.14, "affo_ps": 4.28, "bvps": 44.14, "dps": 3.23}
+  },
+  "reit_specific": {
+    "ffo_per_share": 4.42,
+    "affo_per_share": 4.28,
+    "occupancy_rate": 0.989,
+    "rent_recapture_rate": 1.039,
+    "walt_years": 8.8,
+    "properties_count": 15511,
+    "initial_cash_yield": 0.073,
+    "credit_loss_bps": 70,
+    "annualized_base_rent_mm": 5300
+  },
+  "data_sources": ["StockAnalysis.com", "Realty Income press releases", "Author calculations"],
+  "collected_at": "2026-03-04T12:00:00Z"
+}

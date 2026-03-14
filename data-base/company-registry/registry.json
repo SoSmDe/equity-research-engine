@@ -1,0 +1,20 @@
+{
+  "O": {
+    "name": "Realty Income Corporation",
+    "type": "reit",
+    "sector": "Net Lease REIT",
+    "sub_sector": "Net Lease",
+    "exchange": "NYSE",
+    "added": "2026-03-04",
+    "last_updated": "2026-03-04"
+  },
+  "MSFT": {
+    "name": "Microsoft Corporation",
+    "type": "mature_value",
+    "sector": "technology",
+    "sub_sector": "software_infrastructure",
+    "exchange": "NASDAQ",
+    "added": "2026-03-05",
+    "last_updated": "2026-03-05"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ticker": "DLR",
+  "valuation_date": "2026-03-04",
+  "current_price": 178.69,
+  "methods": {
+    "dcf": {
+      "value": 121.71,
+      "weight": 0.2
+    },
+    "comps": {
+      "value": 167.71,
+      "weight": 0.5
+    },
+    "sotp": {
+      "value": 124.71,
+      "weight": 0.3
+    }
+  },
+  "target_price": 145.61,
+  "upside_pct": -0.1851,
+  "rating": "SELL",
+  "rating_logic": "upside < -15%",
+  "confidence": 0.75,
+  "valuation_range": {
+    "bear": 63.85,
+    "base": 145.61,
+    "bull": 194.41
+  },
+  "key_driver": "Comps-driven valuation anchored to P/FFO (24.5x, 5yr avg mean-reversion from current 27.15x). NAV/SOTP provides structural floor via high-quality asset base with sub-5% cap rates. DCF contribution limited by sensitivity to maintenance capex assumption (7%) and terminal growth. Current price ($178.69) trades at premium to blended target, embedding aggressive AI-driven growth expectations."
+}

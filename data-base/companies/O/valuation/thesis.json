@@ -1,0 +1,200 @@
+{
+  "ticker": "O",
+  "thesis_date": "2026-03-04",
+  "framework": "FEV",
+  "fundamentals": {
+    "assessment": "Strong",
+    "summary": "Best-in-class net lease REIT with structural competitive advantages — unmatched scale (15,500+ properties, $62B market cap), A-range credit rating, and 660+ consecutive monthly dividends. Occupancy 98.9%, WALT 8.8 years, AFFO payout conservatively covered at 75.5%. However, GAAP profitability metrics are weak (ROIC 3.1%, ROE 2.6%) due to real estate depreciation overstating economic consumption.",
+    "strengths": [
+      "Scale: 15,511 properties, 3x+ next largest net lease peer",
+      "Cost of capital: A-/A3 rating, ~4.0% weighted avg interest vs peer ~4.5-5.0%",
+      "Diversification: 1,761 tenants, 92 industries, 7+ countries, no tenant >3.2% ABR",
+      "Cash flow quality: NNN leases, 98.9% occupancy, AFFO well-covered at 75.5% payout",
+      "Growth optionality: Gaming, data centers, European expansion"
+    ],
+    "weaknesses": [
+      "Leverage above peer median: Debt/EBITDA 6.2x vs 5.2x peer median",
+      "EBITDA margin below peers: 80.4% vs 85% peer median (integration costs)",
+      "Organic growth limited: ~2-3% from rent escalators vs 6.5% peer median total growth",
+      "Interest coverage declining: 4.1x (2025) from 5.1x (2021)"
+    ]
+  },
+  "expectations": {
+    "assessment": "Fairly Priced",
+    "summary": "Market prices O at 15.5x P/AFFO, a 9% premium to peer median (14.2x). This premium is justified by scale and credit quality but leaves limited room for upside. Implied long-term AFFO growth of ~2.5% is reasonable given contractual escalators (1-2%) plus reinvestment returns. Dividend yield 4.9% is below peer median 5.6%, indicating market already prices in relative quality.",
+    "implied_growth_rate": 0.025,
+    "implied_ffo_yield": 0.067,
+    "current_multiple_vs_history": "15.5x P/AFFO vs 5yr avg ~16-18x. Currently below historical average — modest re-rating possible if rates decline.",
+    "priced_in": [
+      "$6-8B annual acquisition volume at 7%+ yields",
+      "3% annual AFFO/share growth from reinvestment + escalators",
+      "Stable occupancy above 98%",
+      "Gradual rate normalization benefiting REIT valuations"
+    ],
+    "not_priced_in": [
+      "Upside: Gaming/data center segment scaling to meaningful revenue contribution",
+      "Upside: European cap rate advantage (+50-100bps) driving accretive international growth",
+      "Upside: Material Fed rate cuts re-rating REIT sector P/AFFO multiples",
+      "Downside: Prolonged higher-for-longer rates compressing REIT valuations",
+      "Downside: Credit losses exceeding 100bps from tenant deterioration"
+    ]
+  },
+  "valuation": {
+    "assessment": "Fairly Valued to Slightly Overvalued",
+    "target_price": 58.67,
+    "current_price": 66.35,
+    "upside_pct": -0.116,
+    "margin_of_safety": -0.116,
+    "summary": "Our weighted valuation ($58.67) implies 11.6% downside from current price. DCF base case ($59.85) and P/AFFO comps ($60.78) both suggest fair value ~$60. Current price of $66.35 reflects a premium that can only be justified in a bull scenario (rate cuts, multiple expansion). At current levels, the risk-reward skews slightly negative."
+  },
+  "key_phrase": "Realty Income is a best-in-class franchise fairly priced at 15.5x AFFO — the quality premium is deserved but already reflected in the stock, leaving limited upside absent a rate-driven re-rating.",
+  "bull_case": {
+    "price_target": 82.50,
+    "probability": 0.25,
+    "points": [
+      "Fed rate cuts drive P/AFFO re-rating to 18-19x (historical premium range)",
+      "European expansion accelerates with 50-100bps cap rate advantage over US acquisitions",
+      "Gaming and data center segments scale to 15%+ of revenue, unlocking new growth markets",
+      "Spirit Realty integration synergies fully realized, pushing EBITDA margin to 85%",
+      "Cap rate compression on existing portfolio drives NAV expansion and equity issuance at premium"
+    ]
+  },
+  "base_case": {
+    "price_target": 59.85,
+    "probability": 0.50,
+    "points": [
+      "Steady $7-8B annual acquisition volume at 6.5-7.0% initial yields",
+      "AFFO/share grows 2.5-3.0% annually from reinvestment and 1-2% rent escalators",
+      "Occupancy stable at 98.5-99.0% with credit losses normalizing to 30-50bps",
+      "Interest rate environment gradually normalizes, 10yr settles at 4.0-4.5%",
+      "P/AFFO stable at 14-15x, in line with long-term sector average"
+    ]
+  },
+  "bear_case": {
+    "price_target": 40.25,
+    "probability": 0.25,
+    "points": [
+      "10yr Treasury stays above 5.0%, REIT sector de-rates to 11-12x P/AFFO",
+      "Tenant credit losses spike to 100-150bps as retail tenants (Dollar General, Walgreens) face headwinds",
+      "Acquisition spreads compress — initial yields fall below 6%, reducing reinvestment returns",
+      "European expansion encounters regulatory or execution challenges",
+      "Equity issuance at depressed prices dilutes AFFO/share growth"
+    ]
+  },
+  "catalysts": [
+    {
+      "event": "Fed rate cuts begin (2026-2027)",
+      "timing": "6-18 months",
+      "impact": "P/AFFO expansion from 15x to 17-18x (+15-20% stock price)",
+      "probability": "medium"
+    },
+    {
+      "event": "Quarterly earnings beat with raised AFFO guidance",
+      "timing": "Quarterly",
+      "impact": "3-5% stock price move per beat",
+      "probability": "medium"
+    },
+    {
+      "event": "Major gaming/data center deal announcement ($1B+)",
+      "timing": "12-24 months",
+      "impact": "Validates new growth verticals, potential multiple re-rating",
+      "probability": "medium"
+    },
+    {
+      "event": "Credit rating upgrade to A flat (from A-)",
+      "timing": "12-36 months",
+      "impact": "10-20bps cost of debt reduction, positive sentiment signal",
+      "probability": "low"
+    },
+    {
+      "event": "European REIT acquisition ($5B+)",
+      "timing": "12-24 months",
+      "impact": "Step-change in international platform, higher-yielding asset base",
+      "probability": "low"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Interest rate sensitivity",
+      "probability": "medium",
+      "impact": "high",
+      "description": "Rising rates compress REIT multiples and increase refinancing costs on $28.8B debt. 10yr > 5.5% would be significantly negative."
+    },
+    {
+      "risk": "Tenant credit deterioration",
+      "probability": "medium",
+      "impact": "medium",
+      "description": "Dollar General (3.2% ABR) and Walgreens (3.1% ABR) face secular headwinds. Credit losses above 100bps would impact NOI."
+    },
+    {
+      "risk": "Acquisition discipline erosion",
+      "probability": "low",
+      "impact": "high",
+      "description": "Competitive pressure for deals could push initial yields below 6%, destroying the acquisition spread vs WACC."
+    },
+    {
+      "risk": "Growth deceleration (law of large numbers)",
+      "probability": "high",
+      "impact": "medium",
+      "description": "At $62B market cap and 15,500 properties, maintaining 3%+ AFFO/share growth requires increasingly large deal sizes."
+    },
+    {
+      "risk": "Leverage above peers",
+      "probability": "low",
+      "impact": "medium",
+      "description": "Debt/EBITDA 6.2x vs peer median 5.2x. A-range rating mitigates but leaves less cushion for EBITDA shocks."
+    }
+  ],
+  "monitoring_items": [
+    {
+      "metric": "10-Year Treasury Yield",
+      "frequency": "daily",
+      "threshold": "> 5.0% sustained = valuation headwind; < 3.8% = tailwind",
+      "source": "Federal Reserve"
+    },
+    {
+      "metric": "AFFO/share Growth (YoY)",
+      "frequency": "quarterly",
+      "threshold": "< 2% for 2+ quarters = growth thesis weakening",
+      "source": "Earnings release"
+    },
+    {
+      "metric": "Occupancy Rate",
+      "frequency": "quarterly",
+      "threshold": "< 97% = operational red flag",
+      "source": "Supplemental operating report"
+    },
+    {
+      "metric": "Credit Loss Rate (bps)",
+      "frequency": "quarterly",
+      "threshold": "> 100bps = above-normal tenant stress",
+      "source": "Earnings release"
+    },
+    {
+      "metric": "Initial Cash Yield on Acquisitions",
+      "frequency": "quarterly",
+      "threshold": "< 6.0% = acquisition spread compression",
+      "source": "Investor presentation"
+    },
+    {
+      "metric": "Net Debt / EBITDA",
+      "frequency": "quarterly",
+      "threshold": "> 7.0x = credit downgrade risk",
+      "source": "Balance sheet"
+    },
+    {
+      "metric": "P/AFFO Multiple",
+      "frequency": "weekly",
+      "threshold": "> 18x = overvalued, < 13x = deep value opportunity",
+      "source": "Market data"
+    },
+    {
+      "metric": "European Revenue % of Total",
+      "frequency": "quarterly",
+      "threshold": "Tracking toward 15-20% = international strategy executing",
+      "source": "Supplemental operating report"
+    }
+  ],
+  "rating": "HOLD",
+  "confidence": 0.80
+}

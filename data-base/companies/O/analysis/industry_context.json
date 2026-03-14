@@ -1,0 +1,136 @@
+{
+  "industry": "US Net Lease REIT",
+  "market_size_bn": 400,
+  "growth_rate": 0.04,
+  "key_players": ["O", "NNN", "WPC", "ADC", "EPRT", "BNL"],
+  "industry_stage": "Mature, consolidating. Top 3 players control >60% of public net lease market cap.",
+  "barriers_to_entry": "Moderate (capital intensive, requires credit rating for competitive cost of debt, relationship-driven deal flow, long-term tenant relationships)",
+  "industry_trends": [
+    {
+      "trend": "Net lease sector consolidation — larger REITs acquiring smaller competitors",
+      "impact": "positive",
+      "timeframe": "2021-2027",
+      "details": "VEREIT ($17B), Spirit Realty ($9.3B), and ongoing bolt-on acquisitions. Scale creates cost-of-capital moat."
+    },
+    {
+      "trend": "Expansion into alternative asset classes (gaming, data centers, infrastructure)",
+      "impact": "positive",
+      "timeframe": "2024-2030",
+      "details": "Realty Income pioneering gaming (Bellagio, Encore) and data center NNN leases. New addressable market $500B+."
+    },
+    {
+      "trend": "Interest rate normalization and cap rate compression",
+      "impact": "mixed",
+      "timeframe": "2025-2027",
+      "details": "Lower rates reduce cost of debt but also compress cap rates, making accretive acquisitions harder. Net positive for existing portfolios."
+    },
+    {
+      "trend": "E-commerce resilience test for retail net lease",
+      "impact": "neutral-to-negative",
+      "timeframe": "ongoing",
+      "details": "Focus shifting to service-oriented and non-discretionary retail (convenience, QSR, grocery). Dollar stores and drug stores face headwinds."
+    },
+    {
+      "trend": "European net lease opportunity",
+      "impact": "positive",
+      "timeframe": "2022-2030",
+      "details": "US net lease REITs expanding into Europe where cap rates are 50-100bps higher and market is less competitive. O, WPC leading."
+    }
+  ],
+  "market_position": {
+    "tier": "Mega-cap Net Lease REIT — Market Leader",
+    "rank_by_market_cap": "#1 net lease REIT globally",
+    "rank_by_portfolio_size": "#1 by property count (15,511 properties)",
+    "rank_by_ev": "#1 by enterprise value ($90B)",
+    "positioning": "The dominant platform — scale, credit rating, and brand create a self-reinforcing competitive moat",
+    "competitive_strategy": "Disciplined acquisitions at accretive spreads + portfolio diversification + monthly dividend growth"
+  },
+  "peer_positioning": {
+    "vs_growth": "At median (9.1% revenue growth vs peer median ~8%). Post-Spirit integration year. 2026 AFFO growth guided 2.8%.",
+    "vs_margins": "Below median EBITDA margin (80.4% vs peer median 85%). Higher SGA and impairments from larger/more complex portfolio.",
+    "vs_leverage": "Above median (Debt/EBITDA 6.2x vs peer median 5.2x). Higher leverage from M&A, but offset by A-range credit rating.",
+    "vs_dividend_yield": "Below median (4.9% vs peer median 5.6%). Premium valuation compresses yield.",
+    "vs_valuation": "Premium to peers (P/AFFO 15.5x vs peer median 14.2x, EV/EBITDA 19.4x vs peer median 16.8x). Justified by scale, credit, brand."
+  },
+  "regulatory_environment": {
+    "key_regulations": [
+      "REIT tax qualification rules (90% taxable income distribution)",
+      "SEC REIT reporting requirements",
+      "Interest rate policy (Federal Reserve)",
+      "Retail tenant bankruptcy law (lease rejection caps)",
+      "European regulatory frameworks (UK, EU member states)"
+    ],
+    "upcoming_changes": [
+      "Potential REIT tax reform (low probability, ongoing congressional discussion)",
+      "SEC climate disclosure rules may require property-level emissions reporting",
+      "European sustainability regulation (SFDR, EU Taxonomy) impacting portfolio"
+    ],
+    "impact_on_company": "Low regulatory risk. REIT structure is well-established. Primary risk is interest rate policy, not direct regulation."
+  },
+  "key_input_costs": {
+    "primary": {
+      "input": "Cost of Debt Capital",
+      "impact": "high",
+      "current_rate": "4.0-4.2% weighted average",
+      "trend": "stabilizing after 2022-2024 increase",
+      "notes": "Effective interest rate rose from 3.5% to 4.2%. New issuances at 3.375-5.125%. A-/A3 rating provides 50-75bps advantage over BBB-rated peers."
+    },
+    "secondary": {
+      "input": "Cost of Equity Capital",
+      "impact": "medium",
+      "current_rate": "4.9% implied (dividend yield) + 3% growth = ~8% WACC equity component",
+      "trend": "improving as stock price recovers from 2023-2024 lows",
+      "notes": "At-the-market (ATM) equity issuance of $2.5B in 2025. Dilution is the cost of equity-funded growth."
+    }
+  },
+  "ma_landscape": {
+    "industry_trend": "Consolidating. Net lease sector has seen transformative M&A. Remaining targets are smaller and less impactful.",
+    "recent_transactions": [
+      {
+        "date": "2024-01",
+        "acquirer": "Realty Income (O)",
+        "target": "Spirit Realty Capital",
+        "value_mm": 9300,
+        "multiple": "12.8x EV/EBITDA",
+        "rationale": "Scale consolidation. Added ~2,000 properties. Portfolio optimization opportunity.",
+        "status": "completed"
+      },
+      {
+        "date": "2021-11",
+        "acquirer": "Realty Income (O)",
+        "target": "VEREIT (VER)",
+        "value_mm": 17000,
+        "multiple": "13.5x EV/EBITDA",
+        "rationale": "Transformative scale. Made O the 4th largest REIT globally. Massive G&A synergies.",
+        "status": "completed"
+      },
+      {
+        "date": "2023-02",
+        "acquirer": "GIC / Oak Street Real Estate",
+        "target": "STORE Capital (STOR)",
+        "value_mm": 14000,
+        "multiple": "15.2x AFFO",
+        "rationale": "Take-private. Removed a public net lease competitor.",
+        "status": "completed"
+      },
+      {
+        "date": "2025-Q4",
+        "acquirer": "Realty Income (O)",
+        "target": "Blackstone CityCenter (preferred equity)",
+        "value_mm": 800,
+        "multiple": "N/A (preferred equity)",
+        "rationale": "Entry into gaming/entertainment real estate. Partnership with Blackstone.",
+        "status": "completed"
+      }
+    ],
+    "company_deals": [
+      "2025: $6.3B total investment volume at 7.3% initial cash yield",
+      "2026 guidance: ~$8.0B investment volume",
+      "Mix shifting toward larger, complex deals (gaming, data centers, European)"
+    ],
+    "acquisition_capacity_mm": 10000,
+    "strategic_logic": "O uses its A-range credit rating and scale to acquire assets at accretive spreads (100-200bps above WACC). External growth is the primary earnings driver."
+  },
+  "created_at": "2026-03-04T12:00:00Z",
+  "valid_until": "2027-03-04T12:00:00Z"
+}

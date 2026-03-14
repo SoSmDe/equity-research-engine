@@ -1,0 +1,497 @@
+{
+  "ticker": "MSFT",
+  "fiscal_year": "FY2025",
+  "fiscal_year_end": "2025-06-30",
+  "total_revenue_mm": 281724,
+  "mece_check": {
+    "segment_sum_mm": 281724,
+    "variance_mm": 0,
+    "variance_pct": 0.0,
+    "segments_sum_to_total": true,
+    "note": "Segment revenues sourced directly from Microsoft FY2025 Q4 IR page and confirmed against 10-K. $120,810 + $106,265 + $54,649 = $281,724M."
+  },
+
+  "revenue_segments": [
+    {
+      "name": "Productivity and Business Processes",
+      "revenue_mm": 120810,
+      "pct_of_total": 0.4288,
+      "prior_year_revenue_mm": 106820,
+      "growth_rate_yoy": 0.131,
+      "segment_operating_income_mm": 69773,
+      "segment_operating_margin": 0.578,
+      "key_driver": "M365 Commercial seat expansion + Copilot ARPU upsell; LinkedIn advertising inflection",
+      "key_products": [
+        "Microsoft 365 Commercial",
+        "Microsoft 365 Consumer",
+        "LinkedIn",
+        "Dynamics 365"
+      ],
+      "sub_segments": [
+        {
+          "name": "Microsoft 365 Commercial products and cloud services",
+          "revenue_mm": 87770,
+          "pct_of_segment": 0.727,
+          "growth_rate_yoy": 0.14,
+          "note": "Commercial cloud component grew 15%; seats +6% YoY; Copilot upsell beginning to contribute"
+        },
+        {
+          "name": "Microsoft 365 Consumer products and cloud services",
+          "revenue_mm": 7400,
+          "pct_of_segment": 0.061,
+          "growth_rate_yoy": 0.11,
+          "note": "89.0M subscribers (+8% YoY); growing through Copilot Personal and Family plans"
+        },
+        {
+          "name": "LinkedIn",
+          "revenue_mm": 17810,
+          "pct_of_segment": 0.147,
+          "growth_rate_yoy": 0.09,
+          "note": "1.3B members; Talent Solutions + Marketing Solutions + Premium; video advertising +30% YoY"
+        },
+        {
+          "name": "Dynamics products and cloud services",
+          "revenue_mm": 7830,
+          "pct_of_segment": 0.065,
+          "growth_rate_yoy": 0.15,
+          "note": "Dynamics 365 cloud grew 19% YoY; AI agents deeply embedded; competing with SAP, Salesforce, Oracle"
+        }
+      ],
+      "outlook": "Steady compounder. Copilot at $30/user/month is the key ARPU expansion lever — 400M commercial seats x $30/month uplift = enormous TAM. LinkedIn approaching $18B annual revenue and inflecting toward higher-margin ad model.",
+      "revenue_model": "subscription_saas",
+      "revenue_visibility": "very_high",
+      "data_quality": "high",
+      "source": "Microsoft FY2025 Q4 Press Release + Bullfincher revenue-by-segment"
+    },
+    {
+      "name": "Intelligent Cloud",
+      "revenue_mm": 106265,
+      "pct_of_total": 0.3772,
+      "prior_year_revenue_mm": 87464,
+      "growth_rate_yoy": 0.215,
+      "segment_operating_income_mm": 44589,
+      "segment_operating_margin": 0.420,
+      "key_driver": "Azure consumption growth driven by AI workloads (contributing 13pp of 39% Azure growth); enterprise cloud migration secular tailwind",
+      "key_products": [
+        "Azure (IaaS/PaaS/AI)",
+        "Azure AI Foundry (11,000+ models)",
+        "GitHub / GitHub Copilot",
+        "SQL Server / Azure SQL",
+        "Nuance Healthcare AI",
+        "Enterprise Support Services"
+      ],
+      "sub_segments": [
+        {
+          "name": "Server products and cloud services (incl. Azure)",
+          "revenue_mm": 98505,
+          "pct_of_segment": 0.927,
+          "growth_rate_yoy": 0.22,
+          "note": "Azure grew ~35% for FY2025 on average; AI contributing ~13pp to growth; AI annual run rate $13B growing 175% YoY; capacity-constrained through FY2026"
+        },
+        {
+          "name": "Enterprise services",
+          "revenue_mm": 7760,
+          "pct_of_segment": 0.073,
+          "growth_rate_yoy": 0.03,
+          "note": "Premier/Unified Support contracts; lower-growth but high-margin and sticky"
+        }
+      ],
+      "outlook": "Highest-growth segment by dollar terms; Azure at ~$98B server/cloud line growing 20%+ with AI tailwinds accelerating. Supply-constrained — $64.6B capex in FY2025 alone, expected to accelerate in FY2026. OpenAI committed $250B to Azure (booked in RPO); Anthropic committed $30B. Azure share gains vs. AWS: Azure +39% vs. AWS +17% in latest quarter.",
+      "revenue_model": "consumption_cloud",
+      "revenue_visibility": "high",
+      "data_quality": "high",
+      "source": "Microsoft FY2025 Q4 Press Release + FY2025 10-K"
+    },
+    {
+      "name": "More Personal Computing",
+      "revenue_mm": 54649,
+      "pct_of_total": 0.1940,
+      "prior_year_revenue_mm": 50838,
+      "growth_rate_yoy": 0.075,
+      "segment_operating_income_mm": 14166,
+      "segment_operating_margin": 0.259,
+      "key_driver": "Gaming content and services post-Activision (CoD, WoW); AI PC Windows refresh cycle; Search advertising monetization via Copilot-enhanced Bing",
+      "key_products": [
+        "Windows OEM and Commercial",
+        "Surface Devices",
+        "Xbox hardware",
+        "Xbox Game Pass (30M+ subscribers)",
+        "Gaming content (Call of Duty, Minecraft, World of Warcraft, Halo, Overwatch, Diablo)",
+        "Bing / Copilot Search",
+        "Microsoft Advertising"
+      ],
+      "sub_segments": [
+        {
+          "name": "Gaming (Xbox content, services, hardware)",
+          "revenue_mm": 23460,
+          "pct_of_segment": 0.429,
+          "growth_rate_yoy": 0.09,
+          "note": "Content and services +16% YoY post-Activision integration; Xbox hardware -25% (console volume decline); Game Pass 30M+ subscribers"
+        },
+        {
+          "name": "Windows (OEM + Commercial)",
+          "revenue_mm": 10420,
+          "pct_of_segment": 0.191,
+          "growth_rate_yoy": 0.03,
+          "note": "Windows OEM tied to PC market; AI PC refresh cycle beginning; 2026 declared 'Year of the AI PC'; Windows 11 Copilot integration"
+        },
+        {
+          "name": "Search and news advertising (excl. TAC)",
+          "revenue_mm": 13880,
+          "pct_of_segment": 0.254,
+          "growth_rate_yoy": 0.13,
+          "note": "Bing + Copilot Search + MSN; ex-TAC revenue grew 20% in FY2025; AI-enhanced search monetization underappreciated"
+        },
+        {
+          "name": "Devices (Surface + accessories)",
+          "revenue_mm": 4200,
+          "pct_of_segment": 0.077,
+          "growth_rate_yoy": -0.05,
+          "note": "Surface Pro, Laptop, Studio; strategic reference hardware for AI PC; hardware margin-dilutive but brand/platform important; HoloLens winding down"
+        },
+        {
+          "name": "Other",
+          "revenue_mm": 2689,
+          "pct_of_segment": 0.049,
+          "growth_rate_yoy": 0.05,
+          "note": "Miscellaneous revenue items"
+        }
+      ],
+      "outlook": "Lowest-margin, lowest-growth segment. Gaming is the largest sub-line at $23.5B; Activision integration driving content and Game Pass. Windows growth tethered to PC replacement cycle — AI PCs expected to drive upgrade wave in 2026-2027. Search monetization via Copilot is an underappreciated growth vector.",
+      "revenue_model": "mixed_transactional_subscription",
+      "revenue_visibility": "moderate",
+      "data_quality": "medium",
+      "source": "Microsoft FY2025 Q4 IR pages; sub-segment dollar estimates derived from reported growth rates applied to FY2024 bases; confirmed directionally via Bullfincher"
+    }
+  ],
+
+  "mece_validation": {
+    "pbp_plus_ic_plus_mpc_mm": 281724,
+    "total_revenue_mm": 281724,
+    "difference_mm": 0,
+    "status": "PASS — segments sum exactly to total"
+  },
+
+  "revenue_by_geography": [
+    {
+      "region": "United States",
+      "revenue_mm": 144546,
+      "pct_of_total": 0.513,
+      "note": "Domestic revenue includes U.S. federal, state, and commercial customers; Azure U.S. data center buildout dominant"
+    },
+    {
+      "region": "Other Countries (International)",
+      "revenue_mm": 137178,
+      "pct_of_total": 0.487,
+      "note": "EMEA, APAC, Latin America; international growth rate similar to U.S.; FX headwinds modest in FY2025"
+    }
+  ],
+  "geographic_source": "Microsoft FY2025 10-K via stock-analysis-on.net Geographic Areas page; confirmed $144,546 + $137,178 = $281,724M",
+
+  "revenue_model_type": "recurring_subscription_plus_consumption",
+  "revenue_predictability": "very high — approximately 70%+ of revenue is contractual subscription or recurring cloud consumption; Commercial Remaining Performance Obligation (RPO) reached $315B at FY2025 year-end (surged to $625B in Q2 FY2026 following $250B OpenAI Azure commitment)",
+  "revenue_concentration_risk": "low — no single customer >10% of revenue; top segment (PBP) is 43% of total but itself diversified across 400M+ M365 seats",
+
+  "cost_structure": [
+    {
+      "category": "Cost of Goods Sold (COGS)",
+      "amount_mm": 87831,
+      "pct_of_revenue": 0.312,
+      "prior_year_amount_mm": 74114,
+      "yoy_growth": 0.185,
+      "trend": "rising in absolute terms driven by cloud infrastructure depreciation and AI compute costs; gross margin stable at ~68.8%",
+      "vs_peers": "below median (Google ~47% COGS/rev, Amazon AWS not directly comparable; Microsoft ~31% reflects high-margin software mix)",
+      "components": ["Data center operations", "Azure infrastructure", "Gaming content royalties", "Nuance/LinkedIn direct costs", "Surface hardware COGS"]
+    },
+    {
+      "category": "Research & Development (R&D)",
+      "amount_mm": 32488,
+      "pct_of_revenue": 0.115,
+      "prior_year_amount_mm": 29510,
+      "yoy_growth": 0.101,
+      "trend": "increasing in absolute dollars; stable as % of revenue; AI model training, Azure feature development, GitHub Copilot",
+      "vs_peers": "above median; Alphabet ~14%, Meta ~28%, but Microsoft at ~11.5% is efficient given scale and OpenAI leverage"
+    },
+    {
+      "category": "Sales, General & Administrative (SG&A)",
+      "amount_mm": 32877,
+      "pct_of_revenue": 0.117,
+      "prior_year_amount_mm": 32065,
+      "yoy_growth": 0.025,
+      "trend": "essentially flat YoY — revenue growing much faster than SG&A; operating leverage clearly visible",
+      "vs_peers": "below median; demonstrates Microsoft's distribution moat (products sell through enterprise agreements and cloud marketplace without proportional salesforce expansion)"
+    },
+    {
+      "category": "Depreciation & Amortization (D&A)",
+      "amount_mm": 34153,
+      "pct_of_revenue": 0.121,
+      "prior_year_amount_mm": 22287,
+      "yoy_growth": 0.533,
+      "trend": "rapidly increasing — fastest-growing cost line; driven by accelerating PPE base ($229.8B net PPE at FY2025 year-end vs. $154.6B in FY2024); reflects massive data center capex coming through as depreciation with 2-5 year lag",
+      "vs_peers": "above median and accelerating; this is the primary P&L drag from the AI infrastructure buildout; capex-to-D&A ratio ~1.9x indicating capex is still front-running D&A"
+    },
+    {
+      "category": "Capital Expenditures (Capex)",
+      "amount_mm": 64551,
+      "pct_of_revenue": 0.229,
+      "prior_year_amount_mm": 44477,
+      "yoy_growth": 0.452,
+      "trend": "rapidly and deliberately increasing — up 45% YoY; management guided FY2026 capex growth to exceed FY2025 rate; data center buildout requires 2+ GW of new capacity annually; NVIDIA GB300 cluster deployments",
+      "vs_peers": "above median — MSFT $64.6B vs. Alphabet $52.5B (FY2024) vs. Meta $38.4B (FY2024); only AWS/Amazon is comparable in absolute dollars; Microsoft capex intensity exceeds historical software peer benchmarks",
+      "capex_composition": ["Data center construction and leases (~60-65%)", "Server and network equipment (~25-30%)", "Right-of-use assets (~5-10%)", "Other PP&E (<5%)"]
+    }
+  ],
+
+  "profitability": {
+    "gross_profit_mm": 193893,
+    "gross_margin": 0.688,
+    "ebitda_mm": 162681,
+    "ebitda_margin": 0.577,
+    "ebit_mm": 128528,
+    "ebit_margin": 0.456,
+    "net_income_mm": 101832,
+    "net_margin": 0.361,
+    "fcf_mm": 71611,
+    "fcf_margin": 0.254,
+    "fcf_note": "FCF = CFO ($136,162M) - Capex ($64,551M) = $71,611M; FCF materially depressed vs. EBITDA due to AI capex surge; normalized FCF power is $110-120B+ when capex normalizes",
+    "operating_leverage": "strong — revenue +15% YoY; COGS +18.5% (slight dilution from infrastructure scale-up); R&D +10%; SG&A +2.5%; net result: EBIT +17.4% vs. revenue +15% → operating margin expansion to 45.6% from FY2024 44.6%",
+    "margin_trajectory_fy2021_to_fy2025": {
+      "FY2021": {"revenue_mm": 168088, "ebitda_mm": 81602, "ebitda_margin": 0.486, "net_margin": 0.365},
+      "FY2022": {"revenue_mm": 198270, "ebitda_mm": 97843, "ebitda_margin": 0.494, "net_margin": 0.367},
+      "FY2023": {"revenue_mm": 211915, "ebitda_mm": 102384, "ebitda_margin": 0.483, "net_margin": 0.341},
+      "FY2024": {"revenue_mm": 245122, "ebitda_mm": 131720, "ebitda_margin": 0.537, "net_margin": 0.360},
+      "FY2025": {"revenue_mm": 281724, "ebitda_mm": 162681, "ebitda_margin": 0.577, "net_margin": 0.361}
+    },
+    "margin_commentary": "EBITDA margin expanded dramatically from 48.6% (FY2021) to 57.7% (FY2025) despite the capex surge, because D&A on older assets is offset by the productivity gains from scale. Net margin has been stable at ~36% for 3 years — the operating leverage is being reinvested in AI capex (flowing through D&A) rather than flowing to net income."
+  },
+
+  "balance_sheet_summary": {
+    "total_cash_and_investments_mm": 94565,
+    "total_debt_mm": 43151,
+    "net_cash_mm": 51414,
+    "total_assets_mm": 619003,
+    "net_ppe_mm": 229789,
+    "goodwill_mm": 119509,
+    "intangibles_mm": 22604,
+    "deferred_revenue_mm": 64555,
+    "total_equity_mm": 343479,
+    "leverage_note": "Net cash positive ($51.4B); investment-grade AAA credit rating; debt ($43.2B) is low-cost, long-duration; balance sheet strength enables sustained $64B+ annual capex without leverage risk"
+  },
+
+  "capital_allocation": {
+    "cfo_mm": 136162,
+    "capex_mm": 64551,
+    "fcf_mm": 71611,
+    "dividends_mm": 24082,
+    "buybacks_mm": 18420,
+    "acquisitions_mm": 5978,
+    "total_returned_to_shareholders_mm": 42502,
+    "payout_ratio_of_fcf": 0.593,
+    "commentary": "Microsoft is deploying capital aggressively into AI infrastructure (capex $64.6B) while still returning $42.5B to shareholders. The capex is intentionally front-running demand — management has stated supply is materially below demand for Azure AI compute. This is a deliberate choice to sacrifice near-term FCF for long-term position."
+  },
+
+  "competitive_advantages": [
+    {
+      "type": "Enterprise Switching Costs / Lock-in",
+      "description": "400M+ commercial Microsoft 365 seats embedded in enterprise workflows. Active Directory / Entra ID is the identity layer for the majority of Fortune 500. Teams is the default collaboration tool at 320M MAU. SQL Server is deeply embedded in enterprise data estates. Replacing the Microsoft stack requires a multi-year, high-risk migration program.",
+      "durability": "very high",
+      "evidence": [
+        "M365 commercial net revenue retention typically above 100%",
+        "Average enterprise uses 7+ distinct Microsoft products",
+        "Dynamics 365 revenue growing 19% YoY as enterprises deepen ERP/CRM integration",
+        "Azure Entra ID processes trillions of authentications per month"
+      ],
+      "moat_source": "switching_costs"
+    },
+    {
+      "type": "AI First-Mover at Scale — OpenAI Partnership",
+      "description": "Exclusive commercial cloud partner to OpenAI. GPT models power Copilot across all Microsoft products. $13B+ AI annual revenue run rate growing 175% YoY. Azure AI Foundry offers 11,000+ models (OpenAI, Anthropic, Meta Llama, Mistral, xAI). 65% of Fortune 500 use Azure AI/Copilot.",
+      "durability": "high",
+      "evidence": [
+        "AI contributing 13 percentage points to Azure's 39% growth rate",
+        "100M monthly active Copilot users across commercial and consumer",
+        "GitHub Copilot 77,000+ enterprise customers",
+        "OpenAI committed $250B to Azure; Anthropic committed $30B to Azure",
+        "90%+ of Fortune 500 using M365 Copilot"
+      ],
+      "moat_source": "first_mover_plus_partnership",
+      "risk": "OpenAI seeking independence (oracle/google partnerships); open-source models (Llama, DeepSeek) commoditizing AI layer"
+    },
+    {
+      "type": "Network Effects",
+      "description": "LinkedIn (1.3B members) — each additional member makes the professional graph more valuable. GitHub (100M+ developers) — the largest repository of code trains Copilot models and makes GitHub the default DevOps platform. Teams (320M MAU) — collaboration tool value scales with user base. Each platform creates self-reinforcing adoption loops.",
+      "durability": "high",
+      "evidence": [
+        "LinkedIn revenue +9% YoY ($17.8B annual) with record $5B+ quarterly revenue",
+        "GitHub enterprise customer growth 40%+ YoY",
+        "Teams embedded in enterprise workflows globally post-COVID",
+        "Developer ecosystem on GitHub = Microsoft's distribution channel for AI tools"
+      ],
+      "moat_source": "network_effects"
+    },
+    {
+      "type": "Scale / Cost of Capital / Infrastructure Moat",
+      "description": "AAA credit rating; $94.6B cash/investments; can sustain $64B+/year capex with net cash positive balance sheet. 400+ global data centers. Scale allows buying NVIDIA GB300 clusters and building sovereign cloud capacity that competitors cannot match. Hyperscaler status creates a self-reinforcing infrastructure advantage.",
+      "durability": "very high",
+      "evidence": [
+        "FY2025 capex $64.6B vs. Alphabet $52.5B vs. Meta $38.4B — among the highest in the world",
+        "400+ data centers across 70 regions on 6 continents",
+        "2+ GW of new data center capacity added in FY2025 alone",
+        "Net cash positive ($51.4B) despite massive capex program"
+      ],
+      "moat_source": "scale_and_capital"
+    },
+    {
+      "type": "Distribution / Platform Ecosystem",
+      "description": "Windows pre-installed on 1.4B active devices globally — the default distribution channel. Azure Marketplace lists tens of thousands of third-party software products, making Microsoft the platform through which ISVs reach enterprises. AppSource and Teams app ecosystem. Every ISV building on Azure/M365 strengthens the ecosystem and reduces churn.",
+      "durability": "high",
+      "evidence": [
+        "Azure Marketplace GMV growing 50%+ YoY",
+        "ISV partner revenue growing faster than Azure core revenue",
+        "Teams app ecosystem: 2,000+ integrated apps",
+        "Windows AI PC repositioning extends OS relevance into AI era"
+      ],
+      "moat_source": "platform_distribution"
+    }
+  ],
+
+  "key_value_drivers": [
+    {
+      "driver": "Azure cloud consumption growth (AI workloads)",
+      "weight": 0.38,
+      "trend": "accelerating",
+      "commentary": "Azure at $98.5B in server/cloud revenue growing ~22% YoY; AI contributing 13pp of 39% growth in recent quarters. Capacity-constrained through FY2026 — demand materially exceeds supply. OpenAI $250B commitment anchors multi-year demand visibility.",
+      "key_metric": "Azure constant-currency growth rate (recent: 39%)",
+      "sensitivity": "high — 1pp change in Azure growth rate = ~$1.3B revenue and ~$0.5B operating income"
+    },
+    {
+      "driver": "Microsoft 365 Copilot ARPU expansion",
+      "weight": 0.25,
+      "trend": "early stage — inflecting",
+      "commentary": "400M commercial seats x $30/user/month Copilot add-on = $144B incremental TAM if fully penetrated. Currently early in penetration curve. 90%+ of Fortune 500 using Copilot. Each percentage point of Copilot seat penetration in M365 base = ~$1.7B incremental annual revenue.",
+      "key_metric": "Copilot seat penetration % of 400M M365 commercial base",
+      "sensitivity": "very high — this is the largest optionality driver in the model"
+    },
+    {
+      "driver": "Operating leverage / margin expansion",
+      "weight": 0.18,
+      "trend": "improving",
+      "commentary": "SG&A growing at 2.5% vs. revenue at 15%; R&D at 10%; creating meaningful operating leverage. EBITDA margin expanded from 48.6% (FY2021) to 57.7% (FY2025). Near-term capex (flowing through D&A with lag) is the primary headwind. Long-term EBITDA margin 60%+ is achievable when capex stabilizes.",
+      "key_metric": "EBITDA margin %",
+      "sensitivity": "medium"
+    },
+    {
+      "driver": "LinkedIn monetization (advertising and premium)",
+      "weight": 0.08,
+      "trend": "inflecting",
+      "commentary": "$17.8B annual revenue, $9% YoY growth; first $5B quarter in Q2 FY2026; video advertising +30% YoY. Deeply undermonetized relative to user base (1.3B members). B2B advertising share gains from Google/Meta.",
+      "key_metric": "LinkedIn ARPU per member",
+      "sensitivity": "low-medium"
+    },
+    {
+      "driver": "Gaming (Xbox + Activision integration)",
+      "weight": 0.07,
+      "trend": "early integration / rebuilding",
+      "commentary": "$23.5B revenue post-Activision acquisition. Content and services growing 16%; hardware declining 25%. Game Pass penetration and mobile gaming (Candy Crush, CoD Mobile) represent upside. Activision integration synergies (cross-platform, AI-driven content) multi-year.",
+      "key_metric": "Game Pass subscriber count and ARPU",
+      "sensitivity": "low"
+    },
+    {
+      "driver": "Search advertising (Bing/Copilot monetization)",
+      "weight": 0.04,
+      "trend": "accelerating",
+      "commentary": "$13.9B search revenue growing 13% (20% ex-TAC); AI-enhanced Copilot Search differentiation vs. Google. Underappreciated growth driver.",
+      "key_metric": "Search ex-TAC revenue growth",
+      "sensitivity": "low"
+    }
+  ],
+
+  "risk_factors": [
+    {
+      "risk": "AI competition intensification",
+      "probability": "high",
+      "impact": "high",
+      "description": "Google Gemini advancing in Workspace/Cloud; open-source Llama/DeepSeek reducing AI switching costs; OpenAI seeking independence from Azure; enterprise customers becoming multi-vendor AI buyers",
+      "mitigant": "Deep enterprise lock-in in M365/Azure; OpenAI $250B commitment; Anthropic partnership; 11,000+ model marketplace reduces single-model dependency"
+    },
+    {
+      "risk": "Azure capex overinvestment vs. demand realization",
+      "probability": "moderate",
+      "impact": "high",
+      "description": "$64.6B+ capex/year creates significant depreciation overhang; if AI demand growth disappoints, FCF and margins compress materially",
+      "mitigant": "RPO $625B provides demand visibility; supply currently below demand; management commentary consistent on capacity constraint through FY2026"
+    },
+    {
+      "risk": "Antitrust / regulatory risk",
+      "probability": "high",
+      "impact": "moderate",
+      "description": "FTC investigating OpenAI partnership structure; EU cloud licensing scrutiny; potential forced unbundling of Teams from M365 (precedent: EU mandated Teams separation in 2023)",
+      "mitigant": "Already proactively unbundled Teams in EU; strong legal/government affairs capabilities; no imminent structural remedy risk"
+    },
+    {
+      "risk": "OpenAI relationship instability",
+      "probability": "moderate",
+      "impact": "high",
+      "description": "OpenAI increasingly seeking independence; reportedly pursuing Oracle/Google compute partnerships; restructuring away from nonprofit structure reduces Microsoft board influence",
+      "mitigant": "$250B Azure compute commitment creates economic alignment through ~2030; Anthropic partnership ($30B) as strategic hedge; Azure AI Foundry multi-model strategy"
+    }
+  ],
+
+  "industry_context": {
+    "total_cloud_market_usd_bn": 400,
+    "cloud_market_growth_rate": 0.22,
+    "azure_market_share": 0.20,
+    "aws_market_share": 0.30,
+    "gcp_market_share": 0.13,
+    "enterprise_saas_market_usd_bn": 250,
+    "msft_enterprise_saas_position": "dominant — near-monopoly in enterprise productivity (M365) and growing in ERP/CRM (Dynamics 365)",
+    "ai_market_note": "AI workloads are the fastest-growing component of cloud spend; Microsoft is the best-positioned hyperscaler given OpenAI partnership and enterprise distribution"
+  },
+
+  "data_sources": [
+    {
+      "source": "Microsoft FY2025 Q4 Investor Relations — Segment Revenue and Operating Income",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/segment-revenues",
+      "data_used": "Official segment revenues and operating income: PBP $120,810M, IC $106,265M, MPC $54,649M; segment operating income figures",
+      "reliability": "primary — official Microsoft IR"
+    },
+    {
+      "source": "Microsoft FY2025 Q4 Press Release and Earnings",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast",
+      "data_used": "YoY growth rates by sub-segment; management commentary on Azure, Copilot, LinkedIn",
+      "reliability": "primary — official Microsoft IR"
+    },
+    {
+      "source": "Microsoft FY2025 10-K (via stock-analysis-on.net Geographic Areas)",
+      "url": "https://www.stock-analysis-on.net/NASDAQ/Company/Microsoft-Corp/Ratios/Geographic-Areas",
+      "data_used": "Geographic revenue split: US $144,546M, International $137,178M",
+      "reliability": "primary — mirrors 10-K filing"
+    },
+    {
+      "source": "Bullfincher — Microsoft Revenue by Segment",
+      "url": "https://bullfincher.io/companies/microsoft-corporation/revenue-by-segment",
+      "data_used": "Sub-segment revenue breakdown within PBP: M365 Commercial $87.77B, M365 Consumer $7.40B, LinkedIn $17.81B, Dynamics $7.83B; Intelligent Cloud: Server Products $98.44B, Enterprise Services $7.76B",
+      "reliability": "high — cross-referenced against official growth rates"
+    },
+    {
+      "source": "MSFT raw_data/financials.json (Phase 2 output)",
+      "url": "local",
+      "data_used": "All consolidated P&L, balance sheet, and cash flow figures: revenue $281,724M, COGS $87,831M, R&D $32,488M, SG&A $32,877M, D&A $34,153M, EBITDA $162,681M, capex $64,551M, CFO $136,162M, FCF $71,611M",
+      "reliability": "primary — sourced from StockAnalysis.com and Microsoft IR"
+    }
+  ],
+
+  "created_at": "2026-03-05T12:00:00Z",
+  "valid_until": "2028-06-30T00:00:00Z",
+  "trigger_update_if": [
+    "Microsoft reports FY2026 annual results (July 2026) — update all figures",
+    "Segment restructuring or product line reclassification",
+    "OpenAI relationship materially changes (equity stake restructuring, Azure exclusivity ends)",
+    "Major M&A (>$10B acquisition closed)",
+    "Strategy pivot away from AI-cloud focus",
+    "Antitrust action requiring structural separation of key products"
+  ],
+  "phase": "phase3-mece",
+  "lifecycle": "long-lived",
+  "next_update_trigger": "FY2026 annual results expected July 2026"
+}

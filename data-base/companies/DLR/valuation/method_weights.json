@@ -1,0 +1,18 @@
+{
+  "ticker": "DLR",
+  "company_type": "reit",
+  "weights": {
+    "dcf": 0.2,
+    "comps": 0.5,
+    "sotp": 0.3
+  },
+  "override": {
+    "applied": false,
+    "reason": "Standard REIT weights applied. P/FFO-driven comps are primary for REITs; NAV-based SOTP provides floor valuation; DCF secondary due to sensitivity to maintenance capex assumptions.",
+    "original": {
+      "dcf": 0.2,
+      "comps": 0.5,
+      "sotp": 0.3
+    }
+  }
+}

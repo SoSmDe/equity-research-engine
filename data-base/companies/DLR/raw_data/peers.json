@@ -1,0 +1,156 @@
+{
+  "ticker": "DLR",
+  "as_of": "2026-03-04",
+  "peers": [
+    {
+      "ticker": "EQIX",
+      "name": "Equinix, Inc.",
+      "market_cap_mm": 95500,
+      "ev_mm": 116750,
+      "ev_ebitda": 28.67,
+      "p_e": 70.64,
+      "p_cf": 24.48,
+      "ev_revenue": 12.61,
+      "revenue_growth_yoy": 0.07,
+      "ebitda_margin": 0.4397,
+      "net_margin": 0.1458,
+      "debt_ebitda": 5.15,
+      "debt_equity": 1.60,
+      "fcf_yield": null,
+      "roic": null,
+      "roe": 0.0972,
+      "roa": 0.0333,
+      "dividend_yield": 0.0212
+    },
+    {
+      "ticker": "AMT",
+      "name": "American Tower Corporation",
+      "market_cap_mm": 88670,
+      "ev_mm": 131890,
+      "ev_ebitda": 19.09,
+      "p_e": 35.23,
+      "p_cf": 16.18,
+      "ev_revenue": 12.39,
+      "revenue_growth_yoy": 0.051,
+      "ebitda_margin": 0.6489,
+      "net_margin": 0.2376,
+      "debt_ebitda": 6.25,
+      "debt_equity": 4.34,
+      "fcf_yield": null,
+      "roic": null,
+      "roe": 0.2628,
+      "roa": 0.0489,
+      "dividend_yield": 0.0357
+    },
+    {
+      "ticker": "IRM",
+      "name": "Iron Mountain Incorporated",
+      "market_cap_mm": 31820,
+      "ev_mm": 50880,
+      "ev_ebitda": 21.85,
+      "p_e": 225.41,
+      "p_cf": 23.82,
+      "ev_revenue": 7.37,
+      "revenue_growth_yoy": 0.122,
+      "ebitda_margin": 0.3374,
+      "net_margin": 0.0209,
+      "debt_ebitda": 8.18,
+      "debt_equity": null,
+      "fcf_yield": null,
+      "roic": null,
+      "roe": null,
+      "roa": 0.0440,
+      "dividend_yield": 0.0313
+    },
+    {
+      "ticker": "SBAC",
+      "name": "SBA Communications Corporation",
+      "market_cap_mm": 20870,
+      "ev_mm": 35920,
+      "ev_ebitda": 19.84,
+      "p_e": 20.30,
+      "p_cf": 16.15,
+      "ev_revenue": 12.76,
+      "revenue_growth_yoy": 0.03,
+      "ebitda_margin": 0.6432,
+      "net_margin": 0.3743,
+      "debt_ebitda": 8.32,
+      "debt_equity": null,
+      "fcf_yield": null,
+      "roic": null,
+      "roe": null,
+      "roa": 0.0825,
+      "dividend_yield": 0.0251
+    },
+    {
+      "ticker": "CCI",
+      "name": "Crown Castle Inc.",
+      "market_cap_mm": 39360,
+      "ev_mm": 68940,
+      "ev_ebitda": 24.83,
+      "p_e": 89.19,
+      "p_cf": 12.91,
+      "ev_revenue": 16.17,
+      "revenue_growth_yoy": -0.04,
+      "ebitda_margin": 0.6510,
+      "net_margin": 0.1041,
+      "debt_ebitda": 10.63,
+      "debt_equity": null,
+      "fcf_yield": null,
+      "roic": null,
+      "roe": null,
+      "roa": 0.0406,
+      "dividend_yield": 0.0471
+    }
+  ],
+  "summary_stats": {
+    "ev_ebitda": {
+      "median": 21.85,
+      "mean": 22.86,
+      "p25": 19.47,
+      "p75": 26.75
+    },
+    "p_e": {
+      "median": 70.64,
+      "mean": 88.15,
+      "p25": 27.77,
+      "p75": 157.30
+    },
+    "ev_revenue": {
+      "median": 12.61,
+      "mean": 12.26,
+      "p25": 10.00,
+      "p75": 14.47
+    },
+    "ebitda_margin": {
+      "median": 0.6432,
+      "mean": 0.5440,
+      "p25": 0.3886,
+      "p75": 0.6500
+    },
+    "debt_ebitda": {
+      "median": 8.18,
+      "mean": 7.71,
+      "p25": 5.70,
+      "p75": 8.25
+    },
+    "dividend_yield": {
+      "median": 0.0313,
+      "mean": 0.0321,
+      "p25": 0.0232,
+      "p75": 0.0414
+    },
+    "revenue_growth_yoy": {
+      "median": 0.051,
+      "mean": 0.044,
+      "p25": 0.015,
+      "p75": 0.096
+    }
+  },
+  "dlr_vs_peers": {
+    "ev_ebitda": {"dlr": 28.47, "peer_median": 21.85, "premium_pct": 0.303},
+    "ebitda_margin": {"dlr": 0.457, "peer_median": 0.643, "note": "DLR lower due to colocation cost structure vs tower REITs"},
+    "debt_ebitda": {"dlr": 6.99, "peer_median": 8.18, "note": "DLR better leveraged than median"},
+    "dividend_yield": {"dlr": 0.0274, "peer_median": 0.0313, "note": "Below median, reflecting growth premium"}
+  }
+}

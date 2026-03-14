@@ -1,0 +1,54 @@
+{
+  "ticker": "O",
+  "collection_timestamp": "2026-03-04T12:00:00Z",
+  "sources_used": [
+    {"name": "StockAnalysis.com", "type": "financial_data", "datasets": ["IS", "BS", "CF"]},
+    {"name": "Realty Income IR", "type": "company_ir", "datasets": ["earnings_releases", "supplemental"]},
+    {"name": "MacroTrends.net", "type": "financial_data", "datasets": ["historical_financials"]},
+    {"name": "Yahoo Finance", "type": "financial_data", "datasets": ["peer_metrics", "valuation"]},
+    {"name": "SEC EDGAR", "type": "regulatory", "datasets": ["10-K", "10-Q"]},
+    {"name": "GurufFocus", "type": "financial_data", "datasets": ["peer_valuation"]}
+  ],
+  "completeness": {
+    "financials": {
+      "annual_years": 5,
+      "quarterly_quarters": 0,
+      "is_complete": true,
+      "bs_complete": true,
+      "cf_complete": true,
+      "missing_fields": ["quarterly data not collected this run"]
+    },
+    "ratios": {
+      "valuation_complete": true,
+      "profitability_complete": true,
+      "leverage_complete": true,
+      "efficiency_complete": true,
+      "per_share_complete": true,
+      "reit_specific_complete": true,
+      "missing_fields": []
+    },
+    "peers": {
+      "peer_count": 5,
+      "peers_with_ev_ebitda": 5,
+      "complete": true,
+      "missing_fields": ["Some peer metrics estimated from limited data"]
+    }
+  },
+  "quality_score": 0.88,
+  "validation_results": {
+    "revenue_positive_all_years": "PASS",
+    "min_3_years_data": "PASS (5 years)",
+    "bs_balances": "PASS (all years ±0%)",
+    "cf_tie_out": "PASS (all years $0 gap with fx_effect)",
+    "debt_reconciliation": "PASS (all years total_debt = ST + LT)",
+    "chronological_order": "PASS (2021 < 2022 < 2023 < 2024 < 2025)",
+    "min_3_peers_with_ev_ebitda": "PASS (5 peers)"
+  },
+  "warnings": [
+    "FFO/AFFO per share for 2021-2023 are [ESTIMATED] based on limited search data",
+    "SGA for 2025 [ESTIMATED] from prior year",
+    "Some peer metrics [ESTIMATED] from partial data",
+    "Quarterly financial data not collected in this run"
+  ],
+  "critical_issues": []
+}

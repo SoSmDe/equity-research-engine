@@ -1,0 +1,35 @@
+{
+  "ticker": "O",
+  "calculated_at": "2026-03-04T12:00:00Z",
+  "company_baseline": {
+    "revenue_cagr_3yr": 0.199,
+    "ebitda_margin_avg_3yr": 0.820,
+    "capex_pct_revenue_avg": 0.010,
+    "da_pct_revenue_avg": 0.435,
+    "wc_pct_revenue_avg": 0.025,
+    "effective_tax_rate": 0.02,
+    "interest_rate_on_debt": 0.042,
+    "notes": "Revenue CAGR inflated by M&A. Organic growth ~2-3%. Capex = maintenance only (excl. acquisitions). Tax near 0% due to REIT pass-through."
+  },
+  "peer_benchmarks": {
+    "peer_median_growth": 0.065,
+    "peer_median_ebitda_margin": 0.85,
+    "peer_median_capex_ratio": 0.008,
+    "peer_median_debt_ebitda": 5.20,
+    "peer_median_affo_yield": 0.056,
+    "peer_median_p_affo": 14.2,
+    "peer_median_dividend_yield": 0.056
+  },
+  "reit_baseline": {
+    "affo_per_share_latest": 4.28,
+    "affo_per_share_growth_3yr_cagr": 0.039,
+    "occupancy_rate_avg": 0.989,
+    "same_store_noi_growth_avg": 0.015,
+    "rent_recapture_rate_avg": 1.039,
+    "walt_years": 8.8,
+    "affo_payout_ratio": 0.755,
+    "initial_yield_on_acquisitions": 0.073,
+    "annual_investment_volume_mm": 6300,
+    "credit_loss_avg_bps": 70
+  }
+}

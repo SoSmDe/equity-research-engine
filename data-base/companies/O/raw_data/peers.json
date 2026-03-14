@@ -1,0 +1,155 @@
+{
+  "ticker": "O",
+  "as_of": "2026-03-04",
+  "peers": [
+    {
+      "ticker": "NNN",
+      "name": "NNN REIT Inc.",
+      "market_cap_mm": 8424,
+      "ev_mm": 12440,
+      "ev_ebitda": 14.2,
+      "p_e": 18.8,
+      "p_affo": 12.3,
+      "p_cf": 12.5,
+      "ev_revenue": 13.4,
+      "revenue_growth_yoy": 0.065,
+      "ebitda_margin": 0.90,
+      "debt_ebitda": 5.71,
+      "fcf_yield": 0.060,
+      "roic": 0.035,
+      "dividend_yield": 0.060,
+      "occupancy_rate": 0.996,
+      "properties_count": 3600,
+      "notes": "34 consecutive years of dividend increases. Conservative, lower-leverage approach."
+    },
+    {
+      "ticker": "WPC",
+      "name": "W.P. Carey Inc.",
+      "market_cap_mm": 15020,
+      "ev_mm": 23710,
+      "ev_ebitda": 16.8,
+      "p_e": 39.6,
+      "p_affo": 14.2,
+      "p_cf": 15.8,
+      "ev_revenue": 14.2,
+      "revenue_growth_yoy": 0.045,
+      "ebitda_margin": 0.82,
+      "debt_ebitda": 6.16,
+      "fcf_yield": 0.056,
+      "roic": 0.028,
+      "dividend_yield": 0.056,
+      "occupancy_rate": 0.985,
+      "properties_count": 1666,
+      "notes": "Diversified net lease, significant industrial. Cut dividend 2023 to exit office. European exposure."
+    },
+    {
+      "ticker": "ADC",
+      "name": "Agree Realty Corporation",
+      "market_cap_mm": 8900,
+      "ev_mm": 12600,
+      "ev_ebitda": 20.4,
+      "p_e": 42.2,
+      "p_affo": 18.5,
+      "p_cf": 19.2,
+      "ev_revenue": 17.8,
+      "revenue_growth_yoy": 0.120,
+      "ebitda_margin": 0.85,
+      "debt_ebitda": 4.50,
+      "fcf_yield": 0.042,
+      "roic": 0.038,
+      "dividend_yield": 0.042,
+      "occupancy_rate": 0.997,
+      "properties_count": 2500,
+      "notes": "Fastest-growing net lease REIT. Premium valuation. Investment-grade tenants focus. [ESTIMATED some metrics]"
+    },
+    {
+      "ticker": "EPRT",
+      "name": "Essential Properties Realty Trust Inc.",
+      "market_cap_mm": 6320,
+      "ev_mm": 8900,
+      "ev_ebitda": 18.3,
+      "p_e": 25.5,
+      "p_affo": 16.8,
+      "p_cf": 17.2,
+      "ev_revenue": 15.8,
+      "revenue_growth_yoy": 0.140,
+      "ebitda_margin": 0.83,
+      "debt_ebitda": 4.80,
+      "fcf_yield": 0.048,
+      "roic": 0.042,
+      "dividend_yield": 0.038,
+      "occupancy_rate": 0.993,
+      "properties_count": 2100,
+      "notes": "Middle-market tenants, higher yields. Strong growth profile. [ESTIMATED some metrics]"
+    },
+    {
+      "ticker": "BNL",
+      "name": "Broadstone Net Lease Inc.",
+      "market_cap_mm": 3180,
+      "ev_mm": 5200,
+      "ev_ebitda": 15.4,
+      "p_e": 22.0,
+      "p_affo": 11.5,
+      "p_cf": 12.8,
+      "ev_revenue": 11.4,
+      "revenue_growth_yoy": 0.052,
+      "ebitda_margin": 0.86,
+      "debt_ebitda": 5.20,
+      "fcf_yield": 0.065,
+      "roic": 0.032,
+      "dividend_yield": 0.058,
+      "occupancy_rate": 0.990,
+      "properties_count": 773,
+      "notes": "Diversified industrial and healthcare net lease. Smallest peer. [ESTIMATED some metrics]"
+    }
+  ],
+  "summary_statistics": {
+    "peer_count": 5,
+    "ev_ebitda": {
+      "median": 16.8,
+      "mean": 17.0,
+      "p25": 14.8,
+      "p75": 19.4
+    },
+    "p_affo": {
+      "median": 14.2,
+      "mean": 14.7,
+      "p25": 12.0,
+      "p75": 17.7
+    },
+    "ebitda_margin": {
+      "median": 0.85,
+      "mean": 0.852,
+      "p25": 0.83,
+      "p75": 0.88
+    },
+    "debt_ebitda": {
+      "median": 5.20,
+      "mean": 5.27,
+      "p25": 4.65,
+      "p75": 5.94
+    },
+    "dividend_yield": {
+      "median": 0.056,
+      "mean": 0.051,
+      "p25": 0.042,
+      "p75": 0.059
+    },
+    "revenue_growth_yoy": {
+      "median": 0.065,
+      "mean": 0.084,
+      "p25": 0.049,
+      "p75": 0.130
+    }
+  },
+  "realty_income_vs_peers": {
+    "ev_ebitda": {"O": 19.4, "peer_median": 16.8, "premium_pct": 15.5},
+    "p_affo": {"O": 15.5, "peer_median": 14.2, "premium_pct": 9.2},
+    "ebitda_margin": {"O": 0.804, "peer_median": 0.85, "vs_median": "below"},
+    "debt_ebitda": {"O": 6.23, "peer_median": 5.20, "vs_median": "above"},
+    "dividend_yield": {"O": 0.049, "peer_median": 0.056, "vs_median": "below"},
+    "notes": "O trades at 15.5% EV/EBITDA premium to peer median, reflecting scale, credit rating, and S&P 500 inclusion."
+  },
+  "data_sources": ["StockAnalysis.com", "Yahoo Finance", "Company press releases", "GurufFocus"],
+  "collected_at": "2026-03-04T12:00:00Z"
+}

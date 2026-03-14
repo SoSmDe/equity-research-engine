@@ -1,0 +1,21 @@
+MSFT Chart Index — Generated 2026-03-05
+============================================================
+01. chart_01_investment_summary.png
+02. chart_02_price_and_pe.png
+03. chart_03_revenue_by_segment.png
+04. chart_04_revenue_ebitda_history_proj.png
+05. chart_05_fcf_capex_trend.png
+06. chart_06_eps_history_proj.png
+07. chart_07_ebitda_margin_expansion.png
+08. chart_08_segment_mix_pie.png
+09. chart_09_roic_roe_trend.png
+10. chart_10_leverage_capex_allocation.png
+11. chart_11_peer_comparison.png
+12. chart_12_dcf_scenarios.png
+13. chart_13_dcf_sensitivity_heatmap.png
+14. chart_14_valuation_football_field.png
+15. chart_15_growth_vs_margin_bubble.png
+16. chart_16_ev_ebitda_history.png
+17. chart_17_scenario_revenue_bridge.png
+18. chart_18_azure_revenue_growth.png
+19. chart_19_comps_implied_prices.png

@@ -1,0 +1,19 @@
+Chart Index - Realty Income (O)
+Generated: 2026-03-04
+Total charts: 15
+
+01 | chart_01_investment_summary.png
+02 | chart_02_revenue_history_projected.png
+03 | chart_03_revenue_by_segment.png
+04 | chart_04_revenue_by_geography.png
+05 | chart_05_ebitda_margin.png
+06 | chart_06_affo_dps.png
+07 | chart_07_leverage.png
+08 | chart_08_peer_paffo.png
+09 | chart_09_peer_dividend_yield.png
+10 | chart_10_dcf_sensitivity.png
+11 | chart_11_occupancy.png
+12 | chart_12_scenario_analysis.png
+13 | chart_13_valuation_football_field.png
+14 | chart_14_risk_matrix.png
+15 | chart_15_ffo_affo_bridge.png

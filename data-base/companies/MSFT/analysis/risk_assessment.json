@@ -1,0 +1,155 @@
+{
+  "ticker": "MSFT",
+  "assessed_at": "2026-03-05T12:00:00Z",
+  "base_year": "FY2025",
+  "risk_framework": "Phase 5 risk register — minimum 7 risks, minimum 3 categories, each with probability/impact/mitigation/monitoring/threshold",
+  "summary": {
+    "total_risks": 8,
+    "categories_covered": ["strategic", "financial", "regulatory", "operational", "geopolitical", "esg_operational"],
+    "overall_risk_level": "moderate",
+    "overall_risk_commentary": "Microsoft's risk profile is moderate despite its scale. The primary risk is a structural one: the company is executing an $80-100B/year AI infrastructure bet that could impair FCF if AI demand disappoints. All other risks (regulatory, OpenAI, geopolitical) are real but individually manageable. The balance sheet (net cash $51B, AAA-rated) provides substantial cushion. The deepest asymmetric risk is DeepSeek/open-source commoditization of the AI layer — if models become free commodities and Azure's AI premium evaporates, the capex investment becomes stranded. This scenario is low probability but high impact.",
+    "risk_to_bull_case": "The bull case requires (a) Azure AI revenue growing 100%+ annually for 3+ years to justify the capex cycle and (b) M365 Copilot penetrating 15-25% of the 400M commercial seat base. Both are achievable but not guaranteed.",
+    "risk_to_bear_case": "A 5-10pp deceleration in Azure growth (from 35-39% to 25-30%) combined with capex staying elevated would compress FCF by $20-30B annually and could reprice the stock toward $300-350 (from $405 current)."
+  },
+  "risks": [
+    {
+      "id": "RISK-01",
+      "category": "strategic",
+      "risk": "AI competition from Google Gemini and open-source models (DeepSeek, Llama) threatening Azure AI premium pricing and Copilot differentiation",
+      "probability": "high",
+      "impact": "high",
+      "risk_score": "high",
+      "risk_score_note": "high × high = high; this is the most consequential single risk to the long-term thesis",
+      "time_horizon": "medium-term",
+      "description": "Google Gemini 2.0 is gaining enterprise traction in Google Workspace and GCP, directly competing with M365 Copilot and Azure OpenAI. DeepSeek R1/R2 demonstrated that frontier-class AI capability can be achieved at ~$6M training cost vs. OpenAI's reported $100M+, fundamentally threatening the defensibility of Microsoft's AI premium. If AI model capability becomes commoditized (open-source models approaching GPT-4o quality), the rationale for paying $30/user/month for M365 Copilot weakens and Azure AI pricing power erodes. Meta's Llama 3.3 and upcoming Llama 4 are enterprise-grade open-source alternatives deployable on any cloud. Enterprise customers may shift to multi-model, multi-cloud AI architectures, reducing Azure's AI stickiness.",
+      "mitigation": "Microsoft has a multi-layered defense: (1) Azure AI Foundry offers 11,000+ models including all major open-source models — positioning Azure as the neutral platform regardless of which model wins; (2) M365 Copilot value proposition increasingly tied to Microsoft Graph data access (calendar, email, Teams history) rather than raw model capability; (3) OpenAI's $250B Azure commitment creates supply-side certainty; (4) Anthropic's $30B Azure commitment as strategic hedge; (5) GitHub Copilot has 77,000+ enterprise customers with deep workflow integration — switching cost is real; (6) Enterprise customers prefer managed AI services over self-managing open-source models (compliance, security, SLA requirements)",
+      "monitoring": "Azure AI revenue growth rate as % of total Azure growth; M365 Copilot seat adoption pace (company discloses directionally); enterprise multi-cloud AI adoption surveys; DeepSeek/Llama enterprise deployment rates",
+      "threshold": "Azure constant-currency growth deceleration below 25% for 2 consecutive quarters; M365 Copilot seat penetration stalling below 5% of commercial base by FY2027; enterprise survey data showing >30% of AI workloads shifting off Azure to self-hosted open-source"
+    },
+    {
+      "id": "RISK-02",
+      "category": "financial",
+      "risk": "Azure AI capex cycle ($60-90B+/year) impairs FCF if demand growth decelerates before depreciation peaks",
+      "probability": "medium",
+      "impact": "high",
+      "risk_score": "medium-high",
+      "risk_score_note": "medium × high = medium-high; probability is medium (demand currently robust) but impact is severe if demand disappoints",
+      "time_horizon": "medium-term",
+      "description": "Microsoft's capex has nearly tripled from $20.6B (FY2021) to $64.6B (FY2025), and management guided FY2026 capex to accelerate further (implied $80-90B+). D&A is already surging (+53% YoY in FY2025 to $34.2B) and will continue rising for years as the massive PPE base ($229.8B net) depreciates over 5-20 year useful lives. FCF conversion has fallen from 68.8% (FY2021) to 44.0% (FY2025) and could fall further. Scenario analysis: If Azure growth decelerates to 20-25% by FY2027 while capex stays at $85B+, FCF could fall to $50-60B range (from $71.6B current), compressing the P/FCF multiple from ~52x current to 40x+ at the same stock price — a meaningful de-rating catalyst. The risk is asymmetric: if Microsoft over-builds capacity ahead of demand, the stranded capex scenario creates permanent capital impairment. Comparable: telecom 3G/4G overbuild cycles of the 2000s.",
+      "mitigation": "Demand visibility is exceptional: Commercial RPO $315B (surged to $625B in Q2 FY2026 including $250B OpenAI Azure commitment), providing multi-year revenue anchoring; Azure currently supply-constrained (demand materially exceeds supply per management); balance sheet net cash $51B with AAA rating provides 18+ months of capex buffer; management has explicitly stated capacity constraint is the binding factor, not demand; modular data center design allows faster demand response",
+      "monitoring": "Azure revenue growth rate (most important); Azure capacity utilization indicators (management commentary); FCF conversion quarterly trend; D&A as % of revenue trajectory; capex guidance updates; RPO growth rate",
+      "threshold": "Azure growth decelerating below 25% constant-currency for 2 consecutive quarters while capex guidance remains $80B+; FCF conversion falling below 35%; management reducing capex guidance would paradoxically be a positive signal (demand met); RPO growth rate decelerating below 20% annually"
+    },
+    {
+      "id": "RISK-03",
+      "category": "regulatory",
+      "risk": "Antitrust and regulatory exposure — FTC scrutiny of OpenAI partnership, EU Digital Markets Act (Teams bundling), EU AI Act compliance costs",
+      "probability": "high",
+      "impact": "medium",
+      "risk_score": "medium-high",
+      "risk_score_note": "high × medium = medium-high; regulatory risk is ongoing and elevated but unlikely to result in structural remedies near-term",
+      "time_horizon": "near-term",
+      "description": "Multi-front regulatory exposure: (1) FTC has opened a review of Microsoft's OpenAI partnership structure — specifically examining whether the exclusive Azure compute arrangement and ~49% economic interest in OpenAI creates an anti-competitive AI platform; (2) EU Digital Markets Act (DMA) compliance — Microsoft was required to unbundle Teams from M365 in Europe in 2023, setting a precedent for further product bundling restrictions; Teams EU separation resulted in modest revenue impact (~$1-2B) but validated the unbundling risk; (3) EU AI Act — Microsoft's Copilot and Azure OpenAI are classified as 'general purpose AI' requiring transparency documentation, bias testing, and registration with EU authorities; compliance costs estimated $100-300M annually; (4) UK CMA cloud market review focusing on Microsoft's hyperscaler market power; (5) Potential Windows/IE-style antitrust action if Microsoft uses Windows/M365 distribution to foreclose AI competitors. The Activision acquisition was cleared after 18 months of regulatory battles in the UK and EU — signals heightened regulatory scrutiny of all future Microsoft M&A.",
+      "mitigation": "Microsoft has proactively complied with EU Teams separation; historically resolved regulatory issues through consent decrees rather than structural breakups; no structural breakup precedent for software companies in US history; legal and government affairs budget estimated $1B+ annually; significant bipartisan political relationships; Satya Nadella's 'open ecosystem' positioning moderates antitrust exposure vs. historical Gates-era combativeness; OpenAI partnership structure was specifically structured to preserve OpenAI's nonprofit mission, providing a regulatory shield",
+      "monitoring": "FTC/DOJ formal investigation announcements; EU AI Act enforcement timeline (full enforcement begins 2026); CMA cloud market study conclusions; Teams EU revenue impact (disclosed quarterly); any new product unbundling orders; M&A clearance difficulty as leading indicator",
+      "threshold": "FTC formal complaint filed against Microsoft/OpenAI arrangement; EU DMA designation of Azure as 'gatekeeper' in cloud infrastructure (would impose interoperability mandates); DOJ antitrust suit alleging Windows/M365 as illegal tying; forced licensing of Copilot/AI models to competitors"
+    },
+    {
+      "id": "RISK-04",
+      "category": "operational",
+      "risk": "OpenAI partnership instability — structural tension between OpenAI's growing independence and Microsoft's commercial exclusivity",
+      "probability": "medium",
+      "impact": "high",
+      "risk_score": "medium-high",
+      "risk_score_note": "medium × high = medium-high; the $250B Azure commitment provides short-term anchoring but the relationship has shown structural tensions",
+      "time_horizon": "medium-term",
+      "description": "OpenAI's relationship with Microsoft is the single largest driver of Azure AI differentiation, but the partnership has shown signs of structural stress: (1) Sam Altman's 2023 board removal and reinstatement revealed governance instability — a repeat event could disrupt the partnership; (2) OpenAI is reportedly pursuing compute partnerships with Oracle (Project Stargate, $500B 4-year commitment) and potentially Google Cloud, which would dilute Azure's AI exclusivity; (3) OpenAI is converting from a nonprofit to a for-profit public benefit corporation — this restructuring reduces Microsoft's governance influence (Microsoft reportedly held a board observer seat under the nonprofit structure); (4) OpenAI launched ChatGPT Enterprise and its own API platform, competing directly with Azure OpenAI Service and creating channel conflict; (5) OpenAI's implied valuation has risen to $157B+ — as the company grows and external investors (SoftBank, UAE sovereign funds) take stakes, Microsoft's leverage over the relationship naturally diminishes. Microsoft has $13B+ invested in OpenAI, but future equity dilution in fundraising rounds could reduce Microsoft's economic interest below the currently reported ~49%.",
+      "mitigation": "The $250B Azure compute commitment creates strong economic alignment through ~2029 — OpenAI cannot abandon Azure without terminating its largest compute subsidy; Microsoft's Azure credits to OpenAI represent a multi-billion dollar annual subsidy; Anthropic partnership ($30B Azure commitment) reduces single-model dependency; Azure AI Foundry's multi-model strategy means Azure is not solely dependent on OpenAI; Microsoft has invested heavily in internal AI capabilities (Phi model series, Orca, MAI-1); GitHub Copilot value is increasingly tied to code context, not just the underlying model",
+      "monitoring": "Any announcement of OpenAI compute partnerships with AWS, GCP, or Oracle (concrete signal of exclusivity erosion); OpenAI board composition changes post-restructuring; OpenAI fundraising rounds and Microsoft equity dilution; Azure OpenAI Service revenue contribution (management provides directional color); OpenAI self-computing infrastructure buildout announcements",
+      "threshold": "OpenAI announces a >10% revenue diversion to non-Azure compute infrastructure; Microsoft's OpenAI equity stake falls below 30% through dilutive rounds; OpenAI terminates exclusive commercial Azure clause (any public announcement); Azure AI growth decelerates to <15% constant-currency for 2 consecutive quarters without operational explanation"
+    },
+    {
+      "id": "RISK-05",
+      "category": "strategic",
+      "risk": "Azure revenue growth deceleration below consensus expectations as hyperscaler market matures and enterprise AI spend normalizes",
+      "probability": "medium",
+      "impact": "high",
+      "risk_score": "medium-high",
+      "risk_score_note": "Azure is the primary value driver (38% model weight from business_model.json) — deceleration directly impacts valuation",
+      "time_horizon": "medium-term",
+      "description": "Consensus models an Azure constant-currency growth trajectory of approximately 35% (FY2025) → 28-30% (FY2026) → 22-25% (FY2027) → 18-20% (FY2028) as the law of large numbers and market saturation compress growth rates. This 'natural deceleration' path is already priced into consensus. The risk is that deceleration is faster or deeper than modeled. Contributing factors: (1) AI workload acceleration, which has added 13pp to Azure growth recently, may not be durable if enterprises pause AI investments amid uncertainty (economic softening, DeepSeek efficiency shock reducing compute needs); (2) AWS is investing aggressively (Trainium chips, Bedrock AI platform) and accelerating to +18-19% growth; (3) GCP is growing faster than Azure on percentage basis (28%+ recently); (4) Enterprise migration to cloud ('lift and shift') is maturing — the remaining workloads are more complex and take longer; (5) Azure's recent growth partially reflects the easy comparison base from FY2023 (6.9% total revenue growth due to deal headwinds). The consensus assumes Azure reaches $140-160B in revenue by FY2028 — any material shortfall creates a significant downside scenario for the stock.",
+      "mitigation": "Azure has multiple growth drivers beyond simple cloud migration: AI inference at scale (OpenAI, Anthropic); sovereign cloud (12+ national clouds with unique regulatory requirements); Azure Arc (hybrid cloud management); Azure for Operators (telecom); GitHub Copilot embedding Azure as default developer platform; RPO $625B provides revenue floor; management has guided Azure growth broadly stable, noting demand is supply-constrained not demand-constrained; Copilot Studio (enterprise AI agents) is creating a new consumption vector not yet in run-rate",
+      "monitoring": "Azure constant-currency growth rate every quarter (most important single metric for the stock); Azure growth relative to AWS and GCP (share gains signal); AI vs. non-AI Azure growth decomposition (management discloses 'AI contribution' in pp); commercial RPO growth rate; Microsoft's capacity additions (new data center regions opened)",
+      "threshold": "Azure growth decelerating below 25% constant-currency for 2 consecutive quarters; Azure growing slower than AWS for the first time since FY2022; AI contribution to Azure growth declining from 13pp to below 8pp; management lowers FY2026 Azure growth guidance below 30% at any point"
+    },
+    {
+      "id": "RISK-06",
+      "category": "geopolitical",
+      "risk": "China revenue exposure and US AI chip export controls limiting Azure's ability to serve China-based customers and restricting NVIDIA GPU access",
+      "probability": "medium",
+      "impact": "medium",
+      "risk_score": "medium",
+      "risk_score_note": "medium × medium = medium; manageable but creates ongoing noise and specific scenario risks",
+      "time_horizon": "near-term",
+      "description": "Two related geopolitical vectors: (1) Microsoft derives approximately 5-7% of revenue from China (licensing, Azure China through 21Vianet partnership, LinkedIn was shut in China in 2021). A deterioration in US-China relations or Chinese government directive to replace Western software ('xinchuang' localization push) could impair this revenue stream. China-based enterprises are increasingly mandated to use domestic alternatives (Huawei Cloud, Alibaba Cloud, Baidu AI). (2) US Commerce Department AI chip export controls (October 2023 BIS rule, updated 2024) restrict sales of NVIDIA A100/H100/H200 and AMD MI series to China and certain other countries. Microsoft cannot equip its Chinese data centers or sell to Chinese customers with advanced AI compute. More broadly, escalating US-China tech decoupling could bifurcate the global AI ecosystem, requiring Microsoft to maintain separate China-compliant and US-compliant product stacks — adding cost and complexity. The NVIDIA dependency itself is also a geopolitical risk: if TSMC-manufactured NVIDIA chips become subject to export restrictions or production disruptions (Taiwan conflict scenario), Microsoft's $80-100B/year capex plan faces sourcing constraints.",
+      "mitigation": "China exposure is limited and declining (LinkedIn already exited; Azure China operated through local JV structure; no direct Microsoft data center operation in China); Microsoft is actively diversifying AI chip sourcing (custom Azure Maia AI accelerator, AMD MI300X, Arm-based instances) to reduce NVIDIA concentration; sovereign cloud investments in non-China geographies hedge against China risk; US government is Microsoft's second-largest customer (DoD, JEDI successor JWCC) — alignment with US security interests provides political protection",
+      "monitoring": "China revenue disclosure (Microsoft discloses geographic revenue annually — US vs. 'other'); US-China diplomatic developments and technology embargo expansion; NVIDIA export control updates from BIS; Taiwan geopolitical stability indicators; Huawei alternative chip ecosystem progress (Ascend AI chips); Chinese government 'xinchuang' policy enforcement pace in enterprise market",
+      "threshold": "BIS export controls expanded to cover cloud services (not just hardware) — would require Microsoft to cease Azure AI services in China; Chinese government directive mandating state-owned enterprises to exit Microsoft products (would impair ~$3-5B annual revenue); Taiwan conflict materially disrupting semiconductor supply chain (NVIDIA, TSMC); Microsoft's China-segment revenue declining >30% in any 12-month period"
+    },
+    {
+      "id": "RISK-07",
+      "category": "financial",
+      "risk": "Activision Blizzard integration complexity — $75B acquisition at peak gaming market faces headwinds from console hardware decline, gaming ad softness, and integration execution risk",
+      "probability": "medium",
+      "impact": "medium",
+      "risk_score": "medium",
+      "risk_score_note": "medium × medium = medium; manageable at Microsoft scale but represents a drag vs. pre-acquisition expectations",
+      "time_horizon": "medium-term",
+      "description": "Microsoft completed the $75B Activision Blizzard acquisition in October 2023 — the largest acquisition in gaming history. Integration risk is real: (1) Xbox hardware revenue declined 25% YoY in FY2025 as the console cycle matures and gaming moves to PC/mobile; (2) Activision's key franchises (CoD, WoW, Diablo, Candy Crush) are facing audience fatigue — CoD annual release cadence is challenging to sustain; (3) Game Pass subscriber growth appears to be moderating; (4) Mobile gaming (Candy Crush, CoD Mobile) is the fastest-growing segment but faces fierce competition from free-to-play alternatives; (5) $5.9B in goodwill and intangibles ($27.6B) from the acquisition could be tested for impairment if gaming market continues to soften; (6) $75B acquisition at ~20x EBITDA implies Microsoft paid a full price — synergy realization is critical to justify the multiple. The MPC segment (which includes gaming) had the lowest operating margin of the three segments at 25.9%, well below Intelligent Cloud (42.0%) and PBP (57.8%); gaming is dilutive to overall MSFT margins.",
+      "mitigation": "Content and services (not hardware) is the growth driver — FY2025 gaming content +16% YoY; Game Pass (30M+ subscribers) provides recurring subscription revenue; Activision mobile gaming (Candy Crush 200M+ MAU) is a valuable, growing asset; cloud gaming (Xbox Cloud Gaming) expands addressable market beyond console hardware; cross-platform distribution and PC gaming growth via Game Pass reduce console hardware dependency; integration synergies (AI-generated game content, cross-platform matchmaking, advertising in games) are multi-year opportunities; $119.5B goodwill on balance sheet (largely from Activision and LinkedIn) is not at immediate impairment risk given segment profitability",
+      "monitoring": "MPC segment operating margin trend; Game Pass subscriber count and ARPU; Xbox content and services growth rate (target >10% sustained); gaming content pipeline (CoD annual release, major Activision franchise announcements); goodwill impairment testing outcomes (disclosed annually); console hardware revenue trajectory as leading indicator of platform health",
+      "threshold": "Game Pass subscribers declining for 2 consecutive quarters; Xbox content and services growth falling below 5% for 2 consecutive quarters; MPC segment operating margin compressing below 20%; any goodwill impairment charge related to gaming CGU (would be a non-cash charge but signals strategic disappointment)"
+    },
+    {
+      "id": "RISK-08",
+      "category": "esg_operational",
+      "risk": "Data center power and water constraints limiting AI infrastructure deployment — capex partially unusable without adequate energy supply and cooling infrastructure",
+      "probability": "medium",
+      "impact": "medium",
+      "risk_score": "medium",
+      "risk_score_note": "medium × medium = medium; material operational risk that could delay (not destroy) the AI infrastructure buildout",
+      "time_horizon": "near-term",
+      "description": "Microsoft's AI data centers require exceptional power density — a single NVIDIA GB300 cluster requires 1+ MW of power, and Microsoft is deploying hundreds of such clusters. Constraints: (1) Power grid capacity in major US data center markets (Northern Virginia/Loudoun County, Phoenix AZ, San Antonio TX) is effectively exhausted — interconnection queues extend 5-10 years; (2) Microsoft has disclosed that a portion of its planned FY2025-FY2026 capex is committed for infrastructure that cannot be fully utilized due to power constraints — implying stranded capex risk; (3) Water usage for cooling is under scrutiny in water-scarce regions (Phoenix, Texas); Microsoft disclosed 1.7B gallons of water consumption in FY2022, with AI data centers consuming 5-10x the water per compute unit vs. traditional servers; (4) Microsoft's carbon-neutral pledge (by 2030) and carbon-negative pledge (by 2050) creates tension with massive new power-hungry infrastructure — the company is buying more renewable energy than any US company but grid reliability requires fossil fuel backup; (5) European data center expansion faces planning permission delays (Ireland, Netherlands have enacted moratoriums), limiting Azure EMEA capacity expansion. This risk directly constrains Azure's ability to meet demand and realize ROI on the capex deployed.",
+      "mitigation": "Microsoft is the world's largest corporate buyer of renewable energy (signing long-term Power Purchase Agreements averaging 5-10 GW annually); investing in advanced nuclear (Three Mile Island restart, small modular reactor investments); deploying liquid cooling (direct-to-chip and immersion) to increase rack power density; geographic diversification of data center investments (expanding in Southeast Asia, Middle East, Australia to access new power grids); modular data center designs that can be deployed in months rather than years; working with utilities on transmission upgrades; Azure Maia custom chip (more compute per watt vs. NVIDIA) directly addresses power efficiency",
+      "monitoring": "Microsoft sustainability reports (water usage, carbon emissions, renewable energy %); management commentary on capacity availability vs. demand gap; Azure capacity additions by region (management discloses new region openings); data center permitting news in key markets; US power grid capacity reports (NERC, EIA); Microsoft's nuclear PPA milestones; Azure service interruption frequency as leading indicator of capacity stress",
+      "threshold": "Microsoft discloses that >20% of committed capex is delayed/stranded due to power unavailability; Azure outages in key regions attributable to power supply issues; management explicitly guides that power constraints will limit Azure revenue growth in a specific fiscal year; EU data center moratoriums spreading to Microsoft's primary European markets (Ireland, Netherlands — already a risk in Netherlands); water usage restrictions materially impacting operations in Phoenix or Texas data centers"
+    }
+  ],
+  "risk_matrix_summary": {
+    "high_probability_high_impact": ["RISK-01 (AI competition)"],
+    "medium_probability_high_impact": ["RISK-02 (capex/FCF)", "RISK-04 (OpenAI instability)", "RISK-05 (Azure deceleration)"],
+    "high_probability_medium_impact": ["RISK-03 (regulatory)"],
+    "medium_probability_medium_impact": ["RISK-06 (geopolitical)", "RISK-07 (Activision integration)", "RISK-08 (power constraints)"],
+    "low_probability_risks_not_in_register": ["Balance sheet / credit risk (net cash $51B, AAA — negligible)", "Currency risk (managed through hedging; ~49% international revenue)", "Key person risk (Satya Nadella; succession planning in place)"]
+  },
+  "risk_interactions": [
+    "RISK-01 and RISK-05 are correlated — AI commoditization (RISK-01) directly causes Azure deceleration (RISK-05); probability of both triggering simultaneously is higher than independent probabilities suggest",
+    "RISK-02 and RISK-05 are structurally linked — capex impairment (RISK-02) materializes if and only if Azure decelerates significantly (RISK-05); these should be modeled together in bear case",
+    "RISK-04 (OpenAI instability) and RISK-01 (AI competition) are complementary risks — loss of OpenAI exclusivity would accelerate AI commoditization thesis",
+    "RISK-08 (power constraints) moderates RISK-02 (capex cycle risk) in a counterintuitive way — if power availability limits buildout, capex could come in below guidance, actually improving FCF vs. consensus"
+  ],
+  "sensitivity_summary": {
+    "highest_value_at_risk": "RISK-02 + RISK-05 combined bear case: Azure grows at 20% instead of consensus 30% in FY2026-FY2028, capex stays at $85B+ annually → FCF falls to $50-60B range → stock de-rating to $320-360 range (15-20% downside from current $405)",
+    "highest_probability_near_term_cost": "RISK-03 (regulatory) — EU AI Act compliance costs ($100-300M/year) and potential further Teams-type unbundling orders are essentially certain over a 2-3 year horizon; already partially reflected in operating cost guidance",
+    "most_asymmetric_risk": "RISK-01 (AI commoditization via DeepSeek/Llama) — low base probability that models become true commodities, but if it happens, Azure AI premium pricing collapses and the $64B+ annual capex becomes partially stranded; unquantifiable upside optionality if Azure AI continues to accelerate offsets this"
+  },
+  "phase": "phase5-analysis",
+  "confidence": 0.90,
+  "generated_at": "2026-03-05T12:00:00Z",
+  "data_sources": {
+    "financials": "data-base/companies/MSFT/raw_data/financials.json",
+    "business_model": "data-base/companies/MSFT/analysis/business_model.json",
+    "industry_context": "data-base/companies/MSFT/analysis/industry_context.json",
+    "peers": "data-base/companies/MSFT/raw_data/peers.json"
+  }
+}

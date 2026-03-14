@@ -1,0 +1,80 @@
+{
+  "ticker": "O",
+  "assessed_at": "2026-03-04T12:00:00Z",
+  "risks": [
+    {
+      "category": "financial",
+      "risk": "Interest rate sensitivity — rising rates compress REIT valuations and increase cost of debt",
+      "probability": "medium",
+      "impact": "high",
+      "mitigation": "A-/A3 credit rating provides cost advantage. Well-laddered debt maturities. 96% fixed-rate debt.",
+      "monitoring": "10-year Treasury yield, Fed funds rate, credit spreads",
+      "threshold": "10yr > 5.5% sustained → significant valuation headwind. Effective rate > 5.0% → margin compression."
+    },
+    {
+      "category": "operational",
+      "risk": "Tenant credit deterioration — Dollar General (3.2% ABR) and Walgreens (3.1% ABR) face headwinds",
+      "probability": "medium",
+      "impact": "medium",
+      "mitigation": "No single tenant > 3.2% of ABR. Credit watchlist ~4.8% of portfolio. Proactive asset management and re-leasing.",
+      "monitoring": "Quarterly occupancy, credit watchlist %, tenant financial health",
+      "threshold": "Credit loss > 100bps → above-normal. Occupancy < 97% → red flag."
+    },
+    {
+      "category": "strategic",
+      "risk": "Acquisition discipline erosion — overpaying for deals as competition intensifies",
+      "probability": "low",
+      "impact": "high",
+      "mitigation": "Track record of disciplined underwriting (7.3% initial yield in 2025). Board oversight. Scale provides negotiating leverage.",
+      "monitoring": "Initial cash yield on acquisitions, acquisition cap rate vs WACC spread",
+      "threshold": "Initial yield < 6.0% → spread compression. Acquisition at cap rate < WACC → destructive."
+    },
+    {
+      "category": "operational",
+      "risk": "E-commerce disruption of retail tenants — 73% of portfolio is retail",
+      "probability": "medium",
+      "impact": "medium",
+      "mitigation": "Focus on service-oriented (QSR, convenience, auto service) and non-discretionary (grocery, dollar stores) retail. These categories are largely e-commerce resistant.",
+      "monitoring": "Retail tenant same-store sales, vacancy rates by retail subcategory, e-commerce penetration by category",
+      "threshold": "Retail occupancy < 96% or rent recapture < 100% → secular headwind materializing."
+    },
+    {
+      "category": "financial",
+      "risk": "Leverage above peer median — Debt/EBITDA 6.2x vs peer median 5.2x",
+      "probability": "low",
+      "impact": "medium",
+      "mitigation": "A-range credit rating differentiates from lower-rated peers at similar leverage. Strong cash flow coverage (interest coverage 4.1x). Leverage partly due to recent M&A.",
+      "monitoring": "Quarterly Debt/EBITDA, credit rating outlook, spread to investment-grade index",
+      "threshold": "Debt/EBITDA > 7.0x → credit downgrade risk. Interest coverage < 3.0x → concern."
+    },
+    {
+      "category": "strategic",
+      "risk": "Law of large numbers — at $62B market cap and 15,500 properties, maintaining growth becomes harder",
+      "probability": "high",
+      "impact": "medium",
+      "mitigation": "Expanding into new asset classes (gaming, data centers) and geographies (Europe). $8B 2026 investment volume targets larger deal sizes.",
+      "monitoring": "Annual AFFO/share growth, investment volume pipeline, new market entry",
+      "threshold": "AFFO/share growth < 2% for 2+ years → growth engine stalling."
+    },
+    {
+      "category": "regulatory",
+      "risk": "REIT tax status or regulatory changes affecting distribution requirements",
+      "probability": "low",
+      "impact": "high",
+      "mitigation": "Well-established REIT regulatory framework. Strong industry lobbying (NAREIT). Low probability of adverse changes.",
+      "monitoring": "Congressional tax reform proposals, IRS REIT rulings",
+      "threshold": "Distribution requirement increase above 90% → cash flow impact."
+    }
+  ],
+  "risk_matrix_summary": {
+    "high_impact_high_prob": [],
+    "high_impact_medium_prob": ["Interest rate sensitivity"],
+    "high_impact_low_prob": ["Acquisition discipline erosion", "REIT regulatory changes"],
+    "medium_impact_medium_prob": ["Tenant credit deterioration", "E-commerce disruption"],
+    "medium_impact_low_prob": ["Leverage above peers"],
+    "medium_impact_high_prob": ["Law of large numbers growth constraint"]
+  },
+  "overall_risk_level": "moderate",
+  "key_risk_theme": "Interest rate environment is the dominant risk factor. Operational risks are well-managed through diversification and proactive asset management. Growth sustainability is the primary strategic concern.",
+  "confidence": 0.82
+}

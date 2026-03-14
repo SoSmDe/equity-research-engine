@@ -1,0 +1,88 @@
+{
+  "ticker": "O",
+  "calculated_at": "2026-03-04T12:00:00Z",
+  "growth": {
+    "revenue_cagr_3yr": 0.199,
+    "revenue_cagr_5yr": 0.289,
+    "ebitda_cagr_3yr": 0.163,
+    "latest_yoy_revenue_growth": 0.091,
+    "affo_per_share_growth_yoy": 0.021,
+    "organic_vs_acquisition": "Primarily acquisition-driven. Organic growth ~2-3% from rent escalators. 2021-2024 growth dominated by VEREIT ($17B) and Spirit ($9.3B) mergers.",
+    "notes": "5yr CAGR inflated by VEREIT (2021) and Spirit (2024) mergers. Normalized organic revenue growth ~2-3%."
+  },
+  "profitability": {
+    "gross_margin_current": 0.926,
+    "gross_margin_trend": "Stable (92-94% range, typical for NNN lease)",
+    "ebitda_margin_current": 0.804,
+    "ebitda_margin_trend": "Declining slightly (87.9% in 2022 → 80.4% in 2025) due to integration costs and rising interest",
+    "net_margin_current": 0.184,
+    "roic": 0.031,
+    "roe": 0.026,
+    "roa": 0.015,
+    "roic_vs_wacc": "ROIC (3.1%) below WACC (~6.5%) on GAAP basis. Normal for asset-heavy REIT. NOI yield on assets (~7.3%) exceeds cost of capital — the relevant REIT metric.",
+    "noi_margin": 0.926,
+    "notes": "GAAP profitability metrics misleading for REITs due to D&A. AFFO yield on cost (7.3%) is the proper return metric."
+  },
+  "cash_flow": {
+    "cfo_mm": 3763,
+    "affo_mm": 3890,
+    "affo_yield": 0.063,
+    "affo_payout_ratio": 0.755,
+    "capex_pct_revenue": 0.845,
+    "capex_trend": "Variable — reflects acquisition volume, not maintenance. Maintenance capex <1% of revenue.",
+    "notes": "Traditional FCF meaningless for acquisition-heavy REIT. AFFO is the cash flow metric. AFFO payout 75.5% is conservative and well-covered."
+  },
+  "leverage": {
+    "net_debt_ebitda": 6.14,
+    "interest_coverage": 4.07,
+    "debt_maturity_profile": "Well-laddered. Only $1.0B (4%) of $28.7B total debt matures in 2025. Weighted average maturity ~6 years.",
+    "deleveraging_pace": "Not actively deleveraging. Leverage stable at 6.0-6.3x. Strategy is to maintain investment-grade leverage, not reduce.",
+    "credit_rating": "A- (S&P) / A3 (Moody's). Among highest-rated REITs.",
+    "effective_interest_rate": 0.042,
+    "debt_maturity_schedule": [
+      {"year": "2026", "amount_bn": 2.8},
+      {"year": "2027", "amount_bn": 3.5},
+      {"year": "2028", "amount_bn": 4.2},
+      {"year": "2029", "amount_bn": 3.8},
+      {"year": "2030", "amount_bn": 4.1},
+      {"year": "2031+", "amount_bn": 10.3}
+    ],
+    "notes": "6.1x Net Debt/EBITDA is above peer median (5.2x) but supported by A-range credit rating. Interest coverage 4.1x adequate but declining trend (5.1x in 2021)."
+  },
+  "historical_acquisition_volume": [
+    {"year": 2021, "volume_bn": 6.3},
+    {"year": 2022, "volume_bn": 9.0},
+    {"year": 2023, "volume_bn": 8.1},
+    {"year": 2024, "volume_bn": 6.5},
+    {"year": 2025, "volume_bn": 6.3}
+  ],
+  "working_capital": {
+    "nwc_pct_revenue": 0.028,
+    "trend": "Stable. Minimal working capital needs for NNN REIT.",
+    "days_receivable": 72,
+    "days_payable": 84,
+    "notes": "Working capital is not a meaningful metric for net lease REITs. Rent collection is highly predictable (98.9% occupancy)."
+  },
+  "earnings_quality": {
+    "cffo_vs_net_income": 3.55,
+    "one_time_items": "Provisions for impairment variable ($100-400M/yr). Gains on property sales boost NI in some years. Spirit merger integration costs in 2024.",
+    "assessment": "High quality. CFO consistently 3-4x net income. AFFO is a clean, recurring cash flow metric. Triple-net lease structure provides highly predictable rental income.",
+    "ffo_reconciliation": "NI ($1,059M) + RE D&A ($2,524M) + Impairments - Gains = FFO (~$4,019M). AFFO = FFO - maintenance capex - straight-line rent adj = ~$3,890M."
+  },
+  "reit_metrics": {
+    "ffo_per_share": 4.42,
+    "affo_per_share": 4.28,
+    "occupancy_rate": 0.989,
+    "same_store_noi_growth": 0.015,
+    "rent_recapture_rate": 1.039,
+    "walt_years": 8.8,
+    "properties_count": 15511,
+    "annualized_base_rent_mm": 5300,
+    "initial_cash_yield_on_acquisitions": 0.073,
+    "credit_loss_bps": 70,
+    "dividend_yield": 0.049,
+    "affo_payout_ratio": 0.755,
+    "notes": "Same-store NOI growth [ESTIMATED] at ~1.5% from contractual rent escalators."
+  },
+  "confidence": 0.85
+}

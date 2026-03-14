@@ -1,0 +1,71 @@
+{
+  "scenario": "base",
+  "ticker": "O",
+  "generated_at": "2026-03-04T12:00:00Z",
+  "projection_years": 5,
+  "revenue_growth": [0.06, 0.05, 0.05, 0.04, 0.04],
+  "ebitda_margin": [0.81, 0.82, 0.82, 0.83, 0.83],
+  "capex_pct_revenue": [0.010, 0.010, 0.010, 0.010, 0.010],
+  "da_pct_revenue": [0.43, 0.43, 0.42, 0.42, 0.41],
+  "working_capital_pct_revenue": [0.025, 0.025, 0.025, 0.025, 0.025],
+  "tax_rate": [0.02, 0.02, 0.02, 0.02, 0.02],
+  "interest_rate_on_debt": 0.042,
+  "wacc": {
+    "risk_free_rate": {"value": 0.043, "source": "10Y US Treasury, March 2026"},
+    "equity_risk_premium": {"value": 0.055, "source": "Damodaran Jan 2026 implied ERP"},
+    "beta": {"value": 0.75, "source": "2yr weekly regression vs S&P 500. Lower beta typical for net lease REITs."},
+    "size_premium": {"value": 0.0, "source": "Mega-cap ($62B market cap), no size premium"},
+    "cost_of_equity": 0.084,
+    "cost_of_debt_pretax": {"value": 0.042, "source": "Weighted avg effective rate on $28.8B outstanding debt"},
+    "tax_rate_for_wacc": 0.02,
+    "cost_of_debt_aftertax": 0.041,
+    "debt_weight": {"value": 0.318, "source": "Total debt $28.8B / (Market cap $61.9B + Debt $28.8B)"},
+    "equity_weight": 0.682,
+    "wacc_calculated": 0.070
+  },
+  "terminal_growth": 0.020,
+  "revenue_growth_by_segment": [
+    {
+      "segment": "Retail Properties",
+      "pct_of_base_revenue": 0.73,
+      "growth": [0.04, 0.04, 0.03, 0.03, 0.03],
+      "rationale": "Mature portfolio, 1-2% rent escalators + modest net new acquisitions"
+    },
+    {
+      "segment": "Industrial Properties",
+      "pct_of_base_revenue": 0.15,
+      "growth": [0.10, 0.08, 0.07, 0.06, 0.06],
+      "rationale": "Secular tailwinds, increasing allocation from management, higher initial yields"
+    },
+    {
+      "segment": "Gaming & Casino Properties",
+      "pct_of_base_revenue": 0.06,
+      "growth": [0.20, 0.15, 0.12, 0.10, 0.08],
+      "rationale": "New growth vector, expanding from Bellagio/Encore deals. Large addressable market."
+    },
+    {
+      "segment": "Other Properties",
+      "pct_of_base_revenue": 0.06,
+      "growth": [0.05, 0.05, 0.04, 0.04, 0.03],
+      "rationale": "Data centers growing, office being reduced. Net modest growth."
+    }
+  ],
+  "reit_specific_assumptions": {
+    "affo_per_share_growth": [0.03, 0.03, 0.03, 0.025, 0.025],
+    "occupancy_rate": [0.985, 0.987, 0.988, 0.989, 0.990],
+    "same_store_noi_growth": [0.015, 0.015, 0.020, 0.020, 0.020],
+    "annual_investment_volume_mm": [8000, 7000, 6500, 6000, 6000],
+    "initial_yield_on_acquisitions": [0.070, 0.068, 0.067, 0.065, 0.065],
+    "credit_loss_bps": [50, 40, 35, 30, 30],
+    "dividend_per_share_growth": [0.025, 0.025, 0.030, 0.025, 0.025],
+    "affo_payout_ratio": [0.755, 0.755, 0.760, 0.760, 0.765]
+  },
+  "catalysts": [],
+  "rationale": {
+    "revenue_growth": "6% in 2026E reflecting $8B guided acquisition volume at 7% yield, then moderating to 4% as acquisition spreads narrow and base grows. Organic same-store growth 1.5-2.0%.",
+    "ebitda_margin": "Improving from 80.4% to 83% as Spirit integration costs fade and scale efficiencies increase. Below peer median (85%) due to portfolio complexity.",
+    "wacc": "7.0% WACC using CAPM: 8.4% CoE (beta 0.75, Rf 4.3%, ERP 5.5%) blended with 4.1% after-tax CoD. Conservative but reflects A-range credit rating.",
+    "terminal_growth": "2.0% — in line with long-term inflation expectations and contractual rent escalators. Below GDP growth, conservative for a growing REIT."
+  },
+  "confidence": 0.80
+}

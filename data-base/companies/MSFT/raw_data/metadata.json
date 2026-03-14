@@ -1,0 +1,63 @@
+{
+  "ticker": "MSFT",
+  "collection_date": "2026-03-05",
+  "source": "web_search_aggregated",
+  "fmp_available": false,
+  "quality_score": 0.92,
+  "completeness": {
+    "financials_annual_years": 5,
+    "financials_quarters": 4,
+    "ratios": true,
+    "peers": true
+  },
+  "data_sources": [
+    {
+      "name": "Microsoft Investor Relations (official)",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/",
+      "data_type": "income statement, press releases",
+      "reliability": "primary"
+    },
+    {
+      "name": "StockAnalysis.com",
+      "url": "https://stockanalysis.com/stocks/msft/financials/",
+      "data_type": "income statement, balance sheet, cash flow, ratios, statistics",
+      "reliability": "high"
+    },
+    {
+      "name": "stock-analysis-on.net",
+      "url": "https://www.stock-analysis-on.net/NASDAQ/Company/Microsoft-Corp/Financial-Statement/Income-Statement",
+      "data_type": "interest expense, interest income, other income/expense breakdown",
+      "reliability": "high"
+    },
+    {
+      "name": "Microsoft SEC 10-K Filings (via SEC EDGAR)",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=10-K",
+      "data_type": "annual financial statements",
+      "reliability": "primary"
+    }
+  ],
+  "coverage": {
+    "annual": {
+      "years": [2021, 2022, 2023, 2024, 2025],
+      "income_statement": "complete",
+      "balance_sheet": "complete",
+      "cash_flow": "complete"
+    },
+    "quarterly": {
+      "periods": ["Q3 FY2025", "Q4 FY2025", "Q1 FY2026", "Q2 FY2026"],
+      "income_statement": "complete",
+      "balance_sheet": "complete",
+      "cash_flow": "complete"
+    }
+  },
+  "known_limitations": [
+    "Q3 FY2025 income tax line estimated from reported net income and pre-tax income",
+    "Q1 FY2026 income tax line estimated from reported net income and stated 18% effective tax rate",
+    "EBT for quarterly periods derived from operating income plus reported other income/expense",
+    "Fiscal year-end stock prices (June 30) are approximate closing prices sourced from public databases; StockAnalysis historical ratios page used for PE/EV multiples",
+    "FY2025 stock price at June 30, 2025 estimated at ~$497 based on available data; may differ slightly from exact closing price",
+    "SAP revenue converted from EUR to USD at approximate exchange rates",
+    "Peer EV/EBITDA and PE ratios are TTM as of data pull date (2026-03-05), not fiscal year-end aligned"
+  ],
+  "notes": "All annual income statement, balance sheet, and cash flow data sourced from StockAnalysis.com and cross-referenced against Microsoft official IR pages. Interest expense/income and other income/expense detail sourced from stock-analysis-on.net which mirrors 10-K filings. Quarterly data sourced from StockAnalysis.com quarterly pages and Microsoft Q2 FY2026 press release. Peer data sourced from StockAnalysis.com statistics pages as of 2026-03-05."
+}

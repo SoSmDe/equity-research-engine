@@ -1,0 +1,37 @@
+{
+  "ticker": "MSFT",
+  "name": "Microsoft Corporation",
+  "exchange": "NASDAQ",
+  "sector": "technology",
+  "sub_sector": "software_infrastructure",
+  "company_type": "mature_value",
+  "description": "Microsoft is a global technology leader generating $281.7B in annual revenue across three segments: Productivity & Business Processes (Office/M365, LinkedIn, Dynamics), Intelligent Cloud (Azure), and More Personal Computing (Windows, Xbox, Search). The company has pivoted to cloud and AI under CEO Satya Nadella since 2014, with Azure growing 39% YoY and a dominant enterprise software franchise.",
+  "headquarters": "Redmond, WA",
+  "ceo": "Satya Nadella",
+  "cfo": "Amy Hood",
+  "employees": 228000,
+  "founded": 1975,
+  "market_cap_mm": 3000000,
+  "enterprise_value_mm": 3050000,
+  "share_price": 397.0,
+  "shares_outstanding_mm": 7430,
+  "website": "https://www.microsoft.com",
+  "key_assets": ["Azure Cloud Platform", "Microsoft 365", "GitHub", "LinkedIn", "Xbox/Gaming", "OpenAI Partnership"],
+  "key_products": ["Azure", "Microsoft 365", "Windows", "Dynamics 365", "GitHub", "LinkedIn", "Xbox", "Copilot"],
+  "geographic_presence": ["United States", "Europe", "Asia Pacific", "Middle East & Africa", "Latin America"],
+  "peer_tickers": ["GOOGL", "AMZN", "ORCL", "CRM", "SAP", "ADBE"],
+  "recent_events": [
+    "FY2026 Q2: $81.3B revenue (+17% YoY), Azure +39%",
+    "OpenAI restructuring: $250B Azure commitment secured",
+    "Anthropic $30B Azure commitment",
+    "Activision Blizzard integration ongoing",
+    "Copilot 100M MAU milestone"
+  ],
+  "data_sources": [
+    "Microsoft FY2025 Annual Report",
+    "SEC 10-K FY2025",
+    "Q2 FY2026 Earnings Release (Jan 2026)"
+  ],
+  "created_at": "2026-03-05T12:00:00Z",
+  "confidence": 0.92
+}

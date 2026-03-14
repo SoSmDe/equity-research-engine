@@ -1,0 +1,86 @@
+{
+  "ticker": "DLR",
+  "name": "Digital Realty Trust, Inc.",
+  "exchange": "NYSE",
+  "sector": "Real Estate",
+  "sub_sector": "Data Center REITs",
+  "company_type": "reit",
+  "description": "Digital Realty Trust is a global data center REIT that owns and operates 310+ facilities across 25+ countries, providing colocation, interconnection, and wholesale data center solutions through its PlatformDIGITAL platform. The company serves 5,000+ customers including over half the Fortune 500, with revenue driven by long-term leases to hyperscale cloud providers and enterprises.",
+  "headquarters": "Austin, TX",
+  "ceo": "Andy Power",
+  "cfo": "Matt Mercier",
+  "employees": 3936,
+  "founded": 2004,
+  "market_cap_mm": 61190,
+  "enterprise_value_mm": 77390,
+  "share_price": 178.69,
+  "shares_outstanding_mm": 343.6,
+  "website": "https://www.digitalrealty.com",
+  "key_assets": [
+    "310+ data center facilities globally",
+    "PlatformDIGITAL global data center platform",
+    "ServiceFabric interconnection platform (600+ DCs)",
+    "769 MW capacity under construction",
+    "Land bank for future development",
+    "Interxion European portfolio (112 facilities)",
+    "Teraco Africa portfolio (55% stake)"
+  ],
+  "key_products": [
+    "Wholesale Colocation (>1 MW)",
+    "Retail Colocation (<1 MW)",
+    "Interconnection & Cross-Connects",
+    "Powered Base Building",
+    "Build-to-Suit Data Centers",
+    "AI-Ready / DGX-Ready Facilities",
+    "ServiceFabric Orchestration"
+  ],
+  "geographic_presence": [
+    "United States (121 facilities)",
+    "Europe (112 facilities)",
+    "Latin America (36 facilities)",
+    "Africa (16 facilities)",
+    "Asia-Pacific (16 facilities)",
+    "Australia (6 facilities)",
+    "Canada (3 facilities)"
+  ],
+  "peer_tickers": ["EQIX", "AMT", "IRM", "SBAC", "CCI"],
+  "recent_events": [
+    {
+      "date": "2026-02-05",
+      "event": "Q4 2025 earnings: revenue $1.63B (+13.9% YoY), core FFO $7.39/share FY2025 (+10%), 2026 guidance FFO $7.90-$8.00/share",
+      "category": "earnings"
+    },
+    {
+      "date": "2026-01-15",
+      "event": "Entered Malaysia via acquisition of CSF Advisers (TelcoHub 1 data center, Cyberjaya), closing expected H1 2026",
+      "category": "acquisition"
+    },
+    {
+      "date": "2025-10-23",
+      "event": "Q3 2025 earnings: core FFO up 13% YoY, renewal spreads +8%, record bookings pace",
+      "category": "earnings"
+    },
+    {
+      "date": "2025-11-01",
+      "event": "NRT14 Tokyo facility certified as NVIDIA DGX-Ready Data Center with Blackwell GPUs",
+      "category": "product"
+    },
+    {
+      "date": "2025-09-15",
+      "event": "Partnership with DXC Technology to accelerate enterprise AI adoption globally",
+      "category": "other"
+    }
+  ],
+  "data_sources": [
+    "Digital Realty Investor Relations",
+    "SEC 10-K (Dec 31, 2024)",
+    "Q4 2025 Earnings Call Transcript",
+    "Q3 2025 Earnings Release",
+    "stockanalysis.com",
+    "Yahoo Finance",
+    "Wikipedia"
+  ],
+  "created_at": "2026-03-04T12:00:00Z",
+  "updated_at": "2026-03-04T12:00:00Z",
+  "confidence": 0.88
+}

@@ -1,0 +1,185 @@
+{
+  "ticker": "DLR",
+  "created_at": "2026-03-04T12:00:00Z",
+  "valid_until": "2027-03-04T12:00:00Z",
+  "trigger_update_if": ["major regulatory change (federal permitting, EU energy directive)", "industry disruption (new technology, market crash)", "power market structural shift", "REIT tax law change"],
+
+  "industry": "Global Data Center Colocation & Interconnection",
+  "sub_industry": "Data Center REITs",
+  "market_size_bn": 104,
+  "market_size_year": 2025,
+  "market_size_source": "MarketsandMarkets (2025). Range: $65-106B depending on scope definition.",
+  "growth_rate": 0.14,
+  "growth_rate_source": "MarketsandMarkets: 14.4% CAGR to 2030. Range across sources: 10-19% CAGR depending on scope (colocation-only vs broader data center market).",
+  "projected_market_size_2030_bn": 204,
+
+  "key_players": [
+    {"name": "Equinix (EQIX)", "type": "public_reit", "market_cap_bn": 95.5, "focus": "Retail colocation & interconnection leader. 260+ DCs in 72 metros. 18.9% global colocation market share.", "competitive_position": "market_leader"},
+    {"name": "Digital Realty (DLR)", "type": "public_reit", "market_cap_bn": 61.2, "focus": "Wholesale colocation leader. 310+ DCs in 50+ metros. 28% US wholesale market share. Growing retail via Interxion.", "competitive_position": "strong_second"},
+    {"name": "QTS Data Centers (Blackstone)", "type": "private", "estimated_capacity_mw": 4752, "focus": "US hyperscale-focused. 20 projects. Aggressive growth backed by Blackstone capital.", "competitive_position": "top_5"},
+    {"name": "Vantage Data Centers (DigitalBridge)", "type": "private", "estimated_capacity_mw": 4187, "focus": "Hyperscale campuses in NA and Europe. 12 projects. Rapidly expanding development pipeline.", "competitive_position": "top_5"},
+    {"name": "CyrusOne (KKR/GIP)", "type": "private", "estimated_capacity_mw": 789, "focus": "US and European hyperscale. 14 projects across 9 states. Taken private 2022.", "competitive_position": "mid_tier"},
+    {"name": "NTT Global Data Centers", "type": "corporate", "market_cap_bn": null, "focus": "Global operator backed by NTT Corp. Strong in Asia, expanding NA/Europe.", "competitive_position": "top_5"},
+    {"name": "Iron Mountain (IRM)", "type": "public_reit", "market_cap_bn": 31.8, "focus": "Aggressive hyperscale expansion from records management base. Growing pipeline.", "competitive_position": "mid_tier_growing"},
+    {"name": "CoreSite (American Tower)", "type": "subsidiary", "market_cap_bn": null, "focus": "Network-dense US colocation. Acquired by AMT in 2022. Key interconnection hubs.", "competitive_position": "niche_strong"},
+    {"name": "STACK Infrastructure", "type": "private", "estimated_capacity_mw": null, "focus": "Wholesale and hyperscale-ready campuses. IPI Partners-backed.", "competitive_position": "mid_tier"},
+    {"name": "Aligned Data Centers", "type": "private", "estimated_capacity_mw": null, "focus": "Cooling technology innovation. Acquired by AIP/MGX/GIP for $40B (closing H1 2026).", "competitive_position": "mid_tier_growing"}
+  ],
+
+  "industry_stage": "High growth, consolidating. Record demand driven by AI/cloud. Private capital ($200B+) flooding sector. Public REITs face intensifying competition from PE-backed operators but benefit from scale, capital access, and customer relationships.",
+  "barriers_to_entry": "Very high. Capital intensity ($8-12M per MW to build). Power procurement lead times 2-5 years in constrained markets. Permitting complexity increasing (238 state bills in 2025). Customer switching costs high (data gravity). Network effects in interconnection. Construction cycle 18-36 months.",
+
+  "industry_trends": [
+    {
+      "trend": "AI Infrastructure Demand Supercycle",
+      "impact": "strongly_positive",
+      "timeframe": "2024-2030+",
+      "description": "AI training and inference workloads driving unprecedented demand for high-density data center capacity (50-100 kW/rack vs traditional 5-7 kW). Hyperscaler capex collectively exceeds $300B in 2025. Global capacity projected to increase 97 GW by 2030. DLR's NVIDIA DGX-Ready certification and $180+/kW pricing for AI-ready capacity position it as a direct beneficiary.",
+      "dlr_exposure": "high"
+    },
+    {
+      "trend": "Power Scarcity as Primary Constraint",
+      "impact": "positive_for_incumbents",
+      "timeframe": "2025-2030",
+      "description": "Grid capacity constraints in key markets (Northern Virginia vacancy 0.72%, primary market vacancy 1.6%). Power procurement — not land or capital — is the binding constraint. US data center power demand projected to quadruple by 2030 ($240B grid investment needed). Incumbents with secured power (DLR: 5 GW power bank) have massive advantage over new entrants.",
+      "dlr_exposure": "high"
+    },
+    {
+      "trend": "Private Capital Influx & Competition Intensification",
+      "impact": "mixed",
+      "timeframe": "2024-2028",
+      "description": "PE firms (Blackstone, KKR, DigitalBridge, GIP) have deployed $200B+ into data centers. Aligned DC sold for $40B (2026). QTS has 4,752 MW pipeline. Private operators can move faster on capex decisions (no public market scrutiny). Creates pricing pressure in hyperscale wholesale but also validates sector economics and raises replacement cost floor.",
+      "dlr_exposure": "medium"
+    },
+    {
+      "trend": "Colocation Pricing Reset Upward",
+      "impact": "positive",
+      "timeframe": "2024-2028",
+      "description": "Average rates reached $184/kW-month in H1 2025 (up from ~$120 in 2021). 10 MW+ deployments saw 19% increases. Rental rates up 13-37% YoY depending on market/size. Near-zero vacancy supports continued pricing power. DLR's renewal spreads +8% cash and pricing >$180/kW for AI-ready capacity.",
+      "dlr_exposure": "high"
+    },
+    {
+      "trend": "Regulatory Tightening & Permitting Complexity",
+      "impact": "mixed",
+      "timeframe": "2025-2030",
+      "description": "238 data center bills introduced across all 50 US states in 2025 (40+ enacted). EU Energy Efficiency Directive mandates PUE/WUE reporting. States tying tax exemptions to renewable energy procurement. Local community opposition increasing. Permitting now top constraint alongside power. Benefits incumbents with existing entitlements; raises barriers for new entrants.",
+      "dlr_exposure": "slightly_positive"
+    },
+    {
+      "trend": "Market Bifurcation: Hyperscale Campuses vs Interconnection Hubs",
+      "impact": "positive",
+      "timeframe": "2025-2030",
+      "description": "Industry splitting: (1) power-dense AI training campuses in secondary markets near power, and (2) connectivity-focused enterprise platforms in urban metros for low-latency inference/storage. Hyperscalers bifurcating footprints (centralized training, distributed inference). DLR serves both segments — wholesale campuses + Interxion/ServiceFabric interconnection.",
+      "dlr_exposure": "high"
+    },
+    {
+      "trend": "Sustainability & Renewable Energy Mandates",
+      "impact": "mixed",
+      "timeframe": "ongoing",
+      "description": "Enterprise customers demanding carbon footprint data. States conditioning incentives on renewable procurement (Virginia, Oregon). EU mandating efficiency reporting. Permits increasingly require liquid cooling, non-potable water, heat reuse. Data centers projected to consume 12% of US electricity by 2028. Cost compliance burden but competitive differentiator for leaders.",
+      "dlr_exposure": "medium"
+    },
+    {
+      "trend": "Hyperscaler Self-Build Risk",
+      "impact": "negative",
+      "timeframe": "long-term",
+      "description": "Major cloud providers (AWS, Microsoft, Google, Meta) increasingly building owned campuses for largest deployments. Self-build particularly for AI training mega-clusters. However, third-party demand remains strong for: (1) latency-sensitive regional deployments, (2) time-to-market critical projects, (3) multi-cloud enterprise needs. Net effect: high end of wholesale shifts to self-build, but addressable market still growing faster than supply.",
+      "dlr_exposure": "medium"
+    }
+  ],
+
+  "market_position": {
+    "tier": "Tier 1 Global Data Center REIT",
+    "rank_by_revenue": "#2 globally among colocation providers (behind Equinix). FY2025 revenue $6.1B vs EQIX ~$9.3B.",
+    "rank_by_market_cap": "#2 among listed data center REITs ($61B vs EQIX $95B). #5-6 overall including private operators by capacity.",
+    "rank_by_capacity": "#1 in US wholesale colocation (28% market share). 310+ facilities across 50+ metros, 25+ countries.",
+    "positioning": "Global platform company — wholesale-dominant with growing retail colocation (Interxion) and interconnection (ServiceFabric). Differentiated by geographic breadth, power procurement capabilities, and JV capital model. Positioned as 'home for AI infrastructure' alongside traditional enterprise/cloud workloads.",
+    "competitive_strategy": "Scale + Power + Platform. Secure power in constrained markets (5 GW bank), develop at attractive yields (11.9% stabilized), cross-sell interconnection to increase ARPU, recycle capital through JVs (Blackstone $7B) to fund growth without excessive leverage. Multi-tenant campus model vs competitor single-tenant builds."
+  },
+
+  "peer_positioning": {
+    "vs_growth": "Above median. FY2025 revenue growth ~12% vs peer median 5.1%. Core FFO/share +10% YoY. Record bookings $1.2B (70% above 5-year avg). Leading growth among data center REITs.",
+    "vs_margins": "Below median on EBITDA margin (45.7% vs peer median 64.3%). Expected — colocation cost structure significantly heavier than tower REITs (AMT, SBAC, CCI which are 64-65% margins). vs EQIX (44.0%): in-line. Fair comparison limited to EQIX and IRM among true data center peers.",
+    "vs_leverage": "Better than median. Debt/EBITDA 6.99x vs peer median 8.18x. Net debt/EBITDA 4.9x. Investment-grade credit (BBB/Baa2). Actively deleveraging through JV capital recycling.",
+    "vs_valuation": "Premium to peers. EV/EBITDA 28.47x vs peer median 21.85x (+30.3% premium). P/FFO 27.2x vs historical 5yr average ~24.5x. Premium reflects: AI demand optionality, development pipeline value, global platform scarcity.",
+    "vs_dividend": "Below median yield (2.74% vs peer median 3.13%). Reflects growth premium — market pricing DLR for FFO growth rather than yield. FFO payout ratio 73.9% provides coverage and reinvestment capacity."
+  },
+
+  "regulatory_environment": {
+    "key_regulations": [
+      "REIT tax structure: Must distribute ≥90% of taxable income as dividends. TRS limit increasing to 25% of assets in 2026 (from 20%). Provides tax-efficient structure but constrains retained earnings for reinvestment.",
+      "US state zoning & permitting: 238 data center bills across 50 states in 2025, 40+ enacted. Virginia ties tax exemptions to renewable procurement. Oregon POWER Act (Aug 2025) establishes special DC electricity rates. Local community opposition increasing.",
+      "EU Energy Efficiency Directive (EED): Mandates PUE and WUE reporting for EU data centers. Affects DLR's 112 European facilities (Interxion portfolio). Compliance costs moderate but manageable.",
+      "EU NIS 2 & DORA: Cybersecurity and operational resilience requirements for critical infrastructure. Expanded scope covers data center operators. Requires incident reporting, supply chain security, third-party risk management.",
+      "EU AI Act: Risk assessments for hosted AI workloads. Documentation requirements for AI infrastructure. Affects DLR's European DGX-Ready and AI-hosting facilities.",
+      "EPA permitting guidance (2025): Federal streamlining of data center construction permits. Positive for development pipeline execution timelines."
+    ],
+    "upcoming_changes": [
+      "US federal permitting reform — Executive Order (July 2025) streamlining approvals, but implementation varies by state",
+      "Potential carbon pricing mechanisms in US (state-level, not federal in near term)",
+      "EU data center energy consumption reporting expansion expected 2026-2027",
+      "State-level water usage restrictions tightening (Arizona, Texas, California water-stressed markets)",
+      "Potential REIT tax reform (unlikely near-term but periodic Congressional attention)"
+    ],
+    "impact_on_company": "Moderately positive net effect. Regulatory complexity raises barriers to entry (benefits incumbents). REIT structure provides tax-efficient income distribution. EU compliance costs manageable given Interxion's established presence. Main risk: permitting delays could slow development pipeline delivery."
+  },
+
+  "key_input_costs": {
+    "electricity": {
+      "pct_of_revenue": 0.233,
+      "trend": "increasing",
+      "description": "Largest operating cost. Wholesale electricity costs near data centers up 267% in 5 years. Mostly pass-through to tenants (matched by tenant reimbursement revenue), but power procurement pricing affects competitiveness. DLR negotiates long-term PPAs and utility contracts. Markets with cheap power (Texas, Charlotte) gaining share from constrained markets (NoVA, Dublin).",
+      "hedging": "Long-term utility contracts and corporate PPAs provide multi-year cost visibility. Pass-through structure insulates margins but rising power costs reduce tenant willingness to pay high base rents."
+    },
+    "construction_labor_and_materials": {
+      "pct_of_revenue": null,
+      "trend": "increasing",
+      "description": "Development CapEx ~$3B in FY2025. Construction costs rising due to labor shortages (skilled electrical, mechanical trades), material costs (steel, copper, generators), and supply chain bottlenecks. Management estimates tariff impact <5% on build costs. Mitigated by development yields remaining attractive at 11.9% stabilized.",
+      "hedging": "Fixed-price contracts where possible. Pre-fabricated modular construction reduces on-site labor dependency. Geographic diversification allows shifting development to lower-cost markets."
+    },
+    "interest_rates": {
+      "pct_of_revenue": 0.082,
+      "trend": "stable_to_declining",
+      "description": "Interest expense ~$500M FY2025 (8.2% of revenue). As capital-intensive REIT with $18.2B total debt, DLR is sensitive to rate movements. Investment-grade credit (BBB/Baa2) provides access to debt markets. Weighted average rate declining through refinancing. JV model reduces balance sheet funding needs.",
+      "hedging": "76% fixed-rate debt. Staggered maturities. JV capital recycling reduces incremental borrowing need."
+    },
+    "land": {
+      "pct_of_revenue": null,
+      "trend": "increasing",
+      "description": "Land costs rising in primary markets, particularly power-adjacent sites. DLR's existing land bank provides significant advantage. Site selection now driven by power availability rather than traditional real estate factors.",
+      "hedging": "Extensive land bank already secured. Long-term ground leases in key markets."
+    }
+  },
+
+  "pricing_power": {
+    "assessment": "Strong and improving",
+    "evidence": "Cash renewal spreads +8% in FY2025. New hyperscale pricing >$180/kW (up from ~$120 in 2021). Contractual escalators 2-4% (management pushing toward 4% and CPI-linked). Primary market vacancy at 1.6% (NoVA 0.72%). 75% of development pipeline pre-leased.",
+    "constraints": "Hyperscaler bargaining power on largest (100+ MW) deployments. Self-build competition at top end. Long-term leases lock in rates (miss upside during inflation, but protect downside)."
+  },
+
+  "supply_demand_dynamics": {
+    "demand": "Record and accelerating. Global data center capacity projected +97 GW by 2030. AI training/inference driving step-function increase. Hyperscaler capex >$300B in 2025. DLR bookings $1.2B in FY2025 (70% above 5-year average).",
+    "supply": "Severely constrained. Primary market vacancy 1.6%. 75% of 5,242 MW North American pipeline pre-leased. Power procurement bottleneck (2-5 year lead times). Permitting delays and community opposition limiting new supply. Construction capacity stretched.",
+    "equilibrium_outlook": "Supply deficit expected to persist through 2028-2029. Pricing power sustained for operators with secured power and entitled sites. Risk of localized oversupply in secondary markets by 2028-2029 if power constraints ease."
+  },
+
+  "data_sources": [
+    "MarketsandMarkets Data Center Colocation Market Report (2025)",
+    "Mordor Intelligence Data Center Colocation Market (2025)",
+    "JLL 2026 Global Data Center Outlook",
+    "DataCenterKnowledge: Power Not Space (2026)",
+    "DataCenterKnowledge: Data Center Compliance (2026)",
+    "Nareit: Data Center REITs See Robust Demand (2025)",
+    "Deloitte: Can US Infrastructure Keep Up with AI Economy",
+    "Digital Realty Q4 2025 Earnings Call Transcript (Feb 2026)",
+    "Digital Realty Q4 2025 Earnings Release (Feb 2026)",
+    "SEC 10-K Filing DLR (Dec 31, 2024)",
+    "ResearchAndMarkets: Data Center Colocation Company Evaluation (2025)",
+    "Congress.gov CRS Report R48762: Data Center Energy Infrastructure",
+    "WilmerHale: State Regulation of Data Centers (2026)",
+    "White & Case: EU Data Centre Regulatory Landscape (2026)",
+    "companies/DLR/raw_data/peers.json",
+    "companies/DLR/raw_data/ratios.json",
+    "companies/DLR/analysis/business_model.json"
+  ]
+}

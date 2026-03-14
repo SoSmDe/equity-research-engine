@@ -1,0 +1,231 @@
+{
+  "ticker": "DLR",
+  "created_at": "2026-03-04T12:00:00Z",
+  "valid_until": "2028-03-04T12:00:00Z",
+  "trigger_update_if": ["M&A > $500M", "segment reporting change", "strategy pivot", "new product line launch", "geographic exit"],
+  "fiscal_year_basis": "FY2025",
+  "total_revenue_mm": 6113,
+
+  "revenue_segments": {
+    "by_product": [
+      {
+        "name": "Wholesale Colocation (>1 MW)",
+        "revenue_mm": 2530,
+        "pct_of_total": 0.414,
+        "growth_rate": 0.14,
+        "margin": 0.52,
+        "key_driver": "MW deployed × contracted $/kW × annual escalators (2-3%). Hyperscale cloud + AI training leases, 10-15 yr terms.",
+        "outlook": "Strong — record $800M+ hyperscale bookings in FY2025; 769 MW under construction at 11.9% stabilized yield; AI-driven demand accelerating; Americas 65% of new signings.",
+        "data_quality": "medium",
+        "notes": "Estimated from in-place annualized rent split (~62% >1MW) applied to total rental revenue. DLR does not separately report wholesale vs retail revenue."
+      },
+      {
+        "name": "Retail Colocation (<1 MW)",
+        "revenue_mm": 1555,
+        "pct_of_total": 0.254,
+        "growth_rate": 0.08,
+        "margin": 0.58,
+        "key_driver": "Cabinet/cage occupancy × per-kW pricing × interconnection attach rate. 1-5 yr leases with higher churn but better unit economics.",
+        "outlook": "Stable — record 0-1MW bookings (~$340M FY2025, +35% YoY); +8% cash renewal spreads; Interxion European retail base provides density.",
+        "data_quality": "medium",
+        "notes": "Estimated as residual of total rental revenue ($4,085M) minus estimated wholesale ($2,530M). Includes Interxion European colocation."
+      },
+      {
+        "name": "Interconnection",
+        "revenue_mm": 479,
+        "pct_of_total": 0.078,
+        "growth_rate": 0.12,
+        "margin": 0.78,
+        "key_driver": "Cross-connects × $/connection + ServiceFabric recurring subscriptions + cloud on-ramps. Minimal incremental CapEx per connection.",
+        "outlook": "Strong — fastest-growing and highest-margin segment; ServiceFabric now at 700+ DCs, 300+ cloud on-ramps, 30+ metros; record EMEA interconnection bookings.",
+        "data_quality": "high",
+        "notes": "Directly reported as 'Interconnection and other' line item ($478.7M FY2025). Includes ServiceFabric platform revenue."
+      },
+      {
+        "name": "Tenant Reimbursements",
+        "revenue_mm": 1406,
+        "pct_of_total": 0.230,
+        "growth_rate": 0.08,
+        "margin": 0.02,
+        "key_driver": "Power consumption (kWh) × utility rate. Pass-through from tenants to utility providers; grows with portfolio size and electricity costs.",
+        "outlook": "Growing with portfolio expansion and electricity cost inflation, but near-zero margin contribution. Power costs rising in constrained markets.",
+        "data_quality": "high",
+        "notes": "Directly reported: Utilities $1,254.5M + Other $151.2M = $1,405.7M. Rounded to $1,406M. Near-zero margin — offset by matching Utilities expense ($1,426.5M)."
+      },
+      {
+        "name": "Fee Income & Other",
+        "revenue_mm": 143,
+        "pct_of_total": 0.023,
+        "growth_rate": 0.25,
+        "margin": 0.90,
+        "key_driver": "JV assets under management × management fee rate. Blackstone $7B JV partnership is primary driver; new JV formation adds fee base.",
+        "outlook": "Growing — expanding JV program with institutional partners; capital-light fee income scales with development pipeline without balance sheet impact.",
+        "data_quality": "high",
+        "notes": "Directly reported: Fee income $137.2M + Other $6.6M = $143.8M. Rounded to $143M."
+      }
+    ],
+    "by_geography": [
+      {
+        "name": "Americas",
+        "revenue_mm": 3485,
+        "pct_of_total": 0.570,
+        "growth_rate": 0.13,
+        "key_driver": "US hyperscale demand (NoVA, Dallas, Chicago, Silicon Valley) + LatAm (Brazil via Ascenty). 160 facilities (US 121, LatAm 36, Canada 3). Americas = 65% of Q4 2025 bookings.",
+        "outlook": "Strong — US hyperscale AI demand accelerating; Northern Virginia 800 MW in-place + 300 MW readying for 2027-2029; Charlotte, Atlanta emerging markets.",
+        "data_quality": "medium",
+        "notes": "Estimated from FY2024 US/international split (~52/48) adjusted for FY2025 booking patterns (Americas 65% of new signings). DLR does not report geographic revenue in earnings releases."
+      },
+      {
+        "name": "EMEA",
+        "revenue_mm": 2140,
+        "pct_of_total": 0.350,
+        "growth_rate": 0.08,
+        "key_driver": "Interxion European colocation portfolio (Amsterdam, Frankfurt, London, Paris, Dublin, Marseille) + Teraco Africa (55% stake). 128 facilities (Europe 112, Africa 16).",
+        "outlook": "Stable growth — record EMEA interconnection bookings; expansion into Tel Aviv and Lisbon; power constraints in Dublin/Amsterdam limiting new supply (benefits incumbents).",
+        "data_quality": "medium",
+        "notes": "Estimated. Interxion contribution dominates European revenue. Africa (Teraco) included in EMEA per DLR reporting convention."
+      },
+      {
+        "name": "APAC",
+        "revenue_mm": 488,
+        "pct_of_total": 0.080,
+        "growth_rate": 0.20,
+        "key_driver": "Japan (Tokyo NRT14 DGX-Ready), Singapore, South Korea, Hong Kong, Australia. Newest expansion: Malaysia (Cyberjaya) and Indonesia (Jakarta JV). 22 facilities.",
+        "outlook": "Fastest-growing region — APAC cloud and AI demand accelerating; Malaysia 10x expansion potential; NVIDIA partnership positions DLR for Japan AI market.",
+        "data_quality": "medium",
+        "notes": "Estimated from facility count and booking proportions. Smallest region by revenue but highest growth rate. DLR expanding aggressively: Indonesia JV, Malaysia acquisition."
+      }
+    ],
+    "product_totals_check": {
+      "sum_revenue_mm": 6113,
+      "sum_pct_of_total": 0.999,
+      "note": "Rounding to 3 decimal places. Actual sum = 0.414 + 0.254 + 0.078 + 0.230 + 0.023 = 0.999. Within 95-105% MECE tolerance."
+    },
+    "geography_totals_check": {
+      "sum_revenue_mm": 6113,
+      "sum_pct_of_total": 1.000,
+      "note": "0.570 + 0.350 + 0.080 = 1.000"
+    }
+  },
+
+  "cost_structure": [
+    {
+      "category": "Utilities (Power)",
+      "amount_mm": 1427,
+      "pct_of_revenue": 0.233,
+      "trend": "increasing",
+      "vs_peers": "above median",
+      "notes": "Largely pass-through (offset by Tenant Reimbursements revenue). Rising due to portfolio growth + electricity cost inflation. Data center-specific cost; tower REITs (AMT, SBAC, CCI) have negligible utility costs."
+    },
+    {
+      "category": "Rental Property Operating",
+      "amount_mm": 1081,
+      "pct_of_revenue": 0.177,
+      "trend": "stable",
+      "vs_peers": "above median",
+      "notes": "Property maintenance, on-site labor, repairs, facility management. Higher than tower REITs due to data center operational complexity. Labor cost inflation pressure (noted in Q4 2025 call)."
+    },
+    {
+      "category": "Depreciation & Amortization",
+      "amount_mm": 1895,
+      "pct_of_revenue": 0.310,
+      "trend": "increasing",
+      "vs_peers": "above median",
+      "notes": "Very high for REIT — driven by capital-intensive data center construction. GAAP earnings suppressed by D&A; FFO adds back real estate D&A. Growing as development pipeline delivers new capacity."
+    },
+    {
+      "category": "General & Administrative",
+      "amount_mm": 554,
+      "pct_of_revenue": 0.091,
+      "trend": "stable",
+      "vs_peers": "in-line",
+      "notes": "Corporate overhead, compensation, professional services. Includes stock-based compensation. Declining as % of revenue due to operating leverage on growing revenue base."
+    },
+    {
+      "category": "Property Taxes & Insurance",
+      "amount_mm": 221,
+      "pct_of_revenue": 0.036,
+      "trend": "stable",
+      "vs_peers": "in-line",
+      "notes": "Property taxes $201M + Insurance ~$20M. Relatively stable percentage; grows with portfolio value. Jurisdictional variation (US property taxes higher than some international markets)."
+    },
+    {
+      "category": "Interest Expense",
+      "amount_mm": 500,
+      "pct_of_revenue": 0.082,
+      "trend": "stable",
+      "vs_peers": "below median",
+      "notes": "FY2025 estimated ~$500M (FY2024 was $453M). DLR Debt/EBITDA 6.99x vs peer median 8.18x — better leveraged. Net debt/EBITDA 4.9x. Weighted average rate declining via refinancing."
+    },
+    {
+      "category": "Transaction & Integration",
+      "amount_mm": 185,
+      "pct_of_revenue": 0.030,
+      "trend": "volatile",
+      "vs_peers": "above median",
+      "notes": "M&A-related costs. Elevated in FY2025 due to Malaysia acquisition, Jakarta JV, ongoing portfolio optimization. Non-recurring in nature; excluded from Core FFO."
+    }
+  ],
+  "operating_leverage": "High — substantial fixed costs from D&A ($1.9B) and property operating ($1.1B) on owned real estate create operating leverage as occupancy increases. Utilities largely pass-through (matched by tenant reimbursements). Revenue growth above contractual escalators (2-4%) flows to FFO with minimal incremental cost. Same-capital NOI growth of 4.5% on ~10% revenue growth demonstrates leverage.",
+
+  "competitive_advantages": [
+    {
+      "type": "Global Scale & Network Effects",
+      "description": "310+ data centers in 50+ metros across 25+ countries. Largest geographic footprint among data center REITs after Equinix. Interconnection ecosystem creates network effects — each new customer increases platform value for existing customers. ServiceFabric connects 700+ DCs with 300+ cloud on-ramps.",
+      "durability": "high",
+      "evidence": "Second-largest data center REIT globally ($61B market cap). 28% US wholesale colocation market share. 5,000+ customers including >50% Fortune 500. Network effects from cross-connect density provide sticky revenue."
+    },
+    {
+      "type": "Power & Land Bank (Scarce Resource Control)",
+      "description": "5 GW power bank secured for future development. 769 MW under construction. In power-constrained markets (Northern Virginia, Dublin, Amsterdam, Singapore), having secured power commitments is a critical barrier to entry. Competitors cannot replicate without multi-year utility procurement cycles.",
+      "durability": "high",
+      "evidence": "NoVA campus: 800 MW in-place + 300 MW readying for 2027-2029. Grid constraints in Dublin, Amsterdam, Singapore limit new supply. Management: 'Customers prioritizing operators with verified visibility into power and on-time delivery.' Development pipeline >$10B at 11.9% stabilized yield."
+    },
+    {
+      "type": "Data Gravity & Switching Costs",
+      "description": "Once enterprise data is deployed in a facility, migration costs are prohibitively high — physical hardware moves, network reconfiguration, downtime risk. Cross-connects between tenants within facilities create bilateral switching costs. Long-term leases (10-15 yr wholesale) lock in revenue.",
+      "durability": "high",
+      "evidence": "Cash renewal spreads +8% in FY2025 (customers pay more to renew rather than migrate). Retention rates >95% on retail colocation. Weighted average remaining lease term provides multi-year cash flow visibility."
+    },
+    {
+      "type": "AI Infrastructure First-Mover",
+      "description": "NVIDIA DGX-Ready Data Center certification, purpose-built high-density facilities with liquid cooling (100+ kW/rack). Positioned as primary third-party destination for AI training and inference workloads. Partnerships with DXC Technology and others for enterprise AI adoption.",
+      "durability": "medium",
+      "evidence": "NRT14 Tokyo: first DGX-Ready DC with NVIDIA Blackwell GPUs. Hyperscale pricing averaging >$180/kW for AI-ready capacity. Record bookings: $1.2B in FY2025 (70% above 5-year average), driven by AI demand."
+    },
+    {
+      "type": "Capital Recycling & JV Model",
+      "description": "Institutional JV partnerships (Blackstone $7B) fund development while DLR retains operational control and earns management fees. Capital-light model enables growth at scale without proportional balance sheet leverage. Fee income growing 25% YoY.",
+      "durability": "medium",
+      "evidence": "Fee income $137M in FY2025 (+25% YoY). Net debt/EBITDA 4.9x (lower than peer median 8.18x). JV model allows pursuing $10B+ development pipeline without unsustainable leverage. 75% of Q4 2025 deliveries pre-leased."
+    }
+  ],
+
+  "key_metrics": {
+    "ebitda_margin": 0.457,
+    "ffo_per_share": 7.39,
+    "affo_per_share": 6.11,
+    "p_ffo": 27.15,
+    "dividend_yield": 0.0274,
+    "ffo_payout_ratio": 0.739,
+    "occupancy_power_based": 0.89,
+    "same_capital_noi_growth": 0.045,
+    "renewal_spread_cash": 0.08,
+    "development_pipeline_mw": 769,
+    "development_pipeline_yield": 0.119,
+    "net_debt_to_ebitda": 4.9
+  },
+
+  "data_sources": [
+    "Digital Realty Q4 2025 Earnings Release (Feb 2026)",
+    "Digital Realty Q3 2025 Earnings Release (Oct 2025)",
+    "Digital Realty Q4 2024 Earnings Release (Feb 2025)",
+    "Digital Realty Q4 2025 Earnings Call Transcript",
+    "SEC 10-K Filing (Dec 31, 2024)",
+    "stockanalysis.com/stocks/dlr",
+    "companies/DLR/raw_data/financials.json",
+    "companies/DLR/raw_data/ratios.json",
+    "companies/DLR/raw_data/peers.json",
+    "companies/DLR/research.md"
+  ]
+}

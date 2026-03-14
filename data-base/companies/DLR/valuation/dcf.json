@@ -1,0 +1,85 @@
+{
+  "conservative": {
+    "revenue_y1_y5": [
+      6537.7,
+      6930.0,
+      7311.1,
+      7640.1,
+      7945.7
+    ],
+    "ufcf_y1_y5": [
+      2492.0,
+      2627.7,
+      2665.6,
+      2821.6,
+      2905.4
+    ],
+    "pv_ufcf_sum_mm": 10305.8,
+    "terminal_value_mm": 39514.0,
+    "pv_terminal_value_mm": 25100.4,
+    "ev_mm": 35406.2,
+    "equity_mm": 22475.2,
+    "per_share": 63.85,
+    "tv_pct_ev": 0.709,
+    "wacc": 0.095,
+    "terminal_growth": 0.02
+  },
+  "base": {
+    "revenue_y1_y5": [
+      6659.9,
+      7192.7,
+      7696.2,
+      8158.0,
+      8565.8
+    ],
+    "ufcf_y1_y5": [
+      2631.7,
+      2874.5,
+      3089.6,
+      3214.4,
+      3471.5
+    ],
+    "pv_ufcf_sum_mm": 11979.8,
+    "terminal_value_mm": 61350.4,
+    "pv_terminal_value_mm": 41178.9,
+    "ev_mm": 53158.7,
+    "equity_mm": 40227.7,
+    "per_share": 114.28,
+    "tv_pct_ev": 0.775,
+    "wacc": 0.083,
+    "terminal_growth": 0.025
+  },
+  "optimistic": {
+    "revenue_y1_y5": [
+      6843.2,
+      7596.0,
+      8279.6,
+      8942.0,
+      9567.9
+    ],
+    "ufcf_y1_y5": [
+      2848.5,
+      3080.8,
+      3477.4,
+      3813.2,
+      4009.4
+    ],
+    "pv_ufcf_sum_mm": 13841.0,
+    "terminal_value_mm": 96039.0,
+    "pv_terminal_value_mm": 67522.6,
+    "ev_mm": 81363.5,
+    "equity_mm": 68432.5,
+    "per_share": 194.41,
+    "tv_pct_ev": 0.83,
+    "wacc": 0.073,
+    "terminal_growth": 0.03
+  },
+  "probability_weighted": {
+    "per_share": 121.71,
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  }
+}

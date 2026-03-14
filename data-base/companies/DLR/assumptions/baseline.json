@@ -1,0 +1,69 @@
+{
+  "ticker": "DLR",
+  "calculated_at": "2026-03-04T12:00:00Z",
+
+  "company_baseline": {
+    "revenue_cagr_3yr": 0.093,
+    "revenue_cagr_3yr_calc": "(6110/4678)^(1/3)-1 = 9.3% [FY2022→FY2025]",
+    "revenue_cagr_5yr": 0.094,
+    "revenue_cagr_5yr_calc": "(6110/3904)^(1/5)-1 = 9.4% [FY2020→FY2025]",
+    "ebitda_margin_avg_3yr": 0.452,
+    "ebitda_margin_avg_3yr_calc": "(0.475 + 0.438 + 0.442) / 3 = 45.2% [FY2022-FY2024]",
+    "ebitda_margin_current": 0.455,
+    "ebitda_margin_trend": "Trough 43.8% (FY2023) → recovering → 45.5% (FY2025). Inflecting upward as development pipeline delivers and operating leverage kicks in.",
+    "capex_pct_revenue_avg": 0.578,
+    "capex_pct_revenue_avg_calc": "(0.565 + 0.647 + 0.521) / 3 = 57.8% [FY2022-FY2024]. Extremely capital-intensive — includes both development (growth) and maintenance capex.",
+    "capex_pct_revenue_range": {"min": 0.521, "max": 0.647, "years": "FY2022-FY2024"},
+    "capex_note": "Total capex includes: (1) development capex ~45-55% of revenue (discretionary, drives growth), (2) maintenance capex ~5-8% of revenue (recurring). For REIT DCF, total capex is used but distinction matters for FCF interpretation.",
+    "da_pct_revenue_avg": 0.310,
+    "da_pct_revenue_avg_calc": "(0.320 + 0.297 + 0.312) / 3 = 31.0% [FY2022-FY2024]",
+    "wc_pct_revenue_avg": -0.230,
+    "wc_pct_revenue_avg_calc": "(-0.241 + -0.218 + -0.232) / 3 = -23.0% [FY2022-FY2024]. Negative NWC is structural for REITs (rent received in advance, large accrued liabilities).",
+    "effective_tax_rate": 0.079,
+    "effective_tax_rate_calc": "(0.078 + 0.074 + 0.086) / 3 = 7.9% [FY2022-FY2024]. Low because REIT distributes ≥90% of taxable income.",
+    "interest_rate_on_debt": 0.027,
+    "interest_rate_on_debt_calc": "Interest $453M / Avg Debt $17,192M = 2.7% [FY2024]. Low because: (1) interest capitalized on development projects, (2) favorable fixed-rate locks. True all-in cost of debt ~4.0%.",
+    "interest_rate_on_debt_estimated_true": 0.040
+  },
+
+  "reit_specific_baseline": {
+    "core_ffo_per_share_cagr_3yr": 0.033,
+    "core_ffo_per_share_cagr_5yr": 0.037,
+    "core_ffo_per_share_latest_yoy": 0.101,
+    "affo_per_share_latest": 6.11,
+    "ffo_payout_ratio": 0.739,
+    "affo_payout_ratio": 0.693,
+    "same_capital_noi_growth": 0.045,
+    "cash_renewal_spread": 0.08,
+    "development_stabilized_yield": 0.119,
+    "occupancy_power_based": 0.89,
+    "ffo_yield_current": 0.0413,
+    "ffo_yield_calc": "Core FFO/sh $7.39 / Price $178.69 = 4.13%",
+    "share_dilution_5yr": 0.30,
+    "share_dilution_note": "Diluted shares 271M (2020) → 352M (2025). Per-share growth trails aggregate growth. JV model expected to reduce future dilution pace."
+  },
+
+  "peer_benchmarks": {
+    "peer_median_growth": 0.051,
+    "peer_median_growth_note": "Peer set includes tower REITs (AMT, SBAC, CCI) with lower growth. True DC peer EQIX at 7%.",
+    "peer_median_ebitda_margin": 0.643,
+    "peer_median_ebitda_margin_note": "Inflated by tower REITs (64-65% margins). EQIX margin 44.0% — fair comparison for colocation.",
+    "peer_median_capex_ratio": null,
+    "peer_median_capex_ratio_note": "Not directly available. Tower REITs have much lower capex intensity than data center REITs.",
+    "peer_median_debt_ebitda": 8.18,
+    "peer_median_debt_ebitda_note": "DLR at 6.99x (gross) / 4.90x (net) is better than median.",
+    "peer_median_fcf_yield": null,
+    "peer_median_fcf_yield_note": "Not available for peer set. AFFO yield is the REIT-appropriate metric.",
+    "peer_median_dividend_yield": 0.0313,
+    "dlr_ev_ebitda_premium_to_peers": 0.303,
+    "dlr_ev_ebitda_premium_note": "DLR 28.47x vs peer median 21.85x (+30.3% premium). Reflects AI demand optionality and development pipeline value."
+  },
+
+  "guidance_fy2026": {
+    "core_ffo_per_share": {"low": 7.90, "high": 8.00, "midpoint_growth": 0.08},
+    "revenue": {"low_mm": 6600, "high_mm": 6700, "midpoint_growth": 0.09},
+    "source": "Digital Realty Q4 2025 Earnings Release (Feb 2026)"
+  },
+
+  "confidence": 0.88
+}

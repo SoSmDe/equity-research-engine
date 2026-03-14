@@ -1,0 +1,29 @@
+{
+  "ev_ebitda": {
+    "peer_median": 21.85,
+    "dlr_metric_mm": 2780,
+    "implied_ev_mm": 60743.0,
+    "implied_equity_mm": 47812.0,
+    "implied_per_share": 135.83
+  },
+  "ev_revenue": {
+    "peer_median": 12.61,
+    "dlr_metric_mm": 6110,
+    "implied_ev_mm": 77047.0,
+    "implied_equity_mm": 64116.0,
+    "implied_per_share": 182.15
+  },
+  "p_ffo": {
+    "peer_median": 24.5,
+    "dlr_metric": 7.39,
+    "implied_per_share": 181.05,
+    "note": "DLR 5yr avg P/FFO used (24.5x) vs current 27.15x — mean reversion"
+  },
+  "composite_implied": 167.71,
+  "composite_weights": {
+    "p_ffo": 0.5,
+    "ev_ebitda": 0.3,
+    "ev_revenue": 0.2
+  },
+  "composite_note": "P/FFO weighted 50% (primary REIT metric), EV/EBITDA 30%, EV/Revenue 20%"
+}

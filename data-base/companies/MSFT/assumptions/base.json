@@ -1,0 +1,87 @@
+{
+  "scenario": "base",
+  "ticker": "MSFT",
+  "generated_at": "2026-03-05T12:00:00Z",
+  "projection_years": 5,
+  "base_revenue_mm": 281724,
+  "base_revenue_note": "FY2025 actual revenue from financials.json; fiscal year ended June 30, 2025",
+  "revenue_growth": [0.15, 0.14, 0.13, 0.11, 0.10],
+  "revenue_growth_note": "FY2026-FY2030; broadly consistent with trailing 3-yr CAGR of 12.4% and FY2025 actual of 14.9%; FY2026 elevated by Azure AI momentum and TTM run-rate showing 15-16% growth; gradual normalization as base grows larger; supported by Q1-Q2 FY2026 actuals of 16.1% and 15.1%",
+  "ebitda_margin": [0.57, 0.58, 0.59, 0.60, 0.61],
+  "ebitda_margin_note": "Modest expansion from FY2025 actual 57.7%; operating leverage on SG&A (growing 2-3% vs 15% revenue) adds 100-200bp/yr; D&A headwind partially offsets; trajectory toward 60-61% by FY2030 when capex normalizes and D&A stabilizes; gross margin stable at 68-70%",
+  "capex_pct_revenue": [0.23, 0.22, 0.20, 0.18, 0.17],
+  "capex_pct_revenue_note": "FY2026 at 23% of revenue = ~$74B capex (consistent with management guidance for acceleration above FY2025's $64.6B); peaks in FY2026-FY2027, then normalizes to 17-18% by FY2030 as hyperscaler build-out matures and demand absorbs capacity; normalized capex/revenue approaches FY2023 level (~13%) over 7-10 year horizon",
+  "da_pct_revenue": [0.12, 0.13, 0.13, 0.12, 0.12],
+  "da_pct_revenue_note": "Continues rising near-term from FY2025's 12.1% as $64-74B/yr capex adds to PPE base ($229.8B net PPE at FY2025 year-end); peaks at 13% in FY2027-FY2028 then stabilizes as capex normalizes; 5-7yr depreciation schedules on data center assets",
+  "working_capital_pct_revenue": [-0.05, -0.05, -0.04, -0.04, -0.04],
+  "working_capital_pct_revenue_note": "Working capital remains a cash source; deferred revenue model means customers prepay; slight reduction in WC benefit as RPO growth moderates from extraordinary Q2 FY2026 levels ($625B); consistent with FY2023-FY2025 historical range of -1% to -2% of revenue in CFO statements",
+  "tax_rate": [0.18, 0.18, 0.18, 0.18, 0.18],
+  "tax_rate_note": "Stable at 18% consistent with FY2025 actual of 17.6% and 3-year average of 18.3%; no assumed legislative change to US corporate tax structure; GILTI/Pillar Two impacts already embedded in FY2025 effective rate",
+  "interest_rate_on_debt": 0.0457,
+  "interest_rate_on_debt_note": "Pretax cost of debt: DGS10 4.27% + AAA spread 30bps = 4.57%; MSFT AAA rating (Moody's/S&P); interest expense modeled on declining debt balance ($43.2B FY2025 → gradual repayment)",
+  "wacc": {
+    "risk_free_rate": {
+      "value": 0.0427,
+      "source": "10Y Treasury (DGS10), March 5, 2026"
+    },
+    "erp": {
+      "value": 0.055,
+      "source": "Damodaran 2026 US Equity Risk Premium"
+    },
+    "beta": {
+      "value": 0.90,
+      "source": "2-year weekly beta vs. SPX; MSFT exhibits below-market volatility driven by subscription revenue predictability and enterprise contract backlog; beta ~0.85-0.95 range historically"
+    },
+    "cost_of_equity": 0.0922,
+    "cost_of_equity_calculation": "4.27% + 0.90 × 5.5% = 4.27% + 4.95% = 9.22%",
+    "cost_of_debt_pretax": {
+      "value": 0.0457,
+      "source": "DGS10 4.27% + AAA spread 30bps = 4.57%; MSFT one of only two US companies with AAA from both Moody's and S&P alongside Johnson & Johnson"
+    },
+    "tax_rate": 0.18,
+    "cost_of_debt_aftertax": 0.0375,
+    "cost_of_debt_aftertax_calculation": "4.57% × (1 - 0.18) = 3.75%",
+    "debt_weight": {
+      "value": 0.014,
+      "source": "Total debt $43,151M / EV $3,040,000M (from ratios.json) = 1.42%; rounded to 1.4%; MSFT is net cash positive ($51.4B net cash position)"
+    },
+    "equity_weight": 0.986,
+    "wacc_calculated": 0.0914,
+    "wacc_calculation": "9.22% × 0.986 + 3.75% × 0.014 = 9.09% + 0.053% = 9.14%",
+    "wacc_sensitivity_note": "WACC range in practice: +/-50bps for beta estimation uncertainty (0.85-0.95) → WACC range 8.65%-9.65%; base uses 9.14%"
+  },
+  "terminal_growth": 0.025,
+  "terminal_growth_note": "2.5% — above nominal GDP floor (2.0%) but below 5-yr nominal GDP growth (~5.0%); reflects secular growth tailwinds from enterprise cloud and AI workloads; enterprise software historically grows faster than GDP in steady state; terminal growth < WACC (2.5% < 9.14%) ✓; implies terminal FCF yield of ~6.6% at WACC-TGR spread of 6.64%",
+  "catalysts": [],
+  "catalysts_note": "Base scenario is management execution of stated strategy — Azure sustains 30%+ growth through FY2027, Copilot ARPU expands, capex normalizes by FY2028; no extraordinary upside catalysts required",
+  "rationale": {
+    "revenue_growth": "Azure sustains 30%+ constant-currency growth through FY2027 driven by: (1) AI workload migration — 65% of Fortune 500 already using Azure AI, capacity-constrained through FY2026 meaning demand exceeds supply; (2) M365 Copilot ARPU expansion — 400M commercial seats, Copilot penetration grows from estimated 5% to 25% over 5 years adding $17-43B incremental revenue; (3) GitHub Copilot enterprise expansion — 77,000+ enterprise customers growing; (4) LinkedIn accelerating ($18B annual run-rate, video advertising +30%); (5) Dynamics 365 AI agent embedding growing 19% YoY. Revenue growth decelerates naturally as base compounds: $281.7B → $510B over 5 years at midpoint CAGR of ~12.5%.",
+    "ebitda_margin": "Operating leverage materializes as revenue grows 3-5x faster than SG&A — SG&A grew only 2.5% YoY in FY2025 vs. 14.9% revenue; this leverage continues in base, adding 100-150bp EBITDA margin per year from SG&A alone. D&A headwind (rising from 12.1% to 13% of revenue through FY2027) is offset by SG&A leverage. Gross margin stable at 68-70% as Azure mix shift and pricing power offset infrastructure cost. EBITDA margin trajectory: 57.7% → 61% over 5 years — consistent with analyst consensus expectations for mature hyperscalers.",
+    "capex_pct_revenue": "AI capex cycle peaks in FY2026-FY2027 (absolute capex $74-80B per management guidance of accelerating above FY2025's $64.6B) then normalizes as: (1) hyperscaler AI build-out slows globally once supply catches demand, (2) Microsoft Maia chip (ASIC) reduces per-workload capex cost 30-40% vs. NVIDIA H100/GB300, (3) demand growth fills existing capacity. Capex falls from 23% to 17% of revenue by FY2030 — not a return to pre-AI levels (13% FY2023) but meaningful normalization supporting FCF recovery.",
+    "da_pct_revenue": "D&A peaks at ~13% of revenue (FY2027-FY2028) as $64-80B/yr capex adds to PPE base (asset life 5-7 years for data center equipment, 15-25 years for real estate). D&A stabilizes at ~$55-60B/yr absolute by FY2029 when capex growth slows; as revenue continues growing, D&A/revenue ratio declines modestly to 12% by FY2030.",
+    "working_capital": "Deferred revenue model provides consistent WC inflow; Commercial RPO at $625B (Q2 FY2026) provides multi-year pre-committed revenue; WC benefit slightly moderated from extraordinary levels as RPO growth normalizes post-OpenAI mega-commitment.",
+    "wacc": "Beta 0.90 reflects MSFT's defensive characteristics: 70%+ subscription/consumption revenue, AAA credit rating, $51.4B net cash, 400M+ enterprise seats providing switching cost-protected revenue. WACC of 9.14% using CAPM: risk-free 4.27%, ERP 5.5%, beta 0.90. Debt weight minimal (1.4%) as MSFT is essentially unlevered. This WACC is at the low end of large-cap tech range (typically 9-12%) justified by revenue quality and balance sheet strength.",
+    "terminal_growth": "2.5% terminal growth reflects: (1) enterprise software + cloud infrastructure have consistently grown faster than GDP over the past 20 years, (2) AI platform expansion extends the secular growth runway, (3) international cloud penetration remains early in many markets (LATAM, APAC, MEA), (4) Microsoft's diversified revenue base (cloud, productivity, gaming, search) reduces single-point-of-failure risk in terminal assumptions. Terminal EBITDA margin assumed ~62-65% as D&A stabilizes and SG&A leverage is maximized."
+  },
+  "base_case_implied_financials": {
+    "fy2026e_revenue_mm": 324083,
+    "fy2026e_revenue_growth": "15.0%",
+    "fy2026e_ebitda_mm": 184727,
+    "fy2026e_ebitda_margin": "57.0%",
+    "fy2026e_capex_mm": 74539,
+    "fy2026e_fcf_note": "FCF = EBITDA - Taxes - Capex + D&A × tax shield + WC changes; approximately $85-95B when capex/revenue begins normalizing in FY2028",
+    "fy2030e_revenue_mm": 512899,
+    "fy2030e_revenue_growth": "10.0%",
+    "fy2030e_ebitda_mm": 312868,
+    "fy2030e_ebitda_margin": "61.0%"
+  },
+  "scenario_sanity_checks": {
+    "growth_vs_consensus": "Base FY2026 growth 15% vs. consensus estimate range of 13-16%; in-line with analyst consensus midpoint",
+    "margin_vs_trend": "EBITDA margin 57% in FY2026 vs. FY2025 actual 57.7%; modest near-term compression then expansion; reasonable given D&A ramp",
+    "capex_vs_guidance": "23% capex/revenue ($74B) consistent with management statement that FY2026 capex will exceed FY2025's $64.6B",
+    "revenue_acceleration": "FY2026 of 15% slightly above FY2025's 14.9%; supported by Q1-Q2 FY2026 actuals showing 16.1% and 15.1% YoY growth; Azure AI demand still supply-constrained",
+    "terminal_growth_wacc_spread": "Terminal growth 2.5%, WACC 9.14%; spread of 6.64% — appropriate for large-cap compounder"
+  },
+  "confidence": 0.78,
+  "confidence_note": "Base scenario probability weight 50-55% in scenario-weighted valuation; supported by Q1-Q2 FY2026 actuals, RPO backlog of $625B, and management guidance; primary uncertainty is pace of AI capex normalization and Copilot ARPU ramp"
+}

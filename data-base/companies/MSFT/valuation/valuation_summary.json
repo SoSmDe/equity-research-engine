@@ -1,0 +1,141 @@
+{
+  "ticker": "MSFT",
+  "company_name": "Microsoft Corporation",
+  "company_type": "mature_value",
+  "valuation_date": "2026-03-05",
+  "price_date": "2026-03-05",
+
+  "target_price": 390.00,
+  "current_price": 405.20,
+  "upside_pct": -3.7,
+  "rating": "HOLD",
+  "rating_rationale": "Microsoft trades at fair value (~$405) with our blended target of $390, implying -3.7% downside to intrinsic value. The stock is caught between two forces: (1) premium comps multiples ($412-448 implied) reflecting best-in-class margins and AI optionality, and (2) DCF headwinds ($357 weighted) from the AI capex surge temporarily compressing FCF. We rate HOLD — we would buy on weakness toward $350-360 (10%+ discount to comps) and revisit rating if Azure growth re-accelerates above 40% or Copilot ARR hits inflection. Current entry offers minimal margin of safety given capex cycle risk.",
+
+  "methods": {
+    "dcf_ufcf": {
+      "implied_price": 356.85,
+      "weight": 0.45,
+      "methodology": "UFCF-based DCF with mid-year convention, 3-scenario probability-weighted (25/50/25). Bear WACC 9.8%/TG 2.0%; Base WACC 9.14%/TG 2.5%; Bull WACC 8.5%/TG 3.0%.",
+      "weight_rationale": "Primary method for mature_value. Highest weight given conservative cash flow basis, but DCF is currently penalized by elevated capex ($64B+ in FY2025, rising to ~$90B in FY2026). Normalized FCF would yield $110-120B vs. $71.6B reported.",
+      "bear": 191.10,
+      "base": 352.99,
+      "bull": 530.31
+    },
+    "comps_ev_ebitda": {
+      "implied_price": 448.51,
+      "weight": 0.30,
+      "methodology": "Peer median EV/EBITDA of 18.72x applied to MSFT LTM EBITDA of $175,267M. MSFT currently trades at 17.35x — a 7% discount to peer median.",
+      "peer_median_multiple": 18.72,
+      "msft_current_multiple": 17.35,
+      "premium_discount": "7% discount to peers",
+      "weight_rationale": "Second-highest weight. MSFT's 57.7% EBITDA margin is 2,400bp above peer median (~33%), justifying a premium multiple. Currently trading at a discount — we apply peer median which is arguably conservative."
+    },
+    "comps_pe": {
+      "implied_price": 412.03,
+      "weight": 0.20,
+      "methodology": "Peer median P/E of 27.84x applied to MSFT LTM EPS of $14.80. MSFT currently trades at 25.36x NTM P/E.",
+      "peer_median_multiple": 27.84,
+      "msft_current_multiple": 25.36,
+      "premium_discount": "9% discount to peers",
+      "weight_rationale": "Meaningful weight for mature_value. P/E is widely tracked by generalist investors. MSFT at 25.4x vs peer median 27.8x shows valuation compression from capex cycle — suggests upside if FCF normalizes."
+    },
+    "comps_ev_revenue": {
+      "implied_price": 257.69,
+      "weight": 0.05,
+      "methodology": "Peer median EV/Revenue of 6.1x applied to MSFT LTM Revenue of $305,450M. MSFT currently trades at 9.96x — 63% premium to peer median.",
+      "peer_median_multiple": 6.10,
+      "msft_current_multiple": 9.96,
+      "premium_discount": "63% premium to peers",
+      "weight_rationale": "Low weight for mature_value. EV/Revenue understates MSFT's value because its 57.7% EBITDA margin is 2,400bp+ above peers — a revenue-multiple comparison systematically undervalues high-margin businesses. Used primarily for triangulation and floor valuation."
+    }
+  },
+
+  "target_price_computation": {
+    "formula": "0.45 × $356.85 + 0.30 × $448.51 + 0.20 × $412.03 + 0.05 × $257.69",
+    "breakdown": {
+      "dcf_contribution": 160.58,
+      "ev_ebitda_contribution": 134.55,
+      "pe_contribution": 82.41,
+      "ev_revenue_contribution": 12.88
+    },
+    "raw_total": 390.42,
+    "target_price_rounded": 390.00
+  },
+
+  "scenarios": {
+    "bear": {
+      "price": 191.10,
+      "probability": 0.25,
+      "key_driver": "Azure growth decelerates sharply to sub-25% as AI competition intensifies (Google Gemini, AWS Bedrock) and OpenAI partnership loses exclusivity; capex remains elevated ($80B+) while revenue growth slows to 8-9% → severe FCF compression. Macro: risk-off environment compresses multiples to 14-15x EV/EBITDA.",
+      "assumptions": "WACC 9.8%, Terminal Growth 2.0%, Revenue CAGR [10,9,8,7,6]%, EBITDA margin [55,54,54,53,53]%"
+    },
+    "base": {
+      "price": 352.99,
+      "probability": 0.50,
+      "key_driver": "Azure maintains 35-39% growth driven by AI workload expansion; M365 Copilot adds $3-5 per seat incrementally; capex peaks in FY2026-FY2027 then moderates; FCF recovers to $110-130B by FY2028. Multiple compression from capex overhang persists near-term.",
+      "assumptions": "WACC 9.14%, Terminal Growth 2.5%, Revenue CAGR [15,14,13,11,10]%, EBITDA margin [57,58,59,60,61]%"
+    },
+    "bull": {
+      "price": 530.31,
+      "probability": 0.25,
+      "key_driver": "Copilot ARR hits $20B+ by FY2027 (100M MAU × 40% paid conversion × ~$500 ARPU); Azure AI services reach $50B+ revenue; FCF inflects sharply above $150B as capex cycle peaks. OpenAI IPO valuation catalysts and Microsoft AI monopoly premium emerge.",
+      "assumptions": "WACC 8.5%, Terminal Growth 3.0%, Revenue CAGR [18,17,16,14,12]%, EBITDA margin [59,61,63,65,66]%"
+    }
+  },
+
+  "sanity_checks": {
+    "historical_multiple_comparison": {
+      "status": "PASS",
+      "detail": "Target $390 implies FY2026E P/E 24.2x (EPS $16.12E), below 5yr avg of 33.8x. Target EV/EBITDA ~16x vs. 5yr avg of 27x. Conservative targets vs. history due to capex cycle uncertainty.",
+      "pe_5yr_avg": 33.8,
+      "ev_ebitda_5yr_avg": 27.0,
+      "target_fwd_pe": 24.2,
+      "target_fwd_ev_ebitda": 16.0
+    },
+    "peer_valuation_comparison": {
+      "status": "PASS",
+      "detail": "Target EV/EBITDA ~16x vs. peer median 18.7x — 14% discount. Justifiable given capex overhang. No significant overvaluation risk.",
+      "msft_target_ev_ebitda": 16.0,
+      "peer_median_ev_ebitda": 18.72
+    },
+    "implied_growth_reasonableness": {
+      "status": "PASS",
+      "detail": "Base DCF implies 13-15% revenue CAGR, consistent with FY2021-FY2025 actual CAGR of 13.8% and management guidance. Growth rates are evidence-based, not speculative.",
+      "base_revenue_cagr_implied": "13-15%",
+      "historical_cagr_5yr": "13.8%"
+    },
+    "market_cap_reasonableness": {
+      "status": "PASS",
+      "detail": "Target market cap $2,898B ($390 × 7,430M shares). MSFT at $3,010B has been one of the world's two largest companies for several years. $2.9T target is within normal trading range and not anomalous.",
+      "target_market_cap_bn": 2898,
+      "current_market_cap_bn": 3010
+    },
+    "terminal_value_pct_ev": {
+      "status": "WARNING",
+      "detail": "Base scenario TV/EV = 77.4% (above 60-70% guideline but acceptable for a high-quality secular compounder). Bull scenario TV/EV = 81.4% (elevated — the bull case is heavily dependent on terminal assumptions). Bear = 70.8%.",
+      "base_tv_pct_ev": 0.7741,
+      "bull_tv_pct_ev": 0.8136,
+      "bear_tv_pct_ev": 0.7083,
+      "threshold": 0.70
+    },
+    "wacc_range": {
+      "status": "PASS",
+      "detail": "Base WACC 9.14%, bear 9.8%, bull 8.5% — all within 8-14% acceptable range.",
+      "base_wacc": 0.0914,
+      "bear_wacc": 0.098,
+      "bull_wacc": 0.085,
+      "acceptable_range": "8-14%"
+    },
+    "implied_return_vs_cost_of_equity": {
+      "status": "PASS",
+      "detail": "At target $390, implied total return (dividend yield ~0.8% + capital return -3.7%) ≈ -2.9%. Expected equity return from CAPM = 9.1%. HOLD is appropriate — insufficient expected return to justify overweighting vs. alternatives.",
+      "implied_total_return_1yr": -0.029,
+      "cost_of_equity": 0.091
+    }
+  },
+
+  "sector_context": null,
+
+  "generated_at": "2026-03-05T12:00:00Z",
+  "confidence": 0.82
+}

@@ -1,0 +1,53 @@
+{
+  "scenario": "base",
+  "ticker": "DLR",
+  "generated_at": "2026-03-04T12:00:00Z",
+  "projection_years": 5,
+  "projection_period": "FY2026-FY2030",
+  "base_revenue_mm": 6110,
+
+  "revenue_growth": [0.09, 0.08, 0.07, 0.06, 0.05],
+  "ebitda_margin": [0.460, 0.465, 0.470, 0.475, 0.480],
+  "capex_pct_revenue": [0.50, 0.47, 0.44, 0.42, 0.40],
+  "da_pct_revenue": [0.31, 0.31, 0.30, 0.30, 0.29],
+  "working_capital_pct_revenue": [-0.23, -0.23, -0.23, -0.22, -0.22],
+  "tax_rate": [0.08, 0.08, 0.08, 0.08, 0.08],
+  "interest_rate_on_debt": 0.040,
+
+  "wacc": {
+    "risk_free_rate": {"value": 0.041, "source": "10Y US Treasury yield, March 3, 2026 (Trading Economics)"},
+    "equity_risk_premium": {"value": 0.050, "source": "Damodaran implied ERP, Jan 2025 published 4.33%, adjusted to ~5.0% for Feb 2026 market conditions"},
+    "beta": {"value": 1.09, "source": "Bloomberg-adjusted (2/3 × raw + 1/3 × 1.0) from Yahoo Finance raw 1.13 (5yr monthly vs SPX)"},
+    "size_premium": {"value": 0.0, "source": "Not applicable — DLR mega-cap ($61B market cap)"},
+    "cost_of_equity": 0.0955,
+    "cost_of_equity_calc": "4.1% + 1.09 × 5.0% = 9.55%",
+    "cost_of_debt_pretax": {"value": 0.040, "source": "Estimated weighted avg for BBB/Baa2-rated REIT with 76% fixed-rate debt. Investment-grade access to bond markets."},
+    "tax_rate": 0.08,
+    "cost_of_debt_aftertax": 0.0368,
+    "debt_weight": {"value": 0.215, "source": "Debt $16,802M / (Mkt Cap $61,190M + Debt $16,802M) = 21.5%"},
+    "equity_weight": 0.785,
+    "wacc_calculated": 0.083,
+    "wacc_calc_check": "0.785 × 9.55% + 0.215 × 3.68% = 7.50% + 0.79% = 8.29% ≈ 8.3%"
+  },
+
+  "terminal_growth": 0.025,
+
+  "catalysts": [],
+
+  "rationale": {
+    "revenue_growth": "Anchored to FY2026 management guidance midpoint (~9%). Decelerating from 9% → 5% over 5 years as: (1) current $10B+ development pipeline converts to revenue through FY2027-2028, then normalizes, (2) AI demand remains strong but growth rate moderates from supercycle peak, (3) pricing power persists near-term (vacancy 1.6%, renewal spreads +8%) but normalizes as supply catches up. Consistent with industry CAGR of ~14% (DLR captures portion of market growth).",
+    "ebitda_margin": "Gradual expansion from 46.0% → 48.0% over 5 years. Reflects: (1) operating leverage as high fixed costs ($1.9B D&A + $1.1B property ops) spread over growing revenue, (2) same-capital NOI growth (+4.5%) flowing through, (3) interconnection mix increasing (78% margin segment), (4) partial offset from rising labor/power costs. In line with pre-Interxion integration levels (~50-52%) being approached.",
+    "capex": "Declining from 50% → 40% as development pipeline normalizes. FY2026 elevated (~50%) due to current construction backlog (769 MW). Declining as current pipeline delivers and new development normalized. Maintenance capex floor ~6-8% of revenue. JV model (Blackstone) shifts some development capex off-balance-sheet.",
+    "wacc": "WACC 8.3% based on CAPM: Rf 4.1% (current 10Y), beta 1.09 (Bloomberg-adjusted from Yahoo Finance), ERP 5.0% (Damodaran-based). BBB investment-grade debt at 4.0% pre-tax. REIT effective tax rate ~8%. Capital structure 78.5% equity / 21.5% debt (market values).",
+    "terminal_growth": "2.5% — approximates long-run inflation (~2.5%) plus minimal real growth. Supported by: (1) contractual lease escalators of 2-4%, (2) DLR pushing toward 4% and CPI-linked escalators, (3) secular demand for data center capacity expected to persist beyond projection period. Conservative for a REIT with built-in inflation protection."
+  },
+
+  "ffo_cross_check": {
+    "current_ffo_yield": 0.0413,
+    "gordon_implied_return": 0.066,
+    "gordon_implied_calc": "FFO yield 4.13% + base terminal growth 2.5% = 6.63%. Below CAPM cost of equity 9.55%, indicating market prices in above-average FFO growth (consensus ~8%) beyond what FFO yield alone implies.",
+    "interpretation": "Gap between Gordon implied return (6.6%) and CAPM (9.55%) reflects market expectation of sustained FFO growth acceleration. DLR's 2026 guidance (+8% FFO/sh) supports this. Current valuation (P/FFO 27x) embeds significant growth expectations."
+  },
+
+  "confidence": 0.80
+}

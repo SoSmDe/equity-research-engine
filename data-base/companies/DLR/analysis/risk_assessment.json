@@ -1,0 +1,122 @@
+{
+  "ticker": "DLR",
+  "assessed_at": "2026-03-04T12:00:00Z",
+
+  "risks": [
+    {
+      "category": "financial",
+      "risk": "Interest rate sensitivity — REIT with $16.8B total debt",
+      "probability": "medium",
+      "impact": "high",
+      "mitigation": "76% fixed-rate debt. Net debt/EBITDA improved to 4.9x (from 7.5x in 2022). Investment-grade credit (BBB/Baa2). Well-laddered maturities. $7B liquidity buffer. JV model reduces incremental borrowing needs. Note: deleveraging is EBITDA-growth-driven, not debt-repayment-driven. Total debt grew 23% ($13.7B→$16.8B) over 2020-2024. If EBITDA contracts, leverage ratio will re-expand rapidly.",
+      "monitoring": "Fed funds rate, 10-year Treasury yield, DLR weighted-average debt cost, credit spread on new issuance, quarterly interest expense trend.",
+      "threshold": "10-year Treasury >5.5% sustained OR net debt/EBITDA >6.0x OR interest expense >12% of revenue → downgrade scenario."
+    },
+    {
+      "category": "financial",
+      "risk": "Valuation premium compression — P/FFO 27x significantly above historical average (~24x)",
+      "probability": "medium",
+      "impact": "high",
+      "mitigation": "Premium partially justified by: (1) AI demand supercycle, (2) record bookings, (3) development pipeline value, (4) improved balance sheet. However, any miss on execution or demand slowdown could trigger re-rating. No structural floor on valuation.",
+      "monitoring": "P/FFO vs 5-year average. Quarterly FFO/share vs consensus. Booking run-rate trend. Peer valuation spreads (DLR vs EQIX).",
+      "threshold": "Core FFO/share miss of >5% vs guidance OR P/FFO expansion >30x without accelerating FFO growth → overvaluation risk."
+    },
+    {
+      "category": "financial",
+      "risk": "Share dilution eroding per-share value creation",
+      "probability": "medium",
+      "impact": "medium",
+      "mitigation": "Shares grew 30% in 5 years (271M→352M). JV capital model (Blackstone $7B) designed to reduce future equity issuance. Development yields at 11.9% exceed cost of equity, so dilution is value-accretive. Management guiding to less equity-funded growth going forward.",
+      "monitoring": "Quarterly diluted share count. ATM program usage. JV formation pace. Per-share FFO growth vs aggregate FFO growth delta.",
+      "threshold": "Diluted shares growing >5% annually without proportional FFO/share growth → value destruction."
+    },
+    {
+      "category": "operational",
+      "risk": "Development execution — $10B+ pipeline, 769 MW under construction",
+      "probability": "medium",
+      "impact": "high",
+      "mitigation": "20+ year development track record. 75% of Q4 2025 deliveries pre-leased. 11.9% expected stabilized yield provides margin for cost overruns. Diversified across geographies (no single-market dependency). Modular construction techniques reduce risk.",
+      "monitoring": "Quarterly MW delivered vs plan. Pre-leasing percentage. Stabilized yield on delivered capacity. Construction cost per MW trend. Development CapEx vs budget.",
+      "threshold": "Stabilized yield <9% OR pre-leasing <50% on new deliveries OR material delays (>6 months) on >20% of pipeline → execution concern."
+    },
+    {
+      "category": "operational",
+      "risk": "Power procurement bottleneck — grid constraints in key markets",
+      "probability": "high",
+      "impact": "medium",
+      "mitigation": "5 GW secured power bank. Long-term utility agreements. Geographic diversification (shift development to power-available markets like Charlotte, Atlanta, Texas). Behind-the-meter generation and battery storage being explored.",
+      "monitoring": "Power bank drawdown rate. Utility interconnection timelines by market. Regional power cost trends. Permitting approval rates.",
+      "threshold": "Power procurement delays >12 months in >30% of markets OR power costs rising >15%/year → material constraint."
+    },
+    {
+      "category": "strategic",
+      "risk": "Hyperscaler self-build competition reducing third-party demand at top end",
+      "probability": "medium",
+      "impact": "medium",
+      "mitigation": "Self-build primarily for largest AI training clusters (100+ MW single-tenant). Third-party demand remains strong for: (1) time-to-market sensitive deployments, (2) latency-sensitive regional/edge capacity, (3) multi-cloud enterprise needs, (4) international markets where hyperscalers lack presence. DLR's multi-tenant campus model adds ecosystem value vs self-build isolation.",
+      "monitoring": "Hyperscaler CapEx announcements (AWS, MSFT, GOOG, META). Third-party vs owned capacity ratio for major cloud providers. DLR booking pace from hyperscale customers specifically.",
+      "threshold": "DLR hyperscale bookings declining >20% YoY for 2+ consecutive quarters → demand substitution signal."
+    },
+    {
+      "category": "strategic",
+      "risk": "Tenant concentration — top 10 customers >30% of revenue",
+      "probability": "low",
+      "impact": "high",
+      "mitigation": "No single tenant >11.5% of ARR. Long-term leases (10-15 yr wholesale) with contractual escalators. 5,000+ total customers provide diversification. Data gravity makes tenant departure extremely costly and rare. Retention rates >95%.",
+      "monitoring": "Top 10 tenant revenue concentration. Largest single-tenant exposure. Lease expiration schedule by major tenant. Tenant credit ratings.",
+      "threshold": "Single tenant >15% of revenue OR top-10 concentration >40% OR major tenant (>5% revenue) announces insolvency/non-renewal → concentration concern."
+    },
+    {
+      "category": "regulatory",
+      "risk": "Permitting delays and regulatory tightening slowing development",
+      "probability": "high",
+      "impact": "medium",
+      "mitigation": "238 data center bills in 2025 across US states — rising regulatory burden. Federal Executive Order (July 2025) streamlining approvals partially offsets. DLR's existing entitlements and land bank provide buffer. EU compliance manageable with Interxion's established regulatory relationships.",
+      "monitoring": "State/local permitting approval rates and timelines. Federal permitting reform progress. EU EED compliance costs. Community opposition incidents at DLR sites.",
+      "threshold": "Average permitting timeline >24 months (from current ~12-18) OR regulatory compliance costs >2% of revenue → material drag."
+    },
+    {
+      "category": "esg",
+      "risk": "Sustainability compliance costs and water/energy mandates",
+      "probability": "medium",
+      "impact": "low",
+      "mitigation": "DLR investing in renewable PPAs, liquid cooling (NVIDIA DGX-Ready), and efficiency improvements. EU EED PUE/WUE reporting already being implemented for Interxion portfolio. Sustainability leadership can be competitive differentiator (enterprise customers demanding carbon footprint data).",
+      "monitoring": "PUE trend (target <1.3). Renewable energy procurement percentage. Water usage efficiency by market. ESG ratings (MSCI, Sustainalytics). Customer ESG audit requirements.",
+      "threshold": "PUE degradation >1.5 portfolio-wide OR major ESG controversy OR loss of key customer due to sustainability shortfall → reputational risk."
+    },
+    {
+      "category": "management",
+      "risk": "Capital allocation discipline in overheated market",
+      "probability": "low",
+      "impact": "high",
+      "mitigation": "CEO Andy Power has investment banking background (BofA ML). Track record of disciplined M&A pricing. JV model (Blackstone) provides external capital discipline. Development yields (11.9%) well above cost of capital. Board with strong independent governance (8/9 independent).",
+      "monitoring": "Acquisition pricing multiples (EV/MW, EV/EBITDA). Development yield trend (should remain >10%). Leverage trajectory. Dividend payout ratio stability.",
+      "threshold": "Acquisition at <8% cap rate OR development yields declining below 10% OR leverage increasing >6.0x net debt/EBITDA for >2 quarters → discipline concern."
+    }
+  ],
+
+  "risk_matrix_summary": {
+    "high_impact_high_prob": [],
+    "high_impact_medium_prob": ["Interest rate sensitivity", "Valuation premium compression", "Development execution"],
+    "high_impact_low_prob": ["Tenant concentration", "Capital allocation discipline"],
+    "medium_impact_high_prob": ["Power procurement bottleneck", "Permitting delays"],
+    "medium_impact_medium_prob": ["Hyperscaler self-build", "Share dilution"],
+    "low_impact": ["ESG compliance costs"]
+  },
+
+  "overall_risk_level": "moderate",
+  "overall_risk_assessment": "No high-probability/high-impact risks. Primary risk cluster is financial (interest rates + valuation + dilution) — DLR trades at a premium that requires continued execution. Operational risks (development execution, power) are real but well-managed through track record and secured resources. Strategic risks (self-build, concentration) are structural but mitigated by data gravity and market dynamics. Regulatory burden is rising but benefits incumbents over new entrants. Overall: moderate risk profile appropriate for investment-grade growth REIT in a favorable demand environment.",
+
+  "key_monitorable_events": [
+    "Quarterly earnings: Core FFO/share vs $7.90-$8.00 FY2026 guidance",
+    "Development deliveries: MW delivered and pre-leasing rate",
+    "Booking pace: quarterly run-rate vs $1.2B FY2025 level",
+    "Net debt/EBITDA trajectory: target <4.5x",
+    "Share count: dilution pace, ATM usage",
+    "Hyperscaler CapEx announcements (esp. AWS, MSFT, GOOG)",
+    "Northern Virginia power/permitting developments",
+    "Fed rate decisions and 10-year Treasury yield"
+  ],
+
+  "confidence": 0.82
+}

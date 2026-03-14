@@ -1,0 +1,84 @@
+{
+  "scenario": "optimistic",
+  "ticker": "DLR",
+  "generated_at": "2026-03-04T12:00:00Z",
+  "projection_years": 5,
+  "projection_period": "FY2026-FY2030",
+  "base_revenue_mm": 6110,
+
+  "revenue_growth": [0.12, 0.11, 0.09, 0.08, 0.07],
+  "ebitda_margin": [0.465, 0.475, 0.485, 0.495, 0.500],
+  "capex_pct_revenue": [0.55, 0.52, 0.48, 0.45, 0.42],
+  "da_pct_revenue": [0.32, 0.31, 0.31, 0.30, 0.30],
+  "working_capital_pct_revenue": [-0.24, -0.23, -0.23, -0.23, -0.22],
+  "tax_rate": [0.08, 0.08, 0.08, 0.08, 0.08],
+  "interest_rate_on_debt": 0.035,
+
+  "wacc": {
+    "risk_free_rate": {"value": 0.041, "source": "10Y US Treasury yield, March 3, 2026 (Trading Economics)"},
+    "equity_risk_premium": {"value": 0.045, "source": "Damodaran implied ERP compressed: improving macro conditions, strong earnings growth, tightening credit spreads"},
+    "beta": {"value": 0.95, "source": "Downward from Bloomberg-adjusted 1.09. Reflects defensive REIT positioning with contractual revenue, reduced cyclicality in AI-driven demand."},
+    "size_premium": {"value": 0.0, "source": "Not applicable — DLR mega-cap ($61B market cap)"},
+    "cost_of_equity": 0.0838,
+    "cost_of_equity_calc": "4.1% + 0.95 × 4.5% = 8.38%",
+    "cost_of_debt_pretax": {"value": 0.035, "source": "BBB-rated REIT with tightening spreads, potential upgrade to BBB+ as leverage improves toward 4.0x target"},
+    "tax_rate": 0.08,
+    "cost_of_debt_aftertax": 0.0322,
+    "debt_weight": {"value": 0.215, "source": "Debt $16,802M / (Mkt Cap $61,190M + Debt $16,802M) = 21.5%"},
+    "equity_weight": 0.785,
+    "wacc_calculated": 0.073,
+    "wacc_calc_check": "0.785 × 8.38% + 0.215 × 3.22% = 6.58% + 0.69% = 7.27% ≈ 7.3%"
+  },
+
+  "terminal_growth": 0.030,
+
+  "catalysts": [
+    {
+      "catalyst": "AI infrastructure demand supercycle extends through 2030+",
+      "probability": "medium-high",
+      "impact": "Hyperscaler capex >$300B/yr sustained. AI training + inference workloads drive 50-100 kW/rack demand. DLR's NVIDIA DGX-Ready certification and $180+/kW pricing position it as primary third-party AI infrastructure platform.",
+      "upside_revenue_impact": "Additional 2-3pp annual revenue growth from AI-specific demand"
+    },
+    {
+      "catalyst": "JV capital model scales, reducing dilution and improving per-share economics",
+      "probability": "medium",
+      "impact": "Blackstone $7B JV model replicated with additional institutional partners. Development funded off-balance-sheet while DLR earns management fees (25%+ growth). Diluted share count grows <3%/yr (vs 6%/yr historically). FFO/share growth converges to aggregate FFO growth.",
+      "upside_ffo_impact": "Additional 2-3pp per-share FFO growth from reduced dilution"
+    },
+    {
+      "catalyst": "Interconnection revenue acceleration via ServiceFabric platform",
+      "probability": "medium",
+      "impact": "ServiceFabric (700+ DCs, 300+ cloud on-ramps, 30+ metros) reaches network-effect tipping point. Interconnection revenue ($479M, 78% margin) grows 15%+ annually as multi-cloud demand accelerates. ARPU uplift from cross-selling connectivity to wholesale tenants.",
+      "upside_margin_impact": "0.5-1.0pp annual EBITDA margin expansion from mix shift"
+    },
+    {
+      "catalyst": "Credit upgrade to BBB+ / Baa1 as net debt/EBITDA reaches 4.0x",
+      "probability": "medium",
+      "impact": "Deleveraging trajectory (from 7.5x to 4.9x, targeting 4.0-4.5x) triggers credit upgrade. Lower cost of debt by 20-30bp. Improved access to capital markets. Signals financial discipline to equity investors.",
+      "upside_wacc_impact": "10-15bp WACC reduction"
+    },
+    {
+      "catalyst": "Power scarcity widens competitive moat for incumbents with secured supply",
+      "probability": "high",
+      "impact": "5 GW power bank becomes increasingly valuable as grid constraints intensify (NoVA vacancy 0.72%, US DC power demand to quadruple by 2030). New entrants unable to secure power. DLR pricing power extends as supply deficit persists through 2028-2029.",
+      "upside_pricing_impact": "Renewal spreads increase to 10-12% cash, new pricing >$200/kW"
+    }
+  ],
+
+  "rationale": {
+    "revenue_growth": "Above FY2026 guidance in Y1 (12% vs guided 9%). Assumes: (1) AI demand supercycle accelerates beyond current expectations, (2) record $1.2B booking run-rate sustained/expanded, (3) 769 MW development pipeline delivers on schedule at 11.9% stabilized yield, (4) APAC expansion (Malaysia 10x, Indonesia JV) contributes incremental growth, (5) pricing power sustained above $180/kW. Decelerating from 12% → 7% as base grows larger but remaining well above peer median (5.1%).",
+    "ebitda_margin": "Expansion from 46.5% → 50.0% over 5 years. Reflects: (1) strong operating leverage on 31% D&A base ($1.9B fixed), (2) interconnection mix increasing (78% margin vs 52% wholesale), (3) JV fee income scaling (90% margin), (4) same-capital NOI growth sustaining 4-5%, (5) development yields (11.9%) driving high-margin incremental revenue. Approaching pre-2022 peak margins (52%).",
+    "capex": "Elevated at 55% in Y1 to capture AI demand window, declining to 42% as pipeline normalizes. Optimistic capex is higher than base because scenario assumes more development opportunities worth pursuing (11.9% yield >> cost of capital). JV model offsets some balance sheet impact.",
+    "wacc": "WACC 7.3% reflects compressed inputs: beta 0.95 (defensive REIT characteristics), ERP 4.5% (tight spreads), cost of debt 3.5% (potential credit upgrade). Justified by: stable contractual cash flows, 95%+ retention, long-term leases, improving leverage.",
+    "terminal_growth": "3.0% — inflation (~2.5%) plus 0.5% real growth. Supported by: (1) contractual escalators trending toward 4% and CPI-linked, (2) secular data center demand from AI/cloud/digital transformation expected to persist, (3) power scarcity providing structural pricing support. At upper end of REIT range but below industry growth rate (14% CAGR)."
+  },
+
+  "ffo_cross_check": {
+    "current_ffo_yield": 0.0413,
+    "gordon_implied_return": 0.071,
+    "gordon_implied_calc": "FFO yield 4.13% + optimistic terminal growth 3.0% = 7.13%. Closer to CAPM cost of equity 8.38%, suggesting optimistic scenario implies DLR is close to fairly valued at current price.",
+    "interpretation": "Optimistic scenario supports current valuation — the market is essentially pricing in the optimistic case. For upside from current price, DLR would need to exceed even optimistic growth expectations or see further WACC compression."
+  },
+
+  "confidence": 0.65
+}

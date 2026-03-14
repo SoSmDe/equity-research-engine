@@ -1,0 +1,149 @@
+{
+  "ticker": "DLR",
+  "calculated_at": "2026-03-04T12:00:00Z",
+  "fiscal_year_basis": "FY2025 (with FY2024 balance sheet / cash flow where FY2025 not available)",
+  "primary_earnings_metric": "Core FFO per share (not GAAP EPS — DLR is a REIT)",
+
+  "growth": {
+    "revenue_cagr_3yr": 0.093,
+    "revenue_cagr_3yr_calc": "(6110/4678)^(1/3)-1 = 9.3% [FY2022→FY2025]",
+    "revenue_cagr_5yr": 0.094,
+    "revenue_cagr_5yr_calc": "(6110/3904)^(1/5)-1 = 9.4% [FY2020→FY2025]",
+    "ebitda_cagr_3yr": 0.077,
+    "ebitda_cagr_3yr_calc": "(2780/2223)^(1/3)-1 = 7.7% [FY2022→FY2025]",
+    "ebitda_cagr_5yr": 0.064,
+    "ebitda_cagr_5yr_calc": "(2780/2037)^(1/5)-1 = 6.4% [FY2020→FY2025]",
+    "core_ffo_ps_cagr_3yr": 0.033,
+    "core_ffo_ps_cagr_3yr_calc": "(7.39/6.70)^(1/3)-1 = 3.3% [FY2022→FY2025]. Diluted by equity issuance (shares 298M→352M).",
+    "core_ffo_ps_cagr_5yr": 0.037,
+    "core_ffo_ps_cagr_5yr_calc": "(7.39/6.16)^(1/5)-1 = 3.7% [FY2020→FY2025]",
+    "latest_yoy_revenue_growth": 0.124,
+    "latest_yoy_revenue_growth_calc": "6110/5435-1 = 12.4% [FY2025 vs FY2024]",
+    "latest_yoy_core_ffo_ps_growth": 0.101,
+    "latest_yoy_core_ffo_ps_growth_calc": "7.39/6.71-1 = 10.1% [FY2025 vs FY2024]",
+    "guidance_2026_core_ffo_ps": {"low": 7.90, "high": 8.00, "midpoint_growth": 0.08},
+    "guidance_2026_revenue": {"low_mm": 6600, "high_mm": 6700, "midpoint_growth": 0.09},
+    "organic_vs_acquisition": "Historically acquisition-driven (Interxion $8.4B, DuPont Fabros $7.6B, Telx $1.9B). FY2025 growth primarily organic: record development pipeline delivery + same-capital NOI +4.5% + renewal spreads +8%. M&A now supplementary (Malaysia, Jakarta).",
+    "share_dilution_note": "Diluted shares grew from 271M (2020) to 352M (2025), +30%. Per-share growth trails aggregate growth due to equity issuance to fund development. Dilution pace expected to moderate as JV model reduces need for equity funding."
+  },
+
+  "profitability": {
+    "gross_margin_current": 0.552,
+    "gross_margin_history": {"2020": 0.565, "2021": 0.568, "2022": 0.547, "2023": 0.540, "2024": 0.551},
+    "gross_margin_trend": "Stable. Dipped to 54.0% in FY2023 (Interxion integration, power cost inflation), recovering to 55.2% in FY2024-25. Range-bound 54-57%.",
+    "ebitda_margin_current": 0.455,
+    "ebitda_margin_current_calc": "2780/6110 = 45.5% [FY2025 quarterly sum]",
+    "ebitda_margin_history": {"2020": 0.522, "2021": 0.515, "2022": 0.475, "2023": 0.438, "2024": 0.442},
+    "ebitda_margin_trend": "Contracted from 52.2% (2020) to 43.8% (2023) as Interxion integration and growth CapEx weighed on margins. Inflecting: FY2024 44.2% → FY2025 45.5%. Expansion expected as development pipeline delivers and operating leverage kicks in.",
+    "net_margin_current": 0.215,
+    "net_margin_note": "GAAP net margin highly volatile (8.1%→38.1%→9.3%→17.4%→11.1%→21.5%) due to D&A, impairments, and gains. Not a meaningful metric for REIT — use FFO margins.",
+    "core_ffo_margin": 0.421,
+    "core_ffo_margin_calc": "Core FFO ~$2,572M (7.39×348M shares) / Revenue $6,110M = 42.1%. More stable indicator of underlying profitability.",
+    "roic": 0.019,
+    "roe": 0.055,
+    "roa": 0.012,
+    "roic_note": "GAAP return metrics (ROIC 1.9%, ROE 5.5%) are depressed by massive D&A on real estate assets ($1.9B/year). FFO-based returns are more relevant: FFO yield on equity = Core FFO $2,572M / Equity $23,176M = 11.1%. FFO yield on invested capital = $2,572M / ($23,176M + $16,802M) = 6.4%.",
+    "ffo_yield_on_equity": 0.111,
+    "ffo_yield_on_invested_capital": 0.064,
+    "development_yield": 0.119,
+    "development_yield_note": "New development expected to stabilize at 11.9% yield — strong value creation. Incremental capital deployed at yields above cost of capital."
+  },
+
+  "cash_flow": {
+    "cfo_mm": 2261,
+    "cfo_year": "FY2024 (most recent full-year CF data)",
+    "cfo_history_mm": {"2020": 1520, "2021": 1702, "2022": 1659, "2023": 1635, "2024": 2261},
+    "cfo_trend": "FY2024 CFO $2,261M was a step-up (+38% YoY) after 3 years of ~$1,650M. Driven by working capital improvement and portfolio growth.",
+    "total_capex_mm": 2832,
+    "capex_year": "FY2024",
+    "capex_pct_revenue": 0.521,
+    "capex_pct_revenue_history": {"2020": 0.538, "2021": 0.562, "2022": 0.565, "2023": 0.647, "2024": 0.521},
+    "capex_trend": "Very high capital intensity (52-65% of revenue). FY2023 peak at 64.7%. FY2024 moderating to 52.1%. FY2025 development CapEx guided ~$3.0-3.5B net of partner contributions. Extremely capital-intensive business — standard for growth-phase data center REIT.",
+    "affo_mm": 2126,
+    "affo_calc": "AFFO/share $6.11 × ~348M avg diluted shares = ~$2,126M. AFFO = primary free cash flow metric for REITs (adds back real estate D&A, subtracts recurring/maintenance CapEx).",
+    "affo_yield": 0.035,
+    "affo_yield_calc": "AFFO $2,126M / Market Cap $61,190M = 3.5%",
+    "affo_conversion": 0.765,
+    "affo_conversion_calc": "AFFO $2,126M / EBITDA $2,780M = 76.5%",
+    "dividend_coverage": {
+      "ffo_payout_ratio": 0.739,
+      "affo_payout_ratio": 0.693,
+      "dps": 4.88,
+      "assessment": "Well-covered. FFO payout 73.9%, AFFO payout 69.3%. Leaves ~27-31% of cash flow for reinvestment after dividend. Dividend per share flat at $4.88 since 2022 — management prioritizing development CapEx over dividend growth."
+    },
+    "traditional_fcf_note": "Traditional FCF (CFO-CapEx) is negative or misleading for growth REITs because total CapEx includes large development expenditures that are discretionary growth investments, not maintenance. AFFO is the appropriate free cash flow metric."
+  },
+
+  "leverage": {
+    "total_debt_mm": 16802,
+    "total_debt_calc": "LT Debt $15,541M + ST Debt $1,261M = $16,802M [FY2024 BS]",
+    "net_debt_mm": 12931,
+    "net_debt_calc": "Total Debt $16,802M - Cash $3,871M = $12,931M",
+    "gross_debt_ebitda": 6.99,
+    "net_debt_ebitda": 4.90,
+    "interest_coverage_ebit": 1.41,
+    "interest_coverage_note": "EBIT-based coverage (1.4x) is misleadingly low because EBIT is after $1.9B D&A. FFO-based coverage: (Core FFO $2,572M + Interest ~$500M) / Interest ~$500M = ~6.1x — healthy.",
+    "ffo_interest_coverage": 6.1,
+    "debt_equity": 0.82,
+    "fixed_rate_pct": 0.76,
+    "credit_rating": "BBB / Baa2 (investment grade)",
+    "deleveraging_history": {
+      "2020": 6.64, "2021": 5.75, "2022": 7.45, "2023": 6.69, "2024": 5.37, "current": 4.90
+    },
+    "deleveraging_pace": "Net Debt/EBITDA improved from 7.45x (2022 peak after Interxion) to 4.90x (current). ~0.5-0.8x/year improvement. Driven by EBITDA growth + JV capital recycling. Target appears to be 4.0-4.5x range.",
+    "deleveraging_type": "growth-driven (NOT repayment-driven)",
+    "deleveraging_risk": "Total debt grew from $13,650M to $16,802M (+23%) over 2020-2024. Net debt/EBITDA improved only because EBITDA grew faster (+36%). Leverage is cyclically vulnerable — any EBITDA contraction will re-expand ratio.",
+    "debt_maturity_profile": "Well-laddered. No near-term wall. Investment-grade access to bond markets. 76% fixed-rate insulates from rate volatility.",
+    "liquidity_mm": 7000,
+    "liquidity_note": "~$7B corporate liquidity (cash + revolver capacity). Provides substantial buffer for development pipeline funding."
+  },
+
+  "working_capital": {
+    "nwc_mm": -1260,
+    "nwc_pct_revenue": -0.232,
+    "nwc_note": "Negative working capital is normal and favorable for REITs — rent received in advance, large accrued liabilities. Not a concern.",
+    "trend": "Stable. Negative NWC is structural feature of REIT lease model.",
+    "days_receivable": 104,
+    "days_receivable_note": "Includes straight-line rent receivable (non-cash GAAP adjustment). True trade AR collection is ~45-60 days. Not a quality concern.",
+    "days_payable": 295,
+    "days_payable_note": "Includes large accrued development costs, deferred revenue, security deposits. Not comparable to operating company DPO."
+  },
+
+  "earnings_quality": {
+    "accruals_ratio": -0.037,
+    "accruals_ratio_calc": "(Net Income $602M - CFO $2,261M) / Total Assets $45,284M = -3.7% [FY2024]. Negative = high quality (cash exceeds accrual earnings).",
+    "cffo_vs_net_income": 3.76,
+    "cffo_vs_net_income_note": "CFO is 3.8x Net Income — typical for REIT where D&A ($1.7B in FY2024) dominates GAAP earnings but is non-cash. High ratio = cash-generative business.",
+    "core_ffo_stability": {
+      "range_5yr": {"min": 6.12, "max": 7.39, "coefficient_of_variation": 0.065},
+      "note": "Core FFO/share remarkably stable: $6.12→$6.46→$6.70→$6.58→$6.71→$7.39. CV of 6.5% over 6 years. Contrast with GAAP EPS range $1.11-$5.94 (CV ~70%). Core FFO is the reliable earnings metric."
+    },
+    "one_time_items": [
+      "Q2 2025: $932M gain on asset sales (inflated GAAP NI, excluded from Core FFO)",
+      "FY2025: $185M transaction/integration costs (Malaysia, Jakarta, portfolio optimization)",
+      "FY2025: $78.6M provision for impairment",
+      "FY2024: Minimal one-time items — cleanest year in recent history"
+    ],
+    "assessment": "High quality. Core FFO is stable and growing (CV 6.5% over 6 years). Cash flow consistently exceeds GAAP earnings (accruals ratio -3.7%). GAAP NI volatile due to non-cash D&A, impairments, and gains — irrelevant for REIT valuation. Development yields (11.9%) demonstrate value creation above cost of capital. Dividend well-covered at 73.9% FFO payout."
+  },
+
+  "reit_specific_metrics": {
+    "core_ffo_per_share": 7.39,
+    "affo_per_share": 6.11,
+    "p_ffo": 27.15,
+    "p_affo": 29.25,
+    "p_affo_calc": "178.69 / 6.11 = 29.25",
+    "ffo_payout_ratio": 0.739,
+    "affo_payout_ratio": 0.693,
+    "same_capital_noi_growth": 0.045,
+    "renewal_spread_cash": 0.08,
+    "occupancy_power_based": 0.89,
+    "development_pipeline_mw": 769,
+    "development_stabilized_yield": 0.119,
+    "nav_note": "NAV analysis requires property-level appraisal (not calculated here — Phase 8 valuation). Replacement cost approach is primary NAV methodology for data centers."
+  },
+
+  "summary_assessment": "DLR is a high-quality growth REIT entering an acceleration phase. Revenue growing 12%+ (highest in 5 years), Core FFO/share inflecting (+10% YoY after years of 3-5% growth), and development pipeline delivering at attractive 11.9% yields. Balance sheet improved dramatically (net debt/EBITDA from 7.5x to 4.9x in 3 years). Key tension: per-share growth trails aggregate growth due to equity dilution (shares +30% in 5 years). 2026 guidance ($7.90-$8.00 FFO/share) implies continued 8%+ per-share growth as development converts to income with less dilution needed (JV model). Premium valuation (P/FFO 27x) is justified by AI-driven demand optionality and scarce-asset positioning, but leaves limited margin of safety.",
+
+  "confidence": 0.85
+}

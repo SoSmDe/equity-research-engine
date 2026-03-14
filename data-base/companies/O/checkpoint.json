@@ -1,0 +1,31 @@
+{
+  "ticker": "O",
+  "company_name": "Realty Income Corporation",
+  "checkpoint_timestamp": "2026-03-04T18:17:31.739168+00:00",
+  "session_1_phases_completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "phase_7_validation": {
+    "total_checks": 16,
+    "passed": 16,
+    "warnings": 0,
+    "critical": 0
+  },
+  "files_ready": {
+    "raw_data": "companies/O/raw_data/financials.json",
+    "business_model": "companies/O/analysis/business_model.json",
+    "financial_summary": "companies/O/analysis/financial_summary.json",
+    "risk_assessment": "companies/O/analysis/risk_assessment.json",
+    "model": "companies/O/model/O_model.xlsx",
+    "assumptions_base": "companies/O/assumptions/base.json",
+    "assumptions_conservative": "companies/O/assumptions/conservative.json",
+    "assumptions_optimistic": "companies/O/assumptions/optimistic.json"
+  },
+  "ready_for_session_2": true
+}

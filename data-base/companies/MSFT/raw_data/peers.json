@@ -1,0 +1,210 @@
+{
+  "ticker": "MSFT",
+  "as_of": "2026-03-05",
+  "peers": [
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "market_cap_mm": 3010000,
+      "ev_mm": 3040000,
+      "ev_ebitda": 17.35,
+      "p_e": 25.36,
+      "ev_revenue": 9.96,
+      "revenue_ttm_mm": 305450,
+      "revenue_growth_yoy": 0.1493,
+      "ebitda_margin": 0.5738,
+      "gross_margin": 0.6859,
+      "net_margin": 0.3904,
+      "roic": 0.2879,
+      "roe": 0.3439,
+      "roa": 0.1486,
+      "fcf_yield": 0.0257,
+      "debt_ebitda": 0.68,
+      "note": "Subject company; TTM as of Dec 2025 (last 4 quarters)"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "market_cap_mm": 3672000,
+      "ev_mm": 3610000,
+      "ev_ebitda": 24.02,
+      "p_e": 28.07,
+      "ev_revenue": 8.95,
+      "revenue_ttm_mm": 402840,
+      "revenue_growth_yoy": 0.1509,
+      "ebitda_margin": 0.3728,
+      "gross_margin": 0.5965,
+      "net_margin": 0.3281,
+      "roic": 0.3122,
+      "roe": 0.3570,
+      "roa": 0.1543,
+      "fcf_yield": 0.0200,
+      "debt_ebitda": 0.43,
+      "note": "FY2025 ended Dec 31, 2025"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "market_cap_mm": 2330000,
+      "ev_mm": 2380000,
+      "ev_ebitda": 16.35,
+      "p_e": 30.24,
+      "ev_revenue": 3.32,
+      "revenue_ttm_mm": 716924,
+      "revenue_growth_yoy": 0.1238,
+      "ebitda_margin": 0.2033,
+      "gross_margin": 0.5029,
+      "net_margin": 0.1083,
+      "roic": 0.1423,
+      "roe": 0.2229,
+      "roa": 0.0693,
+      "fcf_yield": 0.0033,
+      "debt_ebitda": 1.10,
+      "note": "FY2025 ended Dec 31, 2025"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "market_cap_mm": 437930,
+      "ev_mm": 549890,
+      "ev_ebitda": 20.94,
+      "p_e": 28.61,
+      "ev_revenue": 9.01,
+      "revenue_ttm_mm": 61000,
+      "revenue_growth_yoy": 0.1200,
+      "ebitda_margin": 0.4305,
+      "gross_margin": 0.6854,
+      "net_margin": 0.2528,
+      "roic": 0.1288,
+      "roe": 0.6903,
+      "roa": 0.0686,
+      "fcf_yield": -0.0301,
+      "debt_ebitda": 4.64,
+      "note": "FY2026 (fiscal year ends May 31); TTM as of Nov 2025"
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce Inc.",
+      "market_cap_mm": 178210,
+      "ev_mm": 186360,
+      "ev_ebitda": 14.85,
+      "p_e": 24.75,
+      "ev_revenue": 4.49,
+      "revenue_ttm_mm": 41530,
+      "revenue_growth_yoy": 0.0900,
+      "ebitda_margin": 0.3022,
+      "gross_margin": 0.7768,
+      "net_margin": 0.1796,
+      "roic": 0.1095,
+      "roe": 0.1240,
+      "roa": 0.0518,
+      "fcf_yield": 0.0808,
+      "debt_ebitda": 1.35,
+      "note": "FY2025 ended Jan 31, 2025"
+    },
+    {
+      "ticker": "SAP",
+      "name": "SAP SE",
+      "market_cap_mm": 227270,
+      "ev_mm": 225440,
+      "ev_ebitda": 17.09,
+      "p_e": 27.03,
+      "ev_revenue": 5.22,
+      "revenue_ttm_mm": 43210,
+      "revenue_growth_yoy": 0.1258,
+      "ebitda_margin": 0.3053,
+      "gross_margin": 0.7376,
+      "net_margin": 0.1946,
+      "roic": 0.1740,
+      "roe": 0.1612,
+      "roa": 0.0901,
+      "fcf_yield": 0.0431,
+      "debt_ebitda": 0.65,
+      "note": "FY2025 ended Dec 31, 2025; USD equivalent of EUR figures"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "market_cap_mm": 111330,
+      "ev_mm": 111390,
+      "ev_ebitda": 12.05,
+      "p_e": 16.35,
+      "ev_revenue": 4.69,
+      "revenue_ttm_mm": 23770,
+      "revenue_growth_yoy": 0.1100,
+      "ebitda_margin": 0.3888,
+      "gross_margin": 0.8927,
+      "net_margin": 0.3000,
+      "roic": 0.5883,
+      "roe": 0.5543,
+      "roa": 0.1822,
+      "fcf_yield": 0.0885,
+      "debt_ebitda": 0.71,
+      "note": "FY2025 ended Nov 29, 2025"
+    }
+  ],
+  "peer_stats": {
+    "metrics_included": ["ev_ebitda", "p_e", "ev_revenue", "revenue_growth_yoy", "ebitda_margin", "gross_margin", "net_margin", "roic", "fcf_yield"],
+    "excludes_subject": true,
+    "peer_group": ["GOOGL", "AMZN", "ORCL", "CRM", "SAP", "ADBE"],
+    "ev_ebitda": {
+      "median": 18.72,
+      "mean": 17.55,
+      "percentile_25": 14.27,
+      "percentile_75": 22.48
+    },
+    "p_e": {
+      "median": 27.84,
+      "mean": 25.84,
+      "percentile_25": 22.19,
+      "percentile_75": 29.16
+    },
+    "ev_revenue": {
+      "median": 6.10,
+      "mean": 5.95,
+      "percentile_25": 4.59,
+      "percentile_75": 8.98
+    },
+    "revenue_growth_yoy": {
+      "median": 0.1179,
+      "mean": 0.1168,
+      "percentile_25": 0.0975,
+      "percentile_75": 0.1383
+    },
+    "ebitda_margin": {
+      "median": 0.3308,
+      "mean": 0.3505,
+      "percentile_25": 0.2540,
+      "percentile_75": 0.4097
+    },
+    "gross_margin": {
+      "median": 0.6415,
+      "mean": 0.6986,
+      "percentile_25": 0.5499,
+      "percentile_75": 0.8149
+    },
+    "net_margin": {
+      "median": 0.2904,
+      "mean": 0.2773,
+      "percentile_25": 0.1440,
+      "percentile_75": 0.3281
+    },
+    "roic": {
+      "median": 0.2205,
+      "mean": 0.2409,
+      "percentile_25": 0.1192,
+      "percentile_75": 0.3350
+    },
+    "fcf_yield": {
+      "median": 0.0316,
+      "mean": 0.0359,
+      "percentile_25": -0.0151,
+      "percentile_75": 0.0647
+    }
+  },
+  "sources": {
+    "data_date": "2026-03-05",
+    "primary": "StockAnalysis.com statistics pages for each ticker",
+    "secondary": "Company investor relations and SEC filings for FY revenue and growth figures"
+  }
+}
